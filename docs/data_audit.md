@@ -15,7 +15,7 @@ Interactive version: [figures/coverage.html](figures/coverage.html)
 | LfU Pegelportal Brandenburg | Yes, page parsing | dl-de/zero-2-0 linked in imprint | **Use (core)** |
 | Wasserportal Berlin | Yes, CSV by POST | **None found** | **Use, clarify licence** |
 | Statistik der Kohlenwirtschaft | Yes, XLSX | **None found** | **Use, clarify licence** |
-| LfU water-quality stations (WGMN) | Yes, CSV, rolling ~2 years | Not checked per file | Use; archive forward |
+| LfU water-quality stations (WGMN) | Yes, CSV, rolling ~2 years | Not checked per file | Dropped for now (decision 12) |
 | LfU APW (groundwater, river chemistry) | Not shown | dl-de/by-2.0 on the chemistry page | **Gap: no scripted export found** |
 | IGB FRED Spree series | **No, contact-gated** | – | Not used (decision 5) |
 | FGG Elbe FIS | Session forms; export not tested | Restrictive terms, accepted | **Not used**: Spree data are Berlin only (decision 6) |
@@ -96,7 +96,7 @@ Interactive version: [figures/coverage.html](figures/coverage.html)
 |---|---|
 | Discharge, upstream to downstream | Spreewitz (raw after 2020), Spremberg, Bräsinchen, Cottbus, Lübben, Leibsch UP, Beeskow UP, Hohenbinde, Sophienwerder |
 | Climate | Görlitz, Cottbus, Lindenberg, Berlin-Tempelhof; Kubschütz and Doberlug-Kirchhain as checks |
-| Temperature, conductivity, oxygen, pH | Sophienwerder, Rahnsdorf (Berlin); WGMN Spremberg, Neuhausen, Leibsch, Beeskow (recent only) |
+| Temperature, conductivity, oxygen, pH | Sophienwerder, Rahnsdorf (Berlin) |
 | Sulfate | Rahnsdorf, Baumschulenweg, Sophienwerder |
 | Iron | Sophienwerder (continuous from 1994); other Berlin stations only where sampled |
 
@@ -132,16 +132,20 @@ Level is omitted from analysis (weirs). Conductivity as sulfate proxy must be te
 7. **29 Nov 2026:** "Brown Spree" is marked by the founding of the "Klare Spree" alliance, shown as 2012.
 8. **29 Nov 2026:** Events without a confirmed day show only the year.
 9. **29 Nov 2026:** Whether 2022 counts as a drought event is decided from our own data in Phase 2.
+   Result: added as `drought_2022`, marked as our own finding (notebooks 01 and 02).
 10. **29 Nov 2026:** Notebook 07 uses the UBA mine-water share at Cottbus (p. 24), not the press-release phrase.
 11. **29 Nov 2026:** Sophienwerder discharge before 1998 is kept and flagged as a possible break; trends are run with
     and without it. The reported cause is still unchecked.
+
+12. **29 Nov 2026:** WGMN stations are dropped for now: only about two years of data, and the endpoint was not
+    written down in Phase 0.
 
 ## Found while building the pipeline (Phase 1)
 - **Berlin sensor faults:** conductivity of 2–21 µS/cm, oxygen of 864 and 869 mg/l on 1 Mar 2023, and water
   temperature below -0.5 °C. They stay in `daily.parquet`, flagged `implausible`, and are left out of `monthly.parquet`.
 - The limits are ours. They catch impossible values only, not drift or small errors.
 - FAO grass evapotranspiration starts in 1991, so the climatic water balance does too.
-- WGMN is not in the pipeline: its endpoint was not written down in Phase 0.
+- WGMN is not in the pipeline (decision 12).
 
 ## Not done
 - No dataset beyond those in `coverage.csv` was downloaded in full or quality-checked.

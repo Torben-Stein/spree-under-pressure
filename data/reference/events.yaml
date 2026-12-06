@@ -1,4 +1,5 @@
 # Draft events timeline (Phase 0). status: verified = a fetched page or PDF states the fact;
+# own_data = derived in our notebooks, no external source;
 # partial = year confirmed, exact day or wording not; unverified = not yet confirmed.
 # Dates are as precise as the sources support (YYYY, YYYY-MM or YYYY-MM-DD).
 events:
@@ -72,7 +73,7 @@ events:
     date: "2018"
     end: "2020"
     label: Multi-year drought and low flow in the Spree basin
-    note: 2022 is a candidate but has no dedicated source yet; decide from our own data in Phase 2.
+    note: 2022 is listed separately (decision 9).
     status: verified
     sources:
       - url: https://www.wasser.sachsen.de/download/Auswertung_NW_2018-2020_SP_SE_LN_LfULG_2023.pdf
@@ -87,6 +88,18 @@ events:
     sources:
       - url: https://www.gesetze-im-internet.de/kvbg/BJNR181810020.html
         detail: Header note, section 2 and annex 2
+  - id: drought_2022
+    date: "2022"
+    label: Dry year; third-lowest summer flow at Hohenbinde since 1991
+    note: >-
+      From our own data, not a published drought finding. Climatic water balance third lowest since 1991;
+      June-August flow at Hohenbinde third lowest since 1991, but not exceptional at Cottbus.
+    status: own_data
+    sources:
+      - url: https://opendata.dwd.de/climate_environment/CDC/
+        detail: Notebook 01
+      - url: https://pegelportal.brandenburg.de/messstelle.php?fgid=6&pkz=5827000&thema=q_graph
+        detail: Notebook 02; recent values unchecked
   - id: uba_study
     date: "2023"
     label: UBA study on water and the Lausitz coal exit (Texte 90/2023)
