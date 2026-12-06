@@ -1,0 +1,120 @@
+# Draft events timeline (Phase 0). status: verified = a fetched page or PDF states the fact;
+# partial = year confirmed, exact day or wording not; unverified = not yet confirmed.
+# Dates are as precise as the sources support (YYYY, YYYY-MM or YYYY-MM-DD).
+events:
+  - id: lignite_collapse
+    date: "1990"
+    end: "1999"
+    label: Lausitz lignite output collapses
+    note: "195.1 Mt (1989), 168.0 Mt (1990), 51.0 Mt (1999); lowest of the decade 50.5 Mt in 1998."
+    status: verified
+    sources:
+      - url: https://kohlenstatistik.de/wp-content/uploads/2025/03/Braunkohlenfoerderung.xlsx
+        detail: Sheet "ab 1950", column Lausitz
+  - id: lmbv_founded
+    date: "1994-08-09"
+    label: LMBV created by the Treuhandanstalt (merged with LBV and MBV on 1995-09-01)
+    status: verified
+    sources:
+      - url: https://www.lmbv.de/wp-content/uploads/2021/03/LMBV-25-Jahre-Meilensteine-2020.pdf
+        detail: p. 4
+  - id: neisse_transfer
+    date: "2006"
+    label: Neisse water transfer at Steinbach used for flooding
+    status: verified
+    sources:
+      - url: https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/90_2023_texte_wasserwirtschaftliche_folgen.pdf
+        detail: p. 82
+  - id: brown_spree
+    date: "2012-12-10"
+    label: Citizens' alliance "Klare Spree" founded over iron in the river
+    note: >-
+      Used as a datable marker for public attention. A Landtag speech found in search results
+      says October 2012; LMBV gives 10 December 2012.
+    status: verified
+    sources:
+      - url: https://lmbv.de/aktionsbuendnis-klare-spree-begeht-zehnjaehriges-jubilaeum/?print=pdf
+        detail: p. 1
+  - id: cottbus_nord_end
+    date: "2015"
+    label: Opencast mine Cottbus-Nord closes
+    note: >-
+      Year confirmed. A search snippet of KuLaDig gives 23 December 2015; the page itself could
+      not be opened, and one snippet elsewhere says 2014.
+    status: partial
+    sources:
+      - url: https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/90_2023_texte_wasserwirtschaftliche_folgen.pdf
+        detail: p. 82, "des 2015 stillgelegten Tagebaus Cottbus-Nord"
+  - id: jaenschwalde_f
+    date: "2018-10-01"
+    label: Jänschwalde block F enters security standby
+    note: Fetched article (2019-09-28) says "a year ago"; the exact day is from a search snippet.
+    status: partial
+    sources:
+      - url: https://www.zfk.de/energie/strom/block-e-im-kraftwerk-jaenschwalde-wird-abgeschaltet
+        detail: Article text
+  - id: ostsee_flooding
+    date: "2019-04-12"
+    label: Flooding of the Cottbuser Ostsee begins
+    status: verified
+    sources:
+      - url: https://lbgr.brandenburg.de/sixcms/media.php/9/20250630_Monitoring_Cottbuser_Ostsee_2024.pdf
+        detail: p. 7
+  - id: jaenschwalde_e
+    date: "2019-10-01"
+    label: Jänschwalde block E enters security standby
+    note: Article dated 2019-09-28 announces the shutdown; the day is inferred.
+    status: partial
+    sources:
+      - url: https://www.zfk.de/energie/strom/block-e-im-kraftwerk-jaenschwalde-wird-abgeschaltet
+        detail: Article text
+  - id: drought_2018_2020
+    date: "2018"
+    end: "2020"
+    label: Multi-year drought and low flow in the Spree basin
+    note: 2022 is a candidate but has no dedicated source yet; decide from our own data in Phase 2.
+    status: verified
+    sources:
+      - url: https://www.wasser.sachsen.de/download/Auswertung_NW_2018-2020_SP_SE_LN_LfULG_2023.pdf
+        detail: Joint low-flow report on the Spree, Schwarze Elster and Lausitzer Neisse, 2018-2020
+  - id: kvbg
+    date: "2020-08-14"
+    label: Coal Phase-out Act (KVBG) in force; last Lausitz blocks by 2038-12-31
+    note: >-
+      Annex 2 lists Boxberg N and P for 2029-12-31, and Schwarze Pumpe A/B and Boxberg R/Q for
+      2038-12-31. The online text was last amended on 2025-11-25.
+    status: verified
+    sources:
+      - url: https://www.gesetze-im-internet.de/kvbg/BJNR181810020.html
+        detail: Header note, section 2 and annex 2
+  - id: uba_study
+    date: "2023"
+    label: UBA study on water and the Lausitz coal exit (Texte 90/2023)
+    status: verified
+    sources:
+      - url: https://www.umweltbundesamt.de/presse/pressemitteilungen/spree-droht-nach-kohleausstieg-in-der-lausitz
+        detail: Press release
+  - id: jaenschwalde_mine_end
+    date: "2023-12-31"
+    label: Regular lignite mining at Jänschwalde ends
+    note: Announced for New Year's Eve 2023; dpa reported the end on 2023-12-23.
+    status: partial
+    sources:
+      - url: https://www.nordkurier.de/regional/brandenburg/foerderung-im-tagebau-jaenschwalde-endet-bald-2077454
+        detail: Article of 2023-11-24
+      - url: https://www.infranken.de/deutschland/nach-50-jahren-ist-schluss-kein-kohle-mehr-aus-jaenschwalde-art-5809961
+        detail: dpa, 2023-12-23
+  - id: jaenschwalde_ef_final
+    date: "2024-03-31"
+    label: Jänschwalde blocks E and F finally shut down (after reserve from October 2022)
+    status: verified
+    sources:
+      - url: https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/spree-neisse/jaenschwalde/262201/jaenschwalder-kraftwerksbloecke-e-und-f-endgueltig-vom-netz.html
+        detail: Article of 2024-04-02
+  - id: ostsee_full
+    date: "2024-12-23"
+    label: Cottbuser Ostsee first reaches its target level (+62.5 m NHN)
+    status: verified
+    sources:
+      - url: https://lbgr.brandenburg.de/sixcms/media.php/9/20250630_Monitoring_Cottbuser_Ostsee_2024.pdf
+        detail: p. 8 and p. 20
