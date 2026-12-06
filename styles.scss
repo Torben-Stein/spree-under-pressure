@@ -1,0 +1,18 @@
+/*-- scss:defaults --*/
+$body-color: #1f2a30;
+$link-color: #1f6fb2;
+$primary: #1f6fb2;
+$navbar-bg: #ffffff;
+$navbar-fg: #1f2a30;
+$font-family-sans-serif: "Source Sans 3", Inter, "Helvetica Neue", Arial, sans-serif;
+
+/*-- scss:rules --*/
+.navbar { border-bottom: 1px solid #e6eaec; }
+h1, h2, h3 { font-weight: 600; }
+/* Charts keep their designed width and scroll on narrow screens instead of shrinking text. */
+.cell-output-display { overflow-x: auto; }
+details > summary { color: #5f6b72; font-size: 0.85rem; }
+.finding { border-left: 4px solid #c8502d; padding: 0.2rem 0 0.2rem 1rem; margin-bottom: 1.1rem; }
+.finding p { margin-bottom: 0.2rem; }
+main table { display: block; overflow-x: auto; }
+main td { overflow-wrap: anywhere; }

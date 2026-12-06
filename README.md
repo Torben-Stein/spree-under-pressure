@@ -16,6 +16,8 @@ Notebooks are committed without outputs.
 Requires [uv](https://docs.astral.sh/uv/). `uv sync --managed-python` installs Python 3.12+ and dependencies.
 `make data` builds `data/processed/*.parquet`; `make refresh` downloads everything again.
 Processed files are not committed while two source licences are unconfirmed.
+`make site` builds the website into `_site/` (needs [Quarto](https://quarto.org)); notebooks run on every render,
+and their outputs are cleared again afterwards (`make clear` does only that).
 `make audit` re-downloads the audited series and redraws the coverage chart.
 
 We describe developments and correlations. We do not claim causal proof.

@@ -1,5 +1,7 @@
 """The project's Altair look: calm, left-aligned, water blue against warm rust."""
 
+import os
+
 import altair as alt
 
 INK, MUTED, GRID, NEUTRAL = "#1f2a30", "#5f6b72", "#e6eaec", "#efefef"
@@ -27,6 +29,26 @@ def spree_theme() -> alt.theme.ThemeConfig:
             "axisX": {"grid": False},
         },
     }  # fmt: skip
+
+
+def _notebook_renderer(spec: dict, **_: object) -> dict:
+    """Vega-Lite 5 data plus a PNG, so editors need no internet scripts to show a chart."""
+    import base64
+
+    import vl_convert as vlc
+
+    png = vlc.vegalite_to_png(spec, vl_version="5.20", scale=2)
+    # A plain dict is a MIME bundle: the viewer picks the richest format it supports.
+    return {
+        "application/vnd.vegalite.v5+json": spec,
+        "image/png": base64.b64encode(png).decode(),
+        "text/plain": "<chart>",
+    }
+
+
+if not any(k.startswith("QUARTO_") for k in os.environ):  # Quarto needs the HTML renderer
+    alt.renderers.register("spree", _notebook_renderer)
+    alt.renderers.enable("spree")
 
 
 def save_figure(chart: alt.TopLevelMixin, name: str) -> None:

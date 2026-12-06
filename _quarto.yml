@@ -1,0 +1,45 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - credits.qmd
+    - docs/glossary.md
+    - notebooks/*.ipynb
+
+# Notebooks hold no outputs, so every render runs them (needs `make data` first). Nothing is frozen.
+execute:
+  enabled: true
+  echo: true
+  warning: false
+
+website:
+  title: "Spree under Pressure"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: notebooks/00_the_river_and_the_region.ipynb
+        text: The region
+      - href: notebooks/01_climate_since_1990.ipynb
+        text: Climate
+      - href: notebooks/02_how_much_water.ipynb
+        text: Water
+      - href: notebooks/07_outlook_2038.ipynb
+        text: Outlook
+      - href: docs/glossary.md
+        text: Glossary
+      - href: credits.qmd
+        text: Data and credits
+  page-footer:
+    center: "Text and figures: CC BY 4.0 · Code: MIT · We describe developments and do not claim causal proof."
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: true
+    code-fold: true
+    code-summary: "Show code"
+    code-tools: false
+    page-layout: article
+    fig-align: left

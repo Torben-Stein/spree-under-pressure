@@ -1,0 +1,23 @@
+---
+title: "Data and credits"
+---
+
+| Source | Used for | Licence |
+|---|---|---|
+| Deutscher Wetterdienst (DWD), Climate Data Center | Temperature, precipitation, evapotranspiration | CC BY 4.0. Data basis: Deutscher Wetterdienst, own calculations |
+| Landesamt für Umwelt Brandenburg (LfU), Pegelportal | Discharge and gauge positions | Datenlizenz Deutschland – Zero – 2.0, as linked in the portal imprint |
+| OpenStreetMap contributors | River, lake and mine outlines; map background | [ODbL](https://www.openstreetmap.org/copyright) |
+| Umweltbundesamt, Texte 90/2023 | Scenario values, copied with page numbers | Cited; values only |
+
+Sources for dated events are listed with each event in `data/reference/events.yaml`.
+
+## Not shown, and why
+
+- **Wasserportal Berlin** and **Statistik der Kohlenwirtschaft**: no licence confirmed yet.
+- **Spreewitz gauge** (Saxony): licence not confirmed yet.
+
+## Caveats that apply everywhere
+
+- Recent discharge values are raw and unchecked; the year this starts varies by gauge.
+- Flow is managed by reservoirs, transfers and mine water. It is not natural river flow.
+- We describe developments and correlations. We do not claim causal proof.

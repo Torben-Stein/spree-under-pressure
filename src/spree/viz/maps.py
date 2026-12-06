@@ -86,7 +86,7 @@ def leaflet(
             tooltip=f"{r.station} (climate station)",
         ).add_to(c)
     c.add_to(m)
-    folium.LayerControl(collapsed=False).add_to(m)
+    folium.LayerControl(collapsed=True).add_to(m)
     m.fit_bounds([[51.1, 13.2], [52.6, 15.0]])
     return m
 
@@ -96,6 +96,7 @@ def static(areas: gpd.GeoDataFrame, gauges: gpd.GeoDataFrame, climate: gpd.GeoDa
     utm = "EPSG:25833"
     a, g, c = areas.to_crs(utm), gauges.to_crs(utm), climate.to_crs(utm)
     plt.rcParams["font.family"] = "Arial"
+    plt.rcParams["svg.hashsalt"] = "spree"  # same input, same file
     fig, ax = plt.subplots(figsize=(8.2, 8.6), dpi=200)
     for kind in ("mine", "pit_lake", "reservoir", "river"):
         fill, edge, label = STYLE[kind]

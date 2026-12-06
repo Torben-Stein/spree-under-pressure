@@ -12,3 +12,5 @@ data/raw/
 .env
 # Berlin and coal data have no confirmed licence (data_audit.md, decision 4)
 data/processed/*.parquet
+
+**/*.quarto_ipynb

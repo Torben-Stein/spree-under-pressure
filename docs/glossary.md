@@ -1,4 +1,6 @@
-# Glossary
+---
+title: Glossary
+---
 
 | Term | Plain meaning |
 |---|---|
