@@ -1,0 +1,25 @@
+station,phase,period,condition,value,unit,source,page
+Bräsinchen,Phase 5,2020-2040,mean,12.73,m3/s,"UBA Texte 90/2023, Table 24",120
+Bräsinchen,Phase 5,2020-2040,dry_10y,9.12,m3/s,"UBA Texte 90/2023, Table 24",120
+Bräsinchen,Phase 5,2020-2040,dry_50y,7.73,m3/s,"UBA Texte 90/2023, Table 24",120
+Bräsinchen,Phase 6,2040-2070,mean,8.05,m3/s,"UBA Texte 90/2023, Table 24",120
+Bräsinchen,Phase 6,2040-2070,dry_10y,6.36,m3/s,"UBA Texte 90/2023, Table 24",120
+Bräsinchen,Phase 6,2040-2070,dry_50y,4.97,m3/s,"UBA Texte 90/2023, Table 24",120
+Bräsinchen,Phase 7,after 2070,mean,10.28,m3/s,"UBA Texte 90/2023, Table 24",120
+Bräsinchen,Phase 7,after 2070,dry_10y,5.94,m3/s,"UBA Texte 90/2023, Table 24",120
+Bräsinchen,Phase 7,after 2070,dry_50y,4.43,m3/s,"UBA Texte 90/2023, Table 24",120
+Leibsch UP,Phase 5,2020-2040,mean,13.23,m3/s,"UBA Texte 90/2023, Table 24",120
+Leibsch UP,Phase 5,2020-2040,dry_10y,8.84,m3/s,"UBA Texte 90/2023, Table 24",120
+Leibsch UP,Phase 5,2020-2040,dry_50y,6.83,m3/s,"UBA Texte 90/2023, Table 24",120
+Leibsch UP,Phase 6,2040-2070,mean,9.08,m3/s,"UBA Texte 90/2023, Table 24",120
+Leibsch UP,Phase 6,2040-2070,dry_10y,5.29,m3/s,"UBA Texte 90/2023, Table 24",120
+Leibsch UP,Phase 6,2040-2070,dry_50y,3.21,m3/s,"UBA Texte 90/2023, Table 24",120
+Leibsch UP,Phase 7,after 2070,mean,10.3,m3/s,"UBA Texte 90/2023, Table 24",120
+Leibsch UP,Phase 7,after 2070,dry_10y,4.84,m3/s,"UBA Texte 90/2023, Table 24",120
+Leibsch UP,Phase 7,after 2070,dry_50y,2.65,m3/s,"UBA Texte 90/2023, Table 24",120
+Cottbus,Phase 5,present,share_mean,50,percent,"UBA Texte 90/2023, Summary",24
+Cottbus,Phase 5,present,share_dry_summer,75,percent,"UBA Texte 90/2023, Summary",24
+Bräsinchen,observed,2018,nq,5.89,m3/s,"UBA Texte 90/2023, Table 24",120
+Bräsinchen,observed,2018,mq,11.66,m3/s,"UBA Texte 90/2023, Table 24",120
+Leibsch UP,observed,2018,nq,1.42,m3/s,"UBA Texte 90/2023, Table 24",120
+Leibsch UP,observed,2018,mq,9.15,m3/s,"UBA Texte 90/2023, Table 24",120

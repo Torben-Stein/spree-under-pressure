@@ -199,3 +199,66 @@ def below_bars(df: pd.DataFrame, names: list[str], title: str, sub: list[str]) -
     return bars.facet(row=alt.Row("station:N", sort=names, header=head)).properties(
         title=_head(title, sub)
     )
+
+
+def forecast(
+    obs: pd.DataFrame,
+    fc: pd.DataFrame,
+    unit: str,
+    width: int = 640,
+    label: str = "",
+    *,
+    zero: bool = True,
+) -> alt.LayerChart:
+    """Observed (solid, dots), extrapolation (dashed) and 90 % single-year range (shaded)."""
+    x = alt.X("year:Q", title=None, axis=alt.Axis(format="d"), scale=alt.Scale(domain=[1990, 2039]))
+    o = alt.Chart(obs)
+    line = o.mark_line(color=INK, strokeWidth=1.5, strokeJoin="round").encode(
+        x=x, y=alt.Y("value:Q", title=unit, scale=alt.Scale(zero=zero))
+    )
+    dots = o.mark_circle(color=INK, size=36, opacity=1).encode(
+        x=x, y="value:Q", tooltip=["year:O", alt.Tooltip("value:Q", format=".1f")]
+    )
+    f = alt.Chart(fc)
+    band = f.mark_area(color=WARM, opacity=0.18).encode(x=x, y="low:Q", y2="high:Q")
+    mid = f.mark_line(color=WARM, strokeDash=[6, 4], strokeWidth=2).encode(
+        x=x,
+        y="mid:Q",
+        tooltip=[
+            "year:O",
+            alt.Tooltip("mid:Q", format=".1f"),
+            alt.Tooltip("low:Q", format=".1f"),
+            alt.Tooltip("high:Q", format=".1f"),
+        ],
+    )
+    out = alt.layer(band, line, dots, mid).properties(width=width)
+    return out.properties(title=alt.TitleParams(label, fontSize=13)) if label else out
+
+
+def scenario_dots(df: pd.DataFrame, order: list[str], title: str, sub: list[str]) -> alt.Chart:
+    """Rows of values; ``kind`` separates observed, UBA model and what-if by shape and colour."""
+    dom = ["Observed", "UBA model", "What-if (simple share)"]
+    base = alt.Chart(df, title=_head(title, sub))
+    return alt.layer(
+        base.mark_point(size=130, filled=True, opacity=1).encode(
+            x=alt.X("value:Q", title="m³/s", scale=alt.Scale(domain=[0, 14])),
+            y=alt.Y(
+                "row:N", sort=order, title=None, axis=alt.Axis(labelLimit=330, labelFontSize=12)
+            ),
+            color=alt.Color(
+                "kind:N",
+                title=None,
+                scale=alt.Scale(domain=dom, range=[INK, COOL, WARM]),
+                legend=alt.Legend(orient="bottom"),
+            ),
+            shape=alt.Shape(
+                "kind:N",
+                title=None,
+                scale=alt.Scale(domain=dom, range=["circle", "square", "diamond"]),
+            ),
+            tooltip=["row", "kind", alt.Tooltip("value:Q", format=".1f")],
+        ),
+        base.mark_text(dx=14, align="left", color=INK).encode(
+            x="value:Q", y=alt.Y("row:N", sort=order), text=alt.Text("value:Q", format=".1f")
+        ),
+    ).properties(height=alt.Step(30))

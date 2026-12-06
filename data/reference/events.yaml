@@ -1,5 +1,4 @@
 # Draft events timeline (Phase 0). status: verified = a fetched page or PDF states the fact;
-# own_data = derived in our notebooks, no external source;
 # partial = year confirmed, exact day or wording not; unverified = not yet confirmed.
 # Dates are as precise as the sources support (YYYY, YYYY-MM or YYYY-MM-DD).
 events:
@@ -90,12 +89,14 @@ events:
         detail: Header note, section 2 and annex 2
   - id: drought_2022
     date: "2022"
-    label: Dry year; third-lowest summer flow at Hohenbinde since 1991
+    label: Dry summer; third-lowest summer flow at Hohenbinde since 1991
     note: >-
-      From our own data, not a published drought finding. Climatic water balance third lowest since 1991;
+      UBA names 2022 as a dry summer alongside 2018-2020; ranks are our own. Climatic water balance third lowest since 1991;
       June-August flow at Hohenbinde third lowest since 1991, but not exceptional at Cottbus.
-    status: own_data
+    status: verified
     sources:
+      - url: https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/90_2023_texte_wasserwirtschaftliche_folgen.pdf
+        detail: p. 29, thesis 3
       - url: https://opendata.dwd.de/climate_environment/CDC/
         detail: Notebook 01
       - url: https://pegelportal.brandenburg.de/messstelle.php?fgid=6&pkz=5827000&thema=q_graph

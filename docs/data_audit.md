@@ -132,7 +132,7 @@ Level is omitted from analysis (weirs). Conductivity as sulfate proxy must be te
 7. **29 Nov 2026:** "Brown Spree" is marked by the founding of the "Klare Spree" alliance, shown as 2012.
 8. **29 Nov 2026:** Events without a confirmed day show only the year.
 9. **29 Nov 2026:** Whether 2022 counts as a drought event is decided from our own data in Phase 2.
-   Result: added as `drought_2022`, marked as our own finding (notebooks 01 and 02).
+   Result: added as `drought_2022`. UBA Texte 90/2023 (p. 29) also names 2022 as a dry summer; ranks are ours.
 10. **29 Nov 2026:** Notebook 07 uses the UBA mine-water share at Cottbus (p. 24), not the press-release phrase.
 11. **29 Nov 2026:** Sophienwerder discharge before 1998 is kept and flagged as a possible break; trends are run with
     and without it. The reported cause is still unchecked.
@@ -150,6 +150,12 @@ Level is omitted from analysis (weirs). Conductivity as sulfate proxy must be te
 - **Hohenbinde** is listed by LfU on the Müggelspree section, so it may not see the whole river. Leibsch UP has the
   same limit. Notebook 02 says so.
 - **Cottbus** page carried a fault notice on 29 Nov 2026.
+
+- **Cross-check:** our hydrological-year 2018 values equal UBA Table 24 (p. 120): Bräsinchen MQ 11.66, NQ 5.89;
+  Leibsch UP MQ 9.15, NQ 1.42 m³/s.
+- **UBA and 2038:** mine-water discharge is expected to fall until 2040, fall clearly in 2040–2070 and end after 2070
+  (p. 24). Removing the whole share is an undated illustration, not a projection. Notebook 07 says so.
+- `data/reference/uba_scenarios.csv` was copied by hand from pp. 24 and 120 and checked against Table 25 (p. 123).
 
 ## Not done
 - No dataset beyond those in `coverage.csv` was downloaded in full or quality-checked.
