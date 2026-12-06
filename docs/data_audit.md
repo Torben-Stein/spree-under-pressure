@@ -18,7 +18,7 @@ Interactive version: [figures/coverage.html](figures/coverage.html)
 | LfU water-quality stations (WGMN) | Yes, CSV, rolling ~2 years | Not checked per file | Use; archive forward |
 | LfU APW (groundwater, river chemistry) | Not shown | dl-de/by-2.0 on the chemistry page | **Gap: no scripted export found** |
 | IGB FRED Spree series | **No, contact-gated** | – | Not used (decision 5) |
-| FGG Elbe FIS | Not tested beyond start page | Click-through terms | **Pending**, restrictive terms (decision 6) |
+| FGG Elbe FIS | Session forms; export not tested | Restrictive terms, accepted | **Not used**: Spree data are Berlin only (decision 6) |
 | Saxony (LfULG) | **No**, download needs login; iDA is a JS app | – | Skip; use Spreewitz |
 | PEGELONLINE | Yes, REST | Not checked | Live widget only |
 | CAMELS-DE 1.1.0 (Zenodo) | Yes, one 2.2 GB ZIP | CC BY 4.0 | Cross-check; Spree gauges not confirmed |
@@ -74,7 +74,7 @@ Interactive version: [figures/coverage.html](figures/coverage.html)
   (Spremberg file: 31 Dec 2024–13 Nov 2026, temperature and conductivity). Observation at Spremberg began 2018.
 - `Spree.xlsx` on the LfU "Monitoring Flussgebiet Spree" page is an empty stub (one cell).
 - Long sulfate and iron series **upstream of Berlin** are therefore not yet scriptable. Sources that hold them:
-  APW (interactive), IGB FRED (contact), FGG Elbe (terms click), LMBV and LfU PDFs (annual).
+  APW (interactive), IGB FRED (contact), LMBV and LfU PDFs (annual).
 
 ### IGB FRED
 - Packages 360/361/549/550 describe 14-day sampling since 1988. The master file in package 860
@@ -122,9 +122,12 @@ Level is omitted from analysis (weirs). Conductivity as sulfate proxy must be te
 4. **29 Nov 2026:** Torben will ask Wasserportal Berlin and Statistik der Kohlenwirtschaft about licences. Until
    they reply, downloads are scripted but their data are not committed or published.
 5. **29 Nov 2026:** IGB FRED will not be asked; the series is not used.
-6. **Pending: FGG Elbe.** Torben said to click through the terms. The terms, read but not accepted, forbid passing
-   the data to third parties and commercial use, and require sending any publication to the FGG Elbe office.
-   Nothing was accepted or downloaded, because this restricts what a public CC BY repository may contain.
+6. **29 Nov 2026: FGG Elbe.** Torben accepted the terms (no passing data to third parties, no commercial use,
+   name the source, send publications to the FGG Elbe office). Guest access was then opened to list stations.
+   The portal's Spree entries are Sophienwerder (km 0.6: 25,451 values), Sophienwerder gauge (5,550) and
+   "FB Spree" (315). All 31,316 Spree values equal the total listed for Berlin, so there is nothing upstream.
+   No measurements were downloaded and no fetcher was built; if they are used later, they stay uncommitted.
+
 7. **29 Nov 2026:** "Brown Spree" is marked by the founding of the "Klare Spree" alliance, shown as 2012.
 8. **29 Nov 2026:** Events without a confirmed day show only the year.
 9. **29 Nov 2026:** Whether 2022 counts as a drought event is decided from our own data in Phase 2.
