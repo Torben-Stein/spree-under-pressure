@@ -3,7 +3,8 @@
 A data story about how the river Spree changed between the Lausitz mining area and Berlin
 since 1990, how that relates to the lignite phase-out, and what trends suggest up to 2038.
 
-**Status: Phase 1 (data pipeline).** No analysis results yet.
+**Status: Phase 2 (notebooks).** `notebooks/01_climate_since_1990.ipynb` is the first; it needs `make data`.
+Notebooks are committed without outputs.
 
 - Project brief: [docs/PROJECT_BRIEF.md](docs/PROJECT_BRIEF.md)
 - Data audit: [docs/data_audit.md](docs/data_audit.md)
