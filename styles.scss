@@ -11,6 +11,8 @@ $font-family-sans-serif: "Source Sans 3", Inter, "Helvetica Neue", Arial, sans-s
 h1, h2, h3 { font-weight: 600; }
 /* Charts keep their designed width and scroll on narrow screens instead of shrinking text. */
 .cell-output-display { overflow-x: auto; }
+/* Static images (e.g. the print map) are not charts: scale them to the column. */
+.cell-output-display img { max-width: 100%; height: auto; }
 details > summary { color: #5f6b72; font-size: 0.85rem; }
 .finding { border-left: 4px solid #c8502d; padding: 0.2rem 0 0.2rem 1rem; margin-bottom: 1.1rem; }
 .finding p { margin-bottom: 0.2rem; }
