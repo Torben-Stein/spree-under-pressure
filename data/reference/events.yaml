@@ -26,7 +26,7 @@ events:
       - url: https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/90_2023_texte_wasserwirtschaftliche_folgen.pdf
         detail: p. 82
   - id: brown_spree
-    date: "2012-12-10"
+    date: "2012"
     label: Citizens' alliance "Klare Spree" founded over iron in the river
     note: >-
       Used as a datable marker for public attention. A Landtag speech found in search results
@@ -46,7 +46,7 @@ events:
       - url: https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/90_2023_texte_wasserwirtschaftliche_folgen.pdf
         detail: p. 82, "des 2015 stillgelegten Tagebaus Cottbus-Nord"
   - id: jaenschwalde_f
-    date: "2018-10-01"
+    date: "2018"
     label: Jänschwalde block F enters security standby
     note: Fetched article (2019-09-28) says "a year ago"; the exact day is from a search snippet.
     status: partial
@@ -61,7 +61,7 @@ events:
       - url: https://lbgr.brandenburg.de/sixcms/media.php/9/20250630_Monitoring_Cottbuser_Ostsee_2024.pdf
         detail: p. 7
   - id: jaenschwalde_e
-    date: "2019-10-01"
+    date: "2019"
     label: Jänschwalde block E enters security standby
     note: Article dated 2019-09-28 announces the shutdown; the day is inferred.
     status: partial
@@ -95,7 +95,7 @@ events:
       - url: https://www.umweltbundesamt.de/presse/pressemitteilungen/spree-droht-nach-kohleausstieg-in-der-lausitz
         detail: Press release
   - id: jaenschwalde_mine_end
-    date: "2023-12-31"
+    date: "2023"
     label: Regular lignite mining at Jänschwalde ends
     note: Announced for New Year's Eve 2023; dpa reported the end on 2023-12-23.
     status: partial

@@ -17,8 +17,8 @@ Interactive version: [figures/coverage.html](figures/coverage.html)
 | Statistik der Kohlenwirtschaft | Yes, XLSX | **None found** | **Use, clarify licence** |
 | LfU water-quality stations (WGMN) | Yes, CSV, rolling ~2 years | Not checked per file | Use; archive forward |
 | LfU APW (groundwater, river chemistry) | Not shown | dl-de/by-2.0 on the chemistry page | **Gap: no scripted export found** |
-| IGB FRED Spree series | **No, contact-gated** | – | Ask IGB |
-| FGG Elbe FIS | Not tested beyond start page | Click-through terms | Needs your decision |
+| IGB FRED Spree series | **No, contact-gated** | – | Not used (decision 5) |
+| FGG Elbe FIS | Not tested beyond start page | Click-through terms | **Pending**, restrictive terms (decision 6) |
 | Saxony (LfULG) | **No**, download needs login; iDA is a JS app | – | Skip; use Spreewitz |
 | PEGELONLINE | Yes, REST | Not checked | Live widget only |
 | CAMELS-DE 1.1.0 (Zenodo) | Yes, one 2.2 GB ZIP | CC BY 4.0 | Cross-check; Spree gauges not confirmed |
@@ -106,7 +106,7 @@ Interactive version: [figures/coverage.html](figures/coverage.html)
    water temperature (Berlin), sulfate and conductivity (Berlin).
 2. **Secondary:** oxygen, pH, iron at Sophienwerder; drought index.
 3. **Out of scope:** upstream sulfate and iron (decision 1).
-4. **Drop unless solved:** groundwater levels, pit-lake satellite growth.
+4. **Dropped for now:** groundwater levels, pit-lake satellite growth (decision 2).
 
 Level is omitted from analysis (weirs). Conductivity as sulfate proxy must be tested on Berlin pairs first.
 
@@ -115,6 +115,22 @@ Level is omitted from analysis (weirs). Conductivity as sulfate proxy must be te
    profile from the mining area to Berlin for these two, and must say so. Iron is mostly retained or
    settles upstream (reported for the Spremberg reservoir by LMBV), so Berlin iron does not represent the
    "brown Spree"; that part of the story rests on events and cited reports.
+
+2. **29 Nov 2026:** Proposed stations and parameters approved. Groundwater levels and satellite pit-lake growth
+   are dropped for now.
+3. **29 Nov 2026:** Spreewitz stays. Raw years are flagged; licence to be confirmed before publishing.
+4. **29 Nov 2026:** Torben will ask Wasserportal Berlin and Statistik der Kohlenwirtschaft about licences. Until
+   they reply, downloads are scripted but their data are not committed or published.
+5. **29 Nov 2026:** IGB FRED will not be asked; the series is not used.
+6. **Pending: FGG Elbe.** Torben said to click through the terms. The terms, read but not accepted, forbid passing
+   the data to third parties and commercial use, and require sending any publication to the FGG Elbe office.
+   Nothing was accepted or downloaded, because this restricts what a public CC BY repository may contain.
+7. **29 Nov 2026:** "Brown Spree" is marked by the founding of the "Klare Spree" alliance, shown as 2012.
+8. **29 Nov 2026:** Events without a confirmed day show only the year.
+9. **29 Nov 2026:** Whether 2022 counts as a drought event is decided from our own data in Phase 2.
+10. **29 Nov 2026:** Notebook 07 uses the UBA mine-water share at Cottbus (p. 24), not the press-release phrase.
+11. **29 Nov 2026:** Sophienwerder discharge before 1998 is kept and flagged as a possible break; trends are run with
+    and without it. The reported cause is still unchecked.
 
 ## Not done
 - No dataset beyond those in `coverage.csv` was downloaded in full or quality-checked.
