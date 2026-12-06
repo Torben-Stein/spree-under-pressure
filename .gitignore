@@ -14,3 +14,5 @@ data/raw/
 data/processed/*.parquet
 
 **/*.quarto_ipynb
+report/_output/
+report/.quarto/
