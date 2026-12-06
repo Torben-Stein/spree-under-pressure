@@ -120,7 +120,8 @@ Level is omitted from analysis (weirs). Conductivity as sulfate proxy must be te
    are dropped for now.
 3. **29 Nov 2026:** Spreewitz stays. Raw years are flagged; licence to be confirmed before publishing.
 4. **29 Nov 2026:** Torben will ask Wasserportal Berlin and Statistik der Kohlenwirtschaft about licences. Until
-   they reply, downloads are scripted but their data are not committed or published.
+   they reply, downloads are scripted but their data are not committed or published. Deferred: no emails
+   for now, so these data wait and the openly licensed sources (DWD, then LfU discharge) come first.
 5. **29 Nov 2026:** IGB FRED will not be asked; the series is not used.
 6. **29 Nov 2026: FGG Elbe.** Torben accepted the terms (no passing data to third parties, no commercial use,
    name the source, send publications to the FGG Elbe office). Guest access was then opened to list stations.
