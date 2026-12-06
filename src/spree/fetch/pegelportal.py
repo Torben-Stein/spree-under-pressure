@@ -1,5 +1,6 @@
 """Daily discharge embedded in LfU Brandenburg Pegelportal pages (not an API: may break)."""
 
+import html
 import re
 
 import pandas as pd
@@ -43,3 +44,38 @@ def fetch(f: Fetcher, stations: dict[str, str]) -> pd.DataFrame:
             )
         )
     return pd.concat(out, ignore_index=True)
+
+
+_META = re.compile(
+    r"Pegelname: (?P<name>.*?) Betreiber: (?P<operator>.*?) Gew.sser: (?P<water>.*?) "
+    r"Lage am Gew.sser: (?P<km>[\d,]+) km.*?Einzugsgebietsfl.che: (?P<area>[\d.,]+) km"
+    r".*?EPSG:25833\): (?P<x>\d+), (?P<y>\d+)"
+)
+
+
+def parse_metadata(text: str) -> dict:
+    """Position (EPSG:25833), river km, catchment and fault notice from a gauge page."""
+    t = re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<script.*?</script>", "", text))
+    t = re.sub(r"\s+", " ", html.unescape(t))
+    m = _META.search(t)
+    if not m:
+        raise ValueError("station metadata not found")
+    d = m.groupdict()
+    return {
+        "name": d["name"],
+        "operator": d["operator"],
+        "water": d["water"],
+        "river_km": float(d["km"].replace(",", ".")),
+        "catchment_km2": float(d["area"].replace(".", "").replace(",", ".")),
+        "x": int(d["x"]),
+        "y": int(d["y"]),
+        "fault_notice": "liegt eine Störungsinformation" in t,
+    }
+
+
+def metadata(f: Fetcher, stations: dict[str, str]) -> pd.DataFrame:
+    rows = []
+    for pkz, name in stations.items():
+        text = f.get(f"pegelportal/{pkz}.html", URL.format(pkz)).decode("latin-1")
+        rows.append({"station_id": pkz, "station": name, **parse_metadata(text)})
+    return pd.DataFrame(rows)

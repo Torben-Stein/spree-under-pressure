@@ -25,7 +25,7 @@ Interactive version: [figures/coverage.html](figures/coverage.html)
 | LMBV iron reports | PDF tables detected | Not checked | Stretch |
 | UFZ drought monitor | Yes, historical ZIP | Not checked | Optional |
 | UBA Texte 90/2023 | PDF | Not checked | Curated table with pages |
-| OSM via Overpass | Failed (406, then 502) | Not checked | Use Geofabrik extract |
+| OSM via Overpass | Yes (29 Nov 2026; earlier attempts failed) | ODbL (confirmed on openstreetmap.org/copyright) | **Use**: `data/reference/map.geojson` |
 | Brandenburg INSPIRE WFS | Not confirmed | Not checked | Open |
 | HYRAS grids | Directory listed | CC BY 4.0 (DWD) | Optional |
 
@@ -146,6 +146,10 @@ Level is omitted from analysis (weirs). Conductivity as sulfate proxy must be te
 - The limits are ours. They catch impossible values only, not drift or small errors.
 - FAO grass evapotranspiration starts in 1991, so the climatic water balance does too.
 - WGMN is not in the pipeline (decision 12).
+
+- **Hohenbinde** is listed by LfU on the Müggelspree section, so it may not see the whole river. Leibsch UP has the
+  same limit. Notebook 02 says so.
+- **Cottbus** page carried a fault notice on 29 Nov 2026.
 
 ## Not done
 - No dataset beyond those in `coverage.csv` was downloaded in full or quality-checked.
