@@ -98,16 +98,23 @@ Interactive version: [figures/coverage.html](figures/coverage.html)
 | Climate | Görlitz, Cottbus, Lindenberg, Berlin-Tempelhof; Kubschütz and Doberlug-Kirchhain as checks |
 | Temperature, conductivity, oxygen, pH | Sophienwerder, Rahnsdorf (Berlin); WGMN Spremberg, Neuhausen, Leibsch, Beeskow (recent only) |
 | Sulfate | Rahnsdorf, Baumschulenweg, Sophienwerder |
-| Iron | Sophienwerder; upstream only if PDFs or APW are solved |
+| Iron | Sophienwerder (continuous from 1994); other Berlin stations only where sampled |
 
 ## Proposed parameters
 
 1. **Keep:** discharge, air temperature, precipitation, evapotranspiration/water balance, lignite output,
    water temperature (Berlin), sulfate and conductivity (Berlin).
 2. **Secondary:** oxygen, pH, iron at Sophienwerder; drought index.
-3. **Drop unless solved:** groundwater levels, upstream sulfate and iron, pit-lake satellite growth.
+3. **Out of scope:** upstream sulfate and iron (decision 1).
+4. **Drop unless solved:** groundwater levels, pit-lake satellite growth.
 
 Level is omitted from analysis (weirs). Conductivity as sulfate proxy must be tested on Berlin pairs first.
+
+## Decisions
+1. **29 Nov 2026:** Sulfate and iron are limited to Berlin. Consequence: notebook 04 cannot show a longitudinal
+   profile from the mining area to Berlin for these two, and must say so. Iron is mostly retained or
+   settles upstream (reported for the Spremberg reservoir by LMBV), so Berlin iron does not represent the
+   "brown Spree"; that part of the story rests on events and cited reports.
 
 ## Not done
 - No dataset beyond those in `coverage.csv` was downloaded in full or quality-checked.
