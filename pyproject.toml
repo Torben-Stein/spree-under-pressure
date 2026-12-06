@@ -1,0 +1,32 @@
+[project]
+name = "spree"
+version = "0.0.1"
+description = "A data story on the river Spree and the Lausitz coal transition"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+    "altair>=5.4",
+    "httpx>=0.27",
+    "openpyxl>=3.1",
+    "pandas>=2.2",
+    "pyarrow>=16",
+    "pyyaml>=6",
+    "vl-convert-python>=1.6",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/spree"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

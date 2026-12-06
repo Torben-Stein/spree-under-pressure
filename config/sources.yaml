@@ -1,0 +1,6 @@
+# Endpoints verified in Phase 0.
+dwd_daily: https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/
+pegelportal_brandenburg: https://pegelportal.brandenburg.de/messstelle.php
+wasserportal_berlin: https://wasserportal.berlin.de/station.php
+kohlenstatistik: https://kohlenstatistik.de/braunkohle/
+pegelonline: https://www.pegelonline.wsv.de/webservices/rest-api/v2/

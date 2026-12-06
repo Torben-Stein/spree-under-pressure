@@ -1,0 +1,8 @@
+# Proposed in Phase 0; see docs/data_audit.md. Not used by any pipeline yet.
+discharge:
+  pegelportal_brandenburg: {spreewitz: "5828200", spremberg: "5820900", braesinchen: "5828000",
+    cottbus: "5821000", luebben: "5823800", leibsch_up: "5824700", beeskow_up: "5825500", hohenbinde: "5827000"}
+  wasserportal_berlin: {sophienwerder: "5827700"}
+climate_dwd: {goerlitz: "01684", cottbus: "00880", lindenberg: "03015", berlin_tempelhof: "00433"}
+water_quality_berlin_daily: {rahnsdorf: "111", sophienwerder: "161"}
+water_quality_berlin_samples: {rahnsdorf: "110", baumschulenweg: "130", sophienwerder: "160"}
