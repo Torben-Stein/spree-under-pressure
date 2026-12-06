@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Outlook to 2038: what can, and cannot, be said – Spree under Pressure</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js" integrity="sha384-ZvpUoO/+PpLXR1lu4jmpXWu80pZlYUAfxl5NsBMWOEPSjUn/6Z/hRTt8+pR6L4N2" crossorigin="anonymous"></script><script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-3bf9306323471c45a3cca0d0d39c4f9a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script src="https://cdn.jsdelivr.net/npm/requirejs@2.3.6/require.min.js" integrity="sha384-c9c+LnTbwQ3aujuU7ULEPVvgLs+Fn6fJUvIGTsuu1ZcCf11fiEubah0ttpca4ntM sha384-6V1/AdqZRWk1KAlWbKBlGhN7VG4iE/yAZcO6NZPMF8od0vukrvr0tg4qY6NSrItx" crossorigin="anonymous"></script>
+
+<script type="application/javascript">define('jquery', [],function() {return window.jQuery;})</script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Spree under Pressure</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../notebooks/00_the_river_and_the_region.html"> 
+<span class="menu-text">The region</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../notebooks/01_climate_since_1990.html"> 
+<span class="menu-text">Climate</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../notebooks/02_how_much_water.html"> 
+<span class="menu-text">Water</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="../notebooks/07_outlook_2038.html" aria-current="page"> 
+<span class="menu-text">Outlook</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../docs/glossary.html"> 
+<span class="menu-text">Glossary</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../credits.html"> 
+<span class="menu-text">Data and credits</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#air-temperature" id="toc-air-temperature" class="nav-link active" data-scroll-target="#air-temperature">Air temperature</a></li>
+  <li><a href="#river-flow-at-bräsinchen" id="toc-river-flow-at-bräsinchen" class="nav-link" data-scroll-target="#river-flow-at-bräsinchen">River flow at Bräsinchen</a></li>
+  <li><a href="#did-this-method-work-in-the-past" id="toc-did-this-method-work-in-the-past" class="nav-link" data-scroll-target="#did-this-method-work-in-the-past">Did this method work in the past?</a></li>
+  <li><a href="#scenario-the-mine-water-falls-away" id="toc-scenario-the-mine-water-falls-away" class="nav-link" data-scroll-target="#scenario-the-mine-water-falls-away">Scenario: the mine water falls away</a></li>
+  <li><a href="#how-our-extrapolation-compares-with-uba" id="toc-how-our-extrapolation-compares-with-uba" class="nav-link" data-scroll-target="#how-our-extrapolation-compares-with-uba">How our extrapolation compares with UBA</a></li>
+  <li><a href="#what-this-does-and-does-not-show" id="toc-what-this-does-and-does-not-show" class="nav-link" data-scroll-target="#what-this-does-and-does-not-show">What this does and does not show</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Outlook to 2038: what can, and cannot, be said</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Coal mining in the Lausitz must end by 2038 at the latest. This page does three <strong>different</strong> things and keeps them apart:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Look</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dots and solid line</td>
+<td><strong>Observed</strong> values</td>
+</tr>
+<tr class="even">
+<td>Dashed line and shading</td>
+<td><strong>Extrapolation</strong>: what if the past pattern simply continued?</td>
+</tr>
+<tr class="odd">
+<td>Squares and diamonds</td>
+<td><strong>Scenarios</strong>: a published model, and a simple what-if of our own</td>
+</tr>
+</tbody>
+</table>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>How to read this forecast
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>An extrapolation knows nothing about the end of mining. It cannot see that the pumped water will stop, because that has not happened in the data yet. The shading is a range for a <strong>single year</strong>, not for the trend.</p>
+</div>
+</div>
+<div id="c02" class="cell" data-execution_count="1">
+<details class="code-fold">
+<summary>Show code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> altair <span class="im">as</span> alt</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> IPython.display <span class="im">import</span> Markdown</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> spree.analysis.climate <span class="im">import</span> regional</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> spree.analysis.discharge <span class="im">import</span> annual, select</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> spree.analysis.outlook <span class="im">import</span> backtest, extrapolate</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> spree.pipeline <span class="im">import</span> ROOT</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> spree.viz.charts <span class="im">import</span> forecast, scenario_dots</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> spree.viz.theme <span class="im">import</span> save_figure</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>END <span class="op">=</span> <span class="dv">2038</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>monthly <span class="op">=</span> pd.read_parquet(ROOT <span class="op">/</span> <span class="st">"data/processed/monthly.parquet"</span>)</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>LAST_T <span class="op">=</span> <span class="bu">int</span>(monthly[<span class="st">"month"</span>].dt.year.<span class="bu">max</span>()) <span class="op">-</span> <span class="dv">1</span></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>temp <span class="op">=</span> regional(monthly, <span class="st">"air_temperature"</span>)</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>temp <span class="op">=</span> temp[temp[<span class="st">"year"</span>].between(<span class="dv">1990</span>, LAST_T)]</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>stats <span class="op">=</span> annual(select(pd.read_parquet(ROOT <span class="op">/</span> <span class="st">"data/processed/daily.parquet"</span>)))</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>uba <span class="op">=</span> pd.read_csv(ROOT <span class="op">/</span> <span class="st">"data/reference/uba_scenarios.csv"</span>)</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>fc_temp <span class="op">=</span> extrapolate(temp[<span class="st">"year"</span>], temp[<span class="st">"value"</span>], END)</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>bras <span class="op">=</span> stats[stats[<span class="st">"station"</span>] <span class="op">==</span> <span class="st">"Bräsinchen"</span>]</span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>fc_q <span class="op">=</span> {</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>    s: extrapolate(bras[bras.year <span class="op">&gt;=</span> s].year, bras[bras.year <span class="op">&gt;=</span> s].mq, END, log<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> s <span class="kw">in</span> (<span class="dv">1991</span>, <span class="dv">1996</span>)</span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>bt_t <span class="op">=</span> {c: backtest(temp[<span class="st">"year"</span>], temp[<span class="st">"value"</span>], c) <span class="cf">for</span> c <span class="kw">in</span> (<span class="dv">2010</span>, <span class="dv">2015</span>)}</span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>bt_q <span class="op">=</span> {c: backtest(bras[<span class="st">"year"</span>], bras[<span class="st">"mq"</span>], c, log<span class="op">=</span><span class="va">True</span>) <span class="cf">for</span> c <span class="kw">in</span> (<span class="dv">2010</span>, <span class="dv">2015</span>)}</span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>cot <span class="op">=</span> stats[stats[<span class="st">"station"</span>] <span class="op">==</span> <span class="st">"Cottbus"</span>]</span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>RECENT <span class="op">=</span> cot[<span class="st">"year"</span>].<span class="bu">max</span>() <span class="op">-</span> <span class="dv">9</span>  <span class="co"># last ten hydrological years</span></span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>recent <span class="op">=</span> cot[cot[<span class="st">"year"</span>] <span class="op">&gt;=</span> RECENT]</span>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a>share <span class="op">=</span> uba[uba[<span class="st">"station"</span>] <span class="op">==</span> <span class="st">"Cottbus"</span>].set_index(<span class="st">"condition"</span>)[<span class="st">"value"</span>] <span class="op">/</span> <span class="dv">100</span></span>
+<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a>mean_now, dry_now <span class="op">=</span> recent[<span class="st">"mq"</span>].mean(), recent[<span class="st">"summer"</span>].nsmallest(<span class="dv">3</span>).mean()</span>
+<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a>mean_cut, dry_cut <span class="op">=</span> mean_now <span class="op">*</span> (<span class="dv">1</span> <span class="op">-</span> share[<span class="st">"share_mean"</span>]), dry_now <span class="op">*</span> (<span class="dv">1</span> <span class="op">-</span> share[<span class="st">"share_dry_summer"</span>])</span>
+<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a>b <span class="op">=</span> uba[(uba[<span class="st">"station"</span>] <span class="op">==</span> <span class="st">"Bräsinchen"</span>)].set_index([<span class="st">"phase"</span>, <span class="st">"condition"</span>])[<span class="st">"value"</span>]</span>
+<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a>t38, q91, q96 <span class="op">=</span> fc_temp.iloc[<span class="op">-</span><span class="dv">1</span>], fc_q[<span class="dv">1991</span>].iloc[<span class="op">-</span><span class="dv">1</span>], fc_q[<span class="dv">1996</span>].iloc[<span class="op">-</span><span class="dv">1</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div id="c03" class="cell" data-execution_count="2">
+<details class="code-fold">
+<summary>Show code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>Markdown(<span class="ss">f"""</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="ss">### Key takeaways</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="ss">- **Air temperature:** if the 1990–</span><span class="sc">{</span>LAST_T<span class="sc">}</span><span class="ss"> pattern continued, 2038 would be around </span><span class="sc">{</span>t38<span class="sc">.</span>mid<span class="sc">:.1f}</span><span class="ss"> °C</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="ss">  (a single year between </span><span class="sc">{</span>t38<span class="sc">.</span>low<span class="sc">:.1f}</span><span class="ss"> and </span><span class="sc">{</span>t38<span class="sc">.</span>high<span class="sc">:.1f}</span><span class="ss">). Average 1991–2020: </span><span class="sc">{</span>temp<span class="sc">.</span>normal<span class="sc">.</span>iloc[<span class="dv">0</span>]<span class="sc">:.1f}</span><span class="ss"> °C.</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="ss">- **River flow at Bräsinchen:** extrapolation gives </span><span class="sc">{</span>q91<span class="sc">.</span>mid<span class="sc">:.0f}</span><span class="ss"> m³/s for 2038 if we start in 1991 and</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="ss">  </span><span class="sc">{</span>q96<span class="sc">.</span>mid<span class="sc">:.0f}</span><span class="ss"> if we start in 1996, each with a range of roughly </span><span class="sc">{</span><span class="bu">min</span>(q91.low, q96.low)<span class="sc">:.0f}</span><span class="ss"> to </span><span class="sc">{</span><span class="bu">max</span>(q91.high, q96.high)<span class="sc">:.0f}</span><span class="ss">.</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="ss">  A trend line cannot tell us much here.</span></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="ss">- **The published UBA model** expects mean flow at Bräsinchen to fall from </span><span class="sc">{</span>b[<span class="st">"Phase 5"</span>, <span class="st">"mean"</span>]<span class="sc">:.1f}</span><span class="ss"> m³/s (2020–2040)</span></span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="ss">  to </span><span class="sc">{</span>b[<span class="st">"Phase 6"</span>, <span class="st">"mean"</span>]<span class="sc">:.1f}</span><span class="ss"> (2040–2070), because mine water ends and pits are flooded.</span></span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="ss">- **The end of mining is not a switch in 2038.** UBA expects mine-water discharge to fall before 2040, fall clearly</span></span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="ss">  in 2040–2070 and end after 2070 (p. 24).</span></span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a><span class="ss">"""</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<section id="key-takeaways" class="level3 cell-output cell-output-display cell-output-markdown" data-execution_count="2">
+<h3 class="anchored" data-anchor-id="key-takeaways">Key takeaways</h3>
+<ul>
+<li><strong>Air temperature:</strong> if the 1990–2025 pattern continued, 2038 would be around 11.6 °C (a single year between 9.9 and 12.5). Average 1991–2020: 9.8 °C.</li>
+<li><strong>River flow at Bräsinchen:</strong> extrapolation gives 8 m³/s for 2038 if we start in 1991 and 9 if we start in 1996, each with a range of roughly 5 to 21. A trend line cannot tell us much here.</li>
+<li><strong>The published UBA model</strong> expects mean flow at Bräsinchen to fall from 12.7 m³/s (2020–2040) to 8.1 (2040–2070), because mine water ends and pits are flooded.</li>
+<li><strong>The end of mining is not a switch in 2038.</strong> UBA expects mine-water discharge to fall before 2040, fall clearly in 2040–2070 and end after 2070 (p.&nbsp;24).</li>
+</ul>
+</section>
+</div>
+<section id="air-temperature" class="level2">
+<h2 class="anchored" data-anchor-id="air-temperature">Air temperature</h2>
+<div id="c05" class="cell" data-execution_count="3">
+<details class="code-fold">
+<summary>Show code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>c <span class="op">=</span> forecast(temp, fc_temp, <span class="st">"Annual mean (°C)"</span>, zero<span class="op">=</span><span class="va">False</span>).properties(</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    title<span class="op">=</span>alt.TitleParams(</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>        <span class="ss">f"If the trend simply continued, 2038 would be near </span><span class="sc">{</span>t38<span class="sc">.</span>mid<span class="sc">:.1f}</span><span class="ss"> °C"</span>,</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>        subtitle<span class="op">=</span>[</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>            <span class="st">"Annual mean air temperature, four stations. Dashed: extrapolation; shaded: 90 </span><span class="sc">% s</span><span class="st">ingle-year range."</span>,</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>            <span class="st">"Data basis: Deutscher Wetterdienst (CC BY 4.0), own calculation."</span>,</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>        ],</span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>save_figure(c, <span class="st">"07_temperature"</span>)</span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>c</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display" data-execution_count="3">
+
+<style>
+  #altair-viz-31abfeef727f440db08095db5e47c309.vega-embed {
+    width: 100%;
+    display: flex;
+  }
+
+  #altair-viz-31abfeef727f440db08095db5e47c309.vega-embed details,
+  #altair-viz-31abfeef727f440db08095db5e47c309.vega-embed details summary {
+    position: relative;
+  }
+</style>
+<div id="altair-viz-31abfeef727f440db08095db5e47c309"></div>
+<script type="text/javascript">
+  var VEGA_DEBUG = (typeof VEGA_DEBUG == "undefined") ? {} : VEGA_DEBUG;
+  (function(spec, embedOpt){
+    let outputDiv = document.currentScript.previousElementSibling;
+    if (outputDiv.id !== "altair-viz-31abfeef727f440db08095db5e47c309") {
+      outputDiv = document.getElementById("altair-viz-31abfeef727f440db08095db5e47c309");
+    }
+
+    const paths = {
+      "vega": "https://cdn.jsdelivr.net/npm/vega@5?noext",
+      "vega-lib": "https://cdn.jsdelivr.net/npm/vega-lib?noext",
+      "vega-lite": "https://cdn.jsdelivr.net/npm/vega-lite@5.20.1?noext",
+      "vega-embed": "https://cdn.jsdelivr.net/npm/vega-embed@6?noext",
+    };
+
+    function maybeLoadScript(lib, version) {
+      var key = `${lib.replace("-", "")}_version`;
+      return (VEGA_DEBUG[key] == version) ?
+        Promise.resolve(paths[lib]) :
+        new Promise(function(resolve, reject) {
+          var s = document.createElement('script');
+          document.getElementsByTagName("head")[0].appendChild(s);
+          s.async = true;
+          s.onload = () => {
+            VEGA_DEBUG[key] = version;
+            return resolve(paths[lib]);
+          };
+          s.onerror = () => reject(`Error loading script: ${paths[lib]}`);
+          s.src = paths[lib];
+        });
+    }
+
+    function showError(err) {
+      outputDiv.innerHTML = `<div class="error" style="color:red;">${err}</div>`;
+      throw err;
+    }
+
+    function displayChart(vegaEmbed) {
+      vegaEmbed(outputDiv, spec, embedOpt)
+        .catch(err => showError(`Javascript Error: ${err.message}<br>This usually means there's a typo in your chart specification. See the javascript console for the full traceback.`));
+    }
+
+    if(typeof define === "function" && define.amd) {
+      requirejs.config({paths});
+      let deps = ["vega-embed"];
+      require(deps, displayChart, err => showError(`Error loading script: ${err.message}`));
+    } else {
+      maybeLoadScript("vega", "5")
+        .then(() => maybeLoadScript("vega-lite", "5.20.1"))
+        .then(() => maybeLoadScript("vega-embed", "6"))
+        .catch(showError)
+        .then(() => displayChart(vegaEmbed));
+    }
+  })({"background": "#ffffff", "width": 640, "height": 260, "config": {"font": "Arial", "view": {"stroke": null}, "title": {"anchor": "start", "frame": "group", "fontSize": 17, "fontWeight": 600, "color": "#1f2a30", "subtitleColor": "#5f6b72", "subtitleFontSize": 12, "offset": 14}, "axis": {"labelColor": "#5f6b72", "titleColor": "#5f6b72", "labelFontSize": 11, "gridColor": "#e6eaec", "domain": false, "ticks": false, "titleFontWeight": "normal"}, "axisX": {"grid": false}}, "layer": [{"data": {"name": "data-79f8519eed22f407216df9439c289fee"}, "mark": {"type": "area", "color": "#c8502d", "opacity": 0.18}, "encoding": {"x": {"axis": {"format": "d"}, "field": "year", "scale": {"domain": [1990, 2039]}, "title": null, "type": "quantitative"}, "y": {"field": "low", "type": "quantitative"}, "y2": {"field": "high"}}}, {"data": {"name": "data-855a958c1d1df3637cbd724c73869629"}, "mark": {"type": "line", "color": "#1f2a30", "strokeJoin": "round", "strokeWidth": 1.5}, "encoding": {"x": {"axis": {"format": "d"}, "field": "year", "scale": {"domain": [1990, 2039]}, "title": null, "type": "quantitative"}, "y": {"field": "value", "scale": {"zero": false}, "title": "Annual mean (\u00b0C)", "type": "quantitative"}}}, {"data": {"name": "data-855a958c1d1df3637cbd724c73869629"}, "mark": {"type": "circle", "color": "#1f2a30", "opacity": 1, "size": 36}, "encoding": {"tooltip": [{"field": "year", "type": "ordinal"}, {"field": "value", "format": ".1f", "type": "quantitative"}], "x": {"axis": {"format": "d"}, "field": "year", "scale": {"domain": [1990, 2039]}, "title": null, "type": "quantitative"}, "y": {"field": "value", "type": "quantitative"}}}, {"data": {"name": "data-79f8519eed22f407216df9439c289fee"}, "mark": {"type": "line", "color": "#c8502d", "strokeDash": [6, 4], "strokeWidth": 2}, "encoding": {"tooltip": [{"field": "year", "type": "ordinal"}, {"field": "mid", "format": ".1f", "type": "quantitative"}, {"field": "low", "format": ".1f", "type": "quantitative"}, {"field": "high", "format": ".1f", "type": "quantitative"}], "x": {"axis": {"format": "d"}, "field": "year", "scale": {"domain": [1990, 2039]}, "title": null, "type": "quantitative"}, "y": {"field": "mid", "type": "quantitative"}}}], "title": {"text": "If the trend simply continued, 2038 would be near 11.6 \u00b0C", "subtitle": ["Annual mean air temperature, four stations. Dashed: extrapolation; shaded: 90 % single-year range.", "Data basis: Deutscher Wetterdienst (CC BY 4.0), own calculation."]}, "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json", "datasets": {"data-79f8519eed22f407216df9439c289fee": [{"year": 2026, "mid": 10.980569368837308, "low": 9.26256801436608, "high": 11.944680647301697}, {"year": 2027, "mid": 11.0298534241157, "low": 9.41081229295033, "high": 11.96535111359175}, {"year": 2028, "mid": 11.079137479394092, "low": 9.462247982537912, "high": 12.04492195310879}, {"year": 2029, "mid": 11.128421534672484, "low": 9.555917125657967, "high": 12.089915084956363}, {"year": 2030, "mid": 11.177705589950861, "low": 9.636586597063532, "high": 12.121920833484081}, {"year": 2031, "mid": 11.226989645229253, "low": 9.489682076650507, "high": 12.190855845872344}, {"year": 2032, "mid": 11.276273700507645, "low": 9.646506881126022, "high": 12.281472353892912}, {"year": 2033, "mid": 11.325557755786036, "low": 9.685210485072375, "high": 12.279195055141408}, {"year": 2034, "mid": 11.374841811064414, "low": 9.938359095316162, "high": 12.364126285935368}, {"year": 2035, "mid": 11.424125866342806, "low": 9.799153682567953, "high": 12.417416771033517}, {"year": 2036, "mid": 11.473409921621197, "low": 9.759162660054796, "high": 12.457186967222365}, {"year": 2037, "mid": 11.522693976899589, "low": 9.776313921365508, "high": 12.548845030716892}, {"year": 2038, "mid": 11.571978032177967, "low": 9.879944514835946, "high": 12.502191947592323}], "data-855a958c1d1df3637cbd724c73869629": [{"year": 1990, "anomaly": 0.39985513334922373, "stations": 4, "normal": 9.842591423230397, "value": 10.24244655657962}, {"year": 1991, "anomaly": -0.889551708688666, "stations": 4, "normal": 9.842591423230397, "value": 8.953039714541731}, {"year": 1992, "anomaly": 0.18840868491445528, "stations": 4, "normal": 9.842591423230397, "value": 10.031000108144852}, {"year": 1993, "anomaly": -0.9218040128361311, "stations": 4, "normal": 9.842591423230397, "value": 8.920787410394265}, {"year": 1994, "anomaly": 0.1846296789201407, "stations": 4, "normal": 9.842591423230397, "value": 10.027221102150538}, {"year": 1995, "anomaly": -0.5319028991648569, "stations": 4, "normal": 9.842591423230397, "value": 9.31068852406554}, {"year": 1996, "anomaly": -2.4005878853488, "stations": 4, "normal": 9.842591423230397, "value": 7.442003537881597}, {"year": 1997, "anomaly": -0.585527451136183, "stations": 4, "normal": 9.842591423230397, "value": 9.257063972094214}, {"year": 1998, "anomaly": -0.2338185417659835, "stations": 4, "normal": 9.842591423230397, "value": 9.608772881464414}, {"year": 1999, "anomaly": 0.29941574522838454, "stations": 4, "normal": 9.842591423230397, "value": 10.142007168458782}, {"year": 2000, "anomaly": 0.7523565899941729, "stations": 4, "normal": 9.842591423230397, "value": 10.59494801322457}, {"year": 2001, "anomaly": -0.5527181513409958, "stations": 4, "normal": 9.842591423230397, "value": 9.289873271889402}, {"year": 2002, "anomaly": 0.003329115684093331, "stations": 4, "normal": 9.842591423230397, "value": 9.845920538914491}, {"year": 2003, "anomaly": -0.25081642963080597, "stations": 4, "normal": 9.842591423230397, "value": 9.591774993599591}, {"year": 2004, "anomaly": -0.45517531273725664, "stations": 4, "normal": 9.842591423230397, "value": 9.38741611049314}, {"year": 2005, "anomaly": -0.39803673173014165, "stations": 4, "normal": 9.842591423230397, "value": 9.444554691500255}, {"year": 2006, "anomaly": 0.3164310742094387, "stations": 4, "normal": 9.842591423230397, "value": 10.159022497439835}, {"year": 2007, "anomaly": 0.6451895547521942, "stations": 4, "normal": 9.842591423230397, "value": 10.487780977982592}, {"year": 2008, "anomaly": 0.3709326312746084, "stations": 4, "normal": 9.842591423230397, "value": 10.213524054505005}, {"year": 2009, "anomaly": -0.18748277627699128, "stations": 4, "normal": 9.842591423230397, "value": 9.655108646953405}, {"year": 2010, "anomaly": -1.5398971707982412, "stations": 4, "normal": 9.842591423230397, "value": 8.302694252432156}, {"year": 2011, "anomaly": 0.3331934270000172, "stations": 4, "normal": 9.842591423230397, "value": 10.175784850230414}, {"year": 2012, "anomaly": -0.2224036374190015, "stations": 4, "normal": 9.842591423230397, "value": 9.620187785811396}, {"year": 2013, "anomaly": -0.5361513310644987, "stations": 4, "normal": 9.842591423230397, "value": 9.306440092165898}, {"year": 2014, "anomaly": 1.0638165068771301, "stations": 4, "normal": 9.842591423230397, "value": 10.906407930107527}, {"year": 2015, "anomaly": 0.913538729099352, "stations": 4, "normal": 9.842591423230397, "value": 10.75613015232975}, {"year": 2016, "anomaly": 0.3393998324858307, "stations": 4, "normal": 9.842591423230397, "value": 10.181991255716227}, {"year": 2017, "anomaly": 0.26403716099899377, "stations": 4, "normal": 9.842591423230397, "value": 10.10662858422939}, {"year": 2018, "anomaly": 1.3159166412857317, "stations": 4, "normal": 9.842591423230397, "value": 11.158508064516129}, {"year": 2019, "anomaly": 1.4356356633031409, "stations": 4, "normal": 9.842591423230397, "value": 11.278227086533537}, {"year": 2020, "anomaly": 1.2796430039108713, "stations": 4, "normal": 9.842591423230397, "value": 11.122234427141269}, {"year": 2021, "anomaly": -0.034432821079859455, "stations": 4, "normal": 9.842591423230397, "value": 9.808158602150538}, {"year": 2022, "anomaly": 1.1274292180906471, "stations": 4, "normal": 9.842591423230397, "value": 10.970020641321044}, {"year": 2023, "anomaly": 1.3356550245422585, "stations": 4, "normal": 9.842591423230397, "value": 11.178246447772656}, {"year": 2024, "anomaly": 2.013339317716335, "stations": 4, "normal": 9.842591423230397, "value": 11.855930740946732}, {"year": 2025, "anomaly": 0.7500367449723679, "stations": 4, "normal": 9.842591423230397, "value": 10.592628168202765}]}}, {"mode": "vega-lite"});
+</script>
+</div>
+</div>
+</section>
+<section id="river-flow-at-bräsinchen" class="level2">
+<h2 class="anchored" data-anchor-id="river-flow-at-bräsinchen">River flow at Bräsinchen</h2>
+<p>Bräsinchen is just below the Spremberg reservoir. We use it because the UBA tables give values for the same gauge. The two panels use the same method and differ only in the start year.</p>
+<div id="c07" class="cell" data-execution_count="4">
+<details class="code-fold">
+<summary>Show code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>obs <span class="op">=</span> bras.rename(columns<span class="op">=</span>{<span class="st">"mq"</span>: <span class="st">"value"</span>})[[<span class="st">"year"</span>, <span class="st">"value"</span>]]</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>panels <span class="op">=</span> [</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    forecast(obs[obs.year <span class="op">&gt;=</span> s], fc_q[s], <span class="st">"Mean flow (m³/s)"</span>, <span class="dv">300</span>, <span class="ss">f"From </span><span class="sc">{</span>s<span class="sc">}</span><span class="ss">"</span>)</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> s <span class="kw">in</span> (<span class="dv">1991</span>, <span class="dv">1996</span>)</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>]</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>c <span class="op">=</span> (</span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>    alt.hconcat(<span class="op">*</span>panels)</span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>    .resolve_scale(y<span class="op">=</span><span class="st">"shared"</span>)</span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>    .properties(</span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>        title<span class="op">=</span>alt.TitleParams(</span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>            <span class="st">"For river flow, the range is too wide to call a forecast"</span>,</span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>            subtitle<span class="op">=</span>[</span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>                <span class="st">"Mean flow per hydrological year, Bräsinchen. Dashed: extrapolation; shaded: 90 </span><span class="sc">% s</span><span class="st">ingle-year range."</span>,</span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>                <span class="st">"Data: LfU Brandenburg (Pegelportal), own calculation. Recent values are unchecked."</span>,</span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>            ],</span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>        )</span>
+<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a>save_figure(c, <span class="st">"07_discharge"</span>)</span>
+<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a>c</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display" data-execution_count="4">
+
+<style>
+  #altair-viz-966b919622d744a98f0c8c924bcc305d.vega-embed {
+    width: 100%;
+    display: flex;
+  }
+
+  #altair-viz-966b919622d744a98f0c8c924bcc305d.vega-embed details,
+  #altair-viz-966b919622d744a98f0c8c924bcc305d.vega-embed details summary {
+    position: relative;
+  }
+</style>
+<div id="altair-viz-966b919622d744a98f0c8c924bcc305d"></div>
+<script type="text/javascript">
+  var VEGA_DEBUG = (typeof VEGA_DEBUG == "undefined") ? {} : VEGA_DEBUG;
+  (function(spec, embedOpt){
+    let outputDiv = document.currentScript.previousElementSibling;
+    if (outputDiv.id !== "altair-viz-966b919622d744a98f0c8c924bcc305d") {
+      outputDiv = document.getElementById("altair-viz-966b919622d744a98f0c8c924bcc305d");
+    }
+
+    const paths = {
+      "vega": "https://cdn.jsdelivr.net/npm/vega@5?noext",
+      "vega-lib": "https://cdn.jsdelivr.net/npm/vega-lib?noext",
+      "vega-lite": "https://cdn.jsdelivr.net/npm/vega-lite@5.20.1?noext",
+      "vega-embed": "https://cdn.jsdelivr.net/npm/vega-embed@6?noext",
+    };
+
+    function maybeLoadScript(lib, version) {
+      var key = `${lib.replace("-", "")}_version`;
+      return (VEGA_DEBUG[key] == version) ?
+        Promise.resolve(paths[lib]) :
+        new Promise(function(resolve, reject) {
+          var s = document.createElement('script');
+          document.getElementsByTagName("head")[0].appendChild(s);
+          s.async = true;
+          s.onload = () => {
+            VEGA_DEBUG[key] = version;
+            return resolve(paths[lib]);
+          };
+          s.onerror = () => reject(`Error loading script: ${paths[lib]}`);
+          s.src = paths[lib];
+        });
+    }
+
+    function showError(err) {
+      outputDiv.innerHTML = `<div class="error" style="color:red;">${err}</div>`;
+      throw err;
+    }
+
+    function displayChart(vegaEmbed) {
+      vegaEmbed(outputDiv, spec, embedOpt)
+        .catch(err => showError(`Javascript Error: ${err.message}<br>This usually means there's a typo in your chart specification. See the javascript console for the full traceback.`));
+    }
+
+    if(typeof define === "function" && define.amd) {
+      requirejs.config({paths});
+      let deps = ["vega-embed"];
+      require(deps, displayChart, err => showError(`Error loading script: ${err.message}`));
+    } else {
+      maybeLoadScript("vega", "5")
+        .then(() => maybeLoadScript("vega-lite", "5.20.1"))
+        .then(() => maybeLoadScript("vega-embed", "6"))
+        .catch(showError)
+        .then(() => displayChart(vegaEmbed));
+    }
+  })({"background": "#ffffff", "width": 640, "height": 260, "config": {"font": "Arial", "view": {"stroke": null}, "title": {"anchor": "start", "frame": "group", "fontSize": 17, "fontWeight": 600, "color": "#1f2a30", "subtitleColor": "#5f6b72", "subtitleFontSize": 12, "offset": 14}, "axis": {"labelColor": "#5f6b72", "titleColor": "#5f6b72", "labelFontSize": 11, "gridColor": "#e6eaec", "domain": false, "ticks": false, "titleFontWeight": "normal"}, "axisX": {"grid": false}}, "hconcat": [{"layer": [{"data": {"name": "data-fea0100db5ea9f2d25ba1d566f686857"}, "mark": {"type": "area", "color": "#c8502d", "opacity": 0.18}, "encoding": {"x": {"axis": {"format": "d"}, "field": "year", "scale": {"domain": [1990, 2039]}, "title": null, "type": "quantitative"}, "y": {"field": "low", "type": "quantitative"}, "y2": {"field": "high"}}}, {"data": {"name": "data-a25bee7707ca5fca8260140ce8f3cf36"}, "mark": {"type": "line", "color": "#1f2a30", "strokeJoin": "round", "strokeWidth": 1.5}, "encoding": {"x": {"axis": {"format": "d"}, "field": "year", "scale": {"domain": [1990, 2039]}, "title": null, "type": "quantitative"}, "y": {"field": "value", "scale": {"zero": true}, "title": "Mean flow (m\u00b3/s)", "type": "quantitative"}}}, {"data": {"name": "data-a25bee7707ca5fca8260140ce8f3cf36"}, "mark": {"type": "circle", "color": "#1f2a30", "opacity": 1, "size": 36}, "encoding": {"tooltip": [{"field": "year", "type": "ordinal"}, {"field": "value", "format": ".1f", "type": "quantitative"}], "x": {"axis": {"format": "d"}, "field": "year", "scale": {"domain": [1990, 2039]}, "title": null, "type": "quantitative"}, "y": {"field": "value", "type": "quantitative"}}}, {"data": {"name": "data-fea0100db5ea9f2d25ba1d566f686857"}, "mark": {"type": "line", "color": "#c8502d", "strokeDash": [6, 4], "strokeWidth": 2}, "encoding": {"tooltip": [{"field": "year", "type": "ordinal"}, {"field": "mid", "format": ".1f", "type": "quantitative"}, {"field": "low", "format": ".1f", "type": "quantitative"}, {"field": "high", "format": ".1f", "type": "quantitative"}], "x": {"axis": {"format": "d"}, "field": "year", "scale": {"domain": [1990, 2039]}, "title": null, "type": "quantitative"}, "y": {"field": "mid", "type": "quantitative"}}}], "title": {"text": "From 1991", "fontSize": 13}, "width": 300}, {"layer": [{"data": {"name": "data-614a452c699e255ce9adc6cd6f41cd59"}, "mark": {"type": "area", "color": "#c8502d", "opacity": 0.18}, "encoding": {"x": {"axis": {"format": "d"}, "field": "year", "scale": {"domain": [1990, 2039]}, "title": null, "type": "quantitative"}, "y": {"field": "low", "type": "quantitative"}, "y2": {"field": "high"}}}, {"data": {"name": "data-e7525c65b8a6e071dc3f4697b0ef78e3"}, "mark": {"type": "line", "color": "#1f2a30", "strokeJoin": "round", "strokeWidth": 1.5}, "encoding": {"x": {"axis": {"format": "d"}, "field": "year", "scale": {"domain": [1990, 2039]}, "title": null, "type": "quantitative"}, "y": {"field": "value", "scale": {"zero": true}, "title": "Mean flow (m\u00b3/s)", "type": "quantitative"}}}, {"data": {"name": "data-e7525c65b8a6e071dc3f4697b0ef78e3"}, "mark": {"type": "circle", "color": "#1f2a30", "opacity": 1, "size": 36}, "encoding": {"tooltip": [{"field": "year", "type": "ordinal"}, {"field": "value", "format": ".1f", "type": "quantitative"}], "x": {"axis": {"format": "d"}, "field": "year", "scale": {"domain": [1990, 2039]}, "title": null, "type": "quantitative"}, "y": {"field": "value", "type": "quantitative"}}}, {"data": {"name": "data-614a452c699e255ce9adc6cd6f41cd59"}, "mark": {"type": "line", "color": "#c8502d", "strokeDash": [6, 4], "strokeWidth": 2}, "encoding": {"tooltip": [{"field": "year", "type": "ordinal"}, {"field": "mid", "format": ".1f", "type": "quantitative"}, {"field": "low", "format": ".1f", "type": "quantitative"}, {"field": "high", "format": ".1f", "type": "quantitative"}], "x": {"axis": {"format": "d"}, "field": "year", "scale": {"domain": [1990, 2039]}, "title": null, "type": "quantitative"}, "y": {"field": "mid", "type": "quantitative"}}}], "title": {"text": "From 1996", "fontSize": 13}, "width": 300}], "resolve": {"scale": {"y": "shared"}}, "title": {"text": "For river flow, the range is too wide to call a forecast", "subtitle": ["Mean flow per hydrological year, Br\u00e4sinchen. Dashed: extrapolation; shaded: 90 % single-year range.", "Data: LfU Brandenburg (Pegelportal), own calculation. Recent values are unchecked."]}, "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json", "datasets": {"data-fea0100db5ea9f2d25ba1d566f686857": [{"year": 2027, "mid": 9.139144578286322, "low": 5.652665276635252, "high": 18.795230296056328}, {"year": 2028, "mid": 9.056077637193193, "low": 5.780079188671821, "high": 18.0937067645924}, {"year": 2029, "mid": 8.973765702943838, "low": 5.529345323128838, "high": 18.080363532698836}, {"year": 2030, "mid": 8.89220191317723, "low": 5.493633929853133, "high": 17.693442788233536}, {"year": 2031, "mid": 8.811379467905407, "low": 5.442240273869024, "high": 17.56641857274977}, {"year": 2032, "mid": 8.731291628946309, "low": 5.3487765205928675, "high": 18.080058321273246}, {"year": 2033, "mid": 8.651931719362231, "low": 5.247668544454078, "high": 17.546096519065877}, {"year": 2034, "mid": 8.573293122903072, "low": 5.205934328025005, "high": 17.370986970529287}, {"year": 2035, "mid": 8.495369283454648, "low": 5.0890694195555195, "high": 17.01316979524473}, {"year": 2036, "mid": 8.418153704492315, "low": 4.997183003424456, "high": 17.38906960834073}, {"year": 2037, "mid": 8.34163994853912, "low": 5.007097420858792, "high": 17.20410104681376}, {"year": 2038, "mid": 8.265821636629306, "low": 4.973627449712674, "high": 17.665921014903446}], "data-a25bee7707ca5fca8260140ce8f3cf36": [{"year": 1991, "value": 14.78054794520548}, {"year": 1992, "value": 14.773360655737706}, {"year": 1993, "value": 11.523041095890411}, {"year": 1994, "value": 19.668602739726026}, {"year": 1995, "value": 17.03495890410959}, {"year": 1996, "value": 14.245027322404372}, {"year": 1997, "value": 10.676657534246576}, {"year": 1998, "value": 9.84613698630137}, {"year": 1999, "value": 12.225095890410955}, {"year": 2000, "value": 9.921120218579235}, {"year": 2001, "value": 8.095013698630138}, {"year": 2002, "value": 10.44608219178082}, {"year": 2003, "value": 11.843890410958902}, {"year": 2004, "value": 6.6058469945355185}, {"year": 2005, "value": 7.855369863013698}, {"year": 2006, "value": 9.390739726027396}, {"year": 2007, "value": 6.962164383561644}, {"year": 2008, "value": 8.056584699453552}, {"year": 2009, "value": 10.967205479452057}, {"year": 2010, "value": 19.37953424657534}, {"year": 2011, "value": 23.019287671232878}, {"year": 2012, "value": 16.099098360655738}, {"year": 2013, "value": 22.62542465753425}, {"year": 2014, "value": 11.566931506849317}, {"year": 2015, "value": 10.033479452054795}, {"year": 2016, "value": 11.065081967213114}, {"year": 2017, "value": 12.887780821917811}, {"year": 2018, "value": 11.661561643835617}, {"year": 2019, "value": 7.9886301369863}, {"year": 2020, "value": 7.012732240437158}, {"year": 2021, "value": 9.230904109589043}, {"year": 2022, "value": 9.600520547945205}, {"year": 2023, "value": 9.737150684931509}, {"year": 2024, "value": 12.7922131147541}, {"year": 2025, "value": 9.632739726027397}, {"year": 2026, "value": 7.917315068493151}], "data-614a452c699e255ce9adc6cd6f41cd59": [{"year": 2027, "mid": 9.642555450467906, "low": 6.5993311961763075, "high": 21.542482945848427}, {"year": 2028, "mid": 9.618634699036999, "low": 6.606895295820101, "high": 21.091379232867265}, {"year": 2029, "mid": 9.594773288965552, "low": 6.367009229366523, "high": 21.40367059416849}, {"year": 2030, "mid": 9.57097107304258, "low": 6.461925475471238, "high": 21.100370221308264}, {"year": 2031, "mid": 9.547227904422321, "low": 6.407339916537791, "high": 21.350628930717466}, {"year": 2032, "mid": 9.523543636623288, "low": 6.290895024937543, "high": 21.503902065972266}, {"year": 2033, "mid": 9.499918123527378, "low": 6.330306333726405, "high": 21.220967309836404}, {"year": 2034, "mid": 9.476351219378971, "low": 6.286664816395505, "high": 20.61976017069374}, {"year": 2035, "mid": 9.452842778784039, "low": 6.220639694130999, "high": 21.592468585216178}, {"year": 2036, "mid": 9.429392656709213, "low": 6.118312151069554, "high": 20.930365818636556}, {"year": 2037, "mid": 9.406000708480944, "low": 6.12169845786139, "high": 20.62995567051168}, {"year": 2038, "mid": 9.382666789784569, "low": 5.942810230989411, "high": 21.1806234649144}], "data-e7525c65b8a6e071dc3f4697b0ef78e3": [{"year": 1996, "value": 14.245027322404372}, {"year": 1997, "value": 10.676657534246576}, {"year": 1998, "value": 9.84613698630137}, {"year": 1999, "value": 12.225095890410955}, {"year": 2000, "value": 9.921120218579235}, {"year": 2001, "value": 8.095013698630138}, {"year": 2002, "value": 10.44608219178082}, {"year": 2003, "value": 11.843890410958902}, {"year": 2004, "value": 6.6058469945355185}, {"year": 2005, "value": 7.855369863013698}, {"year": 2006, "value": 9.390739726027396}, {"year": 2007, "value": 6.962164383561644}, {"year": 2008, "value": 8.056584699453552}, {"year": 2009, "value": 10.967205479452057}, {"year": 2010, "value": 19.37953424657534}, {"year": 2011, "value": 23.019287671232878}, {"year": 2012, "value": 16.099098360655738}, {"year": 2013, "value": 22.62542465753425}, {"year": 2014, "value": 11.566931506849317}, {"year": 2015, "value": 10.033479452054795}, {"year": 2016, "value": 11.065081967213114}, {"year": 2017, "value": 12.887780821917811}, {"year": 2018, "value": 11.661561643835617}, {"year": 2019, "value": 7.9886301369863}, {"year": 2020, "value": 7.012732240437158}, {"year": 2021, "value": 9.230904109589043}, {"year": 2022, "value": 9.600520547945205}, {"year": 2023, "value": 9.737150684931509}, {"year": 2024, "value": 12.7922131147541}, {"year": 2025, "value": 9.632739726027397}, {"year": 2026, "value": 7.917315068493151}]}}, {"mode": "vega-lite"});
+</script>
+</div>
+</div>
+</section>
+<section id="did-this-method-work-in-the-past" class="level2">
+<h2 class="anchored" data-anchor-id="did-this-method-work-in-the-past">Did this method work in the past?</h2>
+<p>We hid the later years, extrapolated, and counted how many real years fell inside the 90 % range. A method that works should catch about nine in ten.</p>
+<div id="c09" class="cell" data-execution_count="5">
+<details class="code-fold">
+<summary>Show code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>rows <span class="op">=</span> [</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    (n, <span class="ss">f"to </span><span class="sc">{</span>c<span class="sc">}</span><span class="ss">"</span>, <span class="ss">f"</span><span class="sc">{</span>i<span class="sc">}</span><span class="ss"> of </span><span class="sc">{</span>t<span class="sc">}</span><span class="ss">"</span>)</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> n, d <span class="kw">in</span> [(<span class="st">"Air temperature"</span>, bt_t), (<span class="st">"Flow at Bräsinchen"</span>, bt_q)]</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> c, (i, t) <span class="kw">in</span> d.items()</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>]</span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>Markdown(</span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>    pd.DataFrame(rows, columns<span class="op">=</span>[<span class="st">"Series"</span>, <span class="st">"Fitted"</span>, <span class="st">"Later years inside the range"</span>]).to_markdown(</span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>        index<span class="op">=</span><span class="va">False</span></span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>    <span class="op">+</span> <span class="st">"</span><span class="ch">\n\n</span><span class="st">Where the count is well below nine in ten, the shaded range is **too narrow**. That happened for temperature "</span></span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>    <span class="st">"when the fit ended in 2010: it warmed faster than the earlier pattern suggested."</span></span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display cell-output-markdown" data-execution_count="5">
+<table class="caption-top table table-sm table-striped small">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Series</th>
+<th style="text-align: left;">Fitted</th>
+<th style="text-align: left;">Later years inside the range</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Air temperature</td>
+<td style="text-align: left;">to 2010</td>
+<td style="text-align: left;">9 of 15</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Air temperature</td>
+<td style="text-align: left;">to 2015</td>
+<td style="text-align: left;">9 of 10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Flow at Bräsinchen</td>
+<td style="text-align: left;">to 2010</td>
+<td style="text-align: left;">12 of 16</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Flow at Bräsinchen</td>
+<td style="text-align: left;">to 2015</td>
+<td style="text-align: left;">11 of 11</td>
+</tr>
+</tbody>
+</table>
+<p>Where the count is well below nine in ten, the shaded range is <strong>too narrow</strong>. That happened for temperature when the fit ended in 2010: it warmed faster than the earlier pattern suggested.</p>
+</div>
+</div>
+</section>
+<section id="scenario-the-mine-water-falls-away" class="level2">
+<h2 class="anchored" data-anchor-id="scenario-the-mine-water-falls-away">Scenario: the mine water falls away</h2>
+<p>Two views, in m³/s, that must not be confused:</p>
+<ol type="1">
+<li><strong>A simple what-if of ours.</strong> UBA states that mine water makes up about half of the flow at Cottbus on average and about three quarters in dry summer months (p.&nbsp;24). Taking away that share from what we observed gives the diamonds. It assumes that nothing else changes: storage, transfers, pit flooding and climate all stay as they are. It is an <strong>illustration, not a forecast</strong>, it has no date, and the real loss could be smaller or larger.</li>
+<li><strong>The UBA water model</strong> (Table 24, p.&nbsp;120), for Bräsinchen, given for three phases. “Dry” here means an annual mean that is reached or undercut once in ten years, on average.</li>
+</ol>
+<div id="c11" class="cell" data-execution_count="6">
+<details class="code-fold">
+<summary>Show code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>view <span class="op">=</span> pd.DataFrame(</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>    [</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>        (<span class="ss">f"Cottbus, average year, </span><span class="sc">{</span>RECENT<span class="sc">}</span><span class="ss">–</span><span class="sc">{</span>cot<span class="sc">.</span>year<span class="sc">.</span><span class="bu">max</span>()<span class="sc">}</span><span class="ss">"</span>, <span class="st">"Observed"</span>, mean_now),</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>        (<span class="st">"Cottbus, average year, mine share removed"</span>, <span class="st">"What-if (simple share)"</span>, mean_cut),</span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>        (<span class="ss">f"Cottbus, three driest summers, </span><span class="sc">{</span>RECENT<span class="sc">}</span><span class="ss">–</span><span class="sc">{</span>cot<span class="sc">.</span>year<span class="sc">.</span><span class="bu">max</span>()<span class="sc">}</span><span class="ss">"</span>, <span class="st">"Observed"</span>, dry_now),</span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>        (<span class="st">"Cottbus, same summers, mine share removed"</span>, <span class="st">"What-if (simple share)"</span>, dry_cut),</span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>        (<span class="st">"Bräsinchen, mean, 2020–2040"</span>, <span class="st">"UBA model"</span>, b[<span class="st">"Phase 5"</span>, <span class="st">"mean"</span>]),</span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>        (<span class="st">"Bräsinchen, mean, 2040–2070"</span>, <span class="st">"UBA model"</span>, b[<span class="st">"Phase 6"</span>, <span class="st">"mean"</span>]),</span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>        (<span class="st">"Bräsinchen, mean, after 2070"</span>, <span class="st">"UBA model"</span>, b[<span class="st">"Phase 7"</span>, <span class="st">"mean"</span>]),</span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>        (<span class="st">"Bräsinchen, dry (once in 10 years), 2020–2040"</span>, <span class="st">"UBA model"</span>, b[<span class="st">"Phase 5"</span>, <span class="st">"dry_10y"</span>]),</span>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a>        (<span class="st">"Bräsinchen, dry (once in 10 years), 2040–2070"</span>, <span class="st">"UBA model"</span>, b[<span class="st">"Phase 6"</span>, <span class="st">"dry_10y"</span>]),</span>
+<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a>        (<span class="st">"Bräsinchen, dry (once in 10 years), after 2070"</span>, <span class="st">"UBA model"</span>, b[<span class="st">"Phase 7"</span>, <span class="st">"dry_10y"</span>]),</span>
+<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a>    ],</span>
+<span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a>    columns<span class="op">=</span>[<span class="st">"row"</span>, <span class="st">"kind"</span>, <span class="st">"value"</span>],</span>
+<span id="cb6-15"><a href="#cb6-15" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb6-16"><a href="#cb6-16" aria-hidden="true" tabindex="-1"></a>c <span class="op">=</span> scenario_dots(</span>
+<span id="cb6-17"><a href="#cb6-17" aria-hidden="true" tabindex="-1"></a>    view,</span>
+<span id="cb6-18"><a href="#cb6-18" aria-hidden="true" tabindex="-1"></a>    view[<span class="st">"row"</span>].tolist(),</span>
+<span id="cb6-19"><a href="#cb6-19" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Both views point to clearly less water"</span>,</span>
+<span id="cb6-20"><a href="#cb6-20" aria-hidden="true" tabindex="-1"></a>    [</span>
+<span id="cb6-21"><a href="#cb6-21" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Flow in m³/s. Simple share: our what-if. UBA model: Texte 90/2023, Table 24, p. 120; shares p. 24."</span>,</span>
+<span id="cb6-22"><a href="#cb6-22" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Data: LfU Brandenburg (Pegelportal, unchecked recent values); UBA. Own calculation."</span>,</span>
+<span id="cb6-23"><a href="#cb6-23" aria-hidden="true" tabindex="-1"></a>    ],</span>
+<span id="cb6-24"><a href="#cb6-24" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb6-25"><a href="#cb6-25" aria-hidden="true" tabindex="-1"></a>save_figure(c, <span class="st">"07_scenario"</span>)</span>
+<span id="cb6-26"><a href="#cb6-26" aria-hidden="true" tabindex="-1"></a>c</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display" data-execution_count="6">
+
+<style>
+  #altair-viz-b545541162984b5f9789557a37a0fc4e.vega-embed {
+    width: 100%;
+    display: flex;
+  }
+
+  #altair-viz-b545541162984b5f9789557a37a0fc4e.vega-embed details,
+  #altair-viz-b545541162984b5f9789557a37a0fc4e.vega-embed details summary {
+    position: relative;
+  }
+</style>
+<div id="altair-viz-b545541162984b5f9789557a37a0fc4e"></div>
+<script type="text/javascript">
+  var VEGA_DEBUG = (typeof VEGA_DEBUG == "undefined") ? {} : VEGA_DEBUG;
+  (function(spec, embedOpt){
+    let outputDiv = document.currentScript.previousElementSibling;
+    if (outputDiv.id !== "altair-viz-b545541162984b5f9789557a37a0fc4e") {
+      outputDiv = document.getElementById("altair-viz-b545541162984b5f9789557a37a0fc4e");
+    }
+
+    const paths = {
+      "vega": "https://cdn.jsdelivr.net/npm/vega@5?noext",
+      "vega-lib": "https://cdn.jsdelivr.net/npm/vega-lib?noext",
+      "vega-lite": "https://cdn.jsdelivr.net/npm/vega-lite@5.20.1?noext",
+      "vega-embed": "https://cdn.jsdelivr.net/npm/vega-embed@6?noext",
+    };
+
+    function maybeLoadScript(lib, version) {
+      var key = `${lib.replace("-", "")}_version`;
+      return (VEGA_DEBUG[key] == version) ?
+        Promise.resolve(paths[lib]) :
+        new Promise(function(resolve, reject) {
+          var s = document.createElement('script');
+          document.getElementsByTagName("head")[0].appendChild(s);
+          s.async = true;
+          s.onload = () => {
+            VEGA_DEBUG[key] = version;
+            return resolve(paths[lib]);
+          };
+          s.onerror = () => reject(`Error loading script: ${paths[lib]}`);
+          s.src = paths[lib];
+        });
+    }
+
+    function showError(err) {
+      outputDiv.innerHTML = `<div class="error" style="color:red;">${err}</div>`;
+      throw err;
+    }
+
+    function displayChart(vegaEmbed) {
+      vegaEmbed(outputDiv, spec, embedOpt)
+        .catch(err => showError(`Javascript Error: ${err.message}<br>This usually means there's a typo in your chart specification. See the javascript console for the full traceback.`));
+    }
+
+    if(typeof define === "function" && define.amd) {
+      requirejs.config({paths});
+      let deps = ["vega-embed"];
+      require(deps, displayChart, err => showError(`Error loading script: ${err.message}`));
+    } else {
+      maybeLoadScript("vega", "5")
+        .then(() => maybeLoadScript("vega-lite", "5.20.1"))
+        .then(() => maybeLoadScript("vega-embed", "6"))
+        .catch(showError)
+        .then(() => displayChart(vegaEmbed));
+    }
+  })({"background": "#ffffff", "width": 640, "height": {"step": 30}, "config": {"font": "Arial", "view": {"stroke": null}, "title": {"anchor": "start", "frame": "group", "fontSize": 17, "fontWeight": 600, "color": "#1f2a30", "subtitleColor": "#5f6b72", "subtitleFontSize": 12, "offset": 14}, "axis": {"labelColor": "#5f6b72", "titleColor": "#5f6b72", "labelFontSize": 11, "gridColor": "#e6eaec", "domain": false, "ticks": false, "titleFontWeight": "normal"}, "axisX": {"grid": false}}, "layer": [{"mark": {"type": "point", "filled": true, "opacity": 1, "size": 130}, "encoding": {"color": {"field": "kind", "legend": {"orient": "bottom"}, "scale": {"domain": ["Observed", "UBA model", "What-if (simple share)"], "range": ["#1f2a30", "#1f6fb2", "#c8502d"]}, "title": null, "type": "nominal"}, "shape": {"field": "kind", "scale": {"domain": ["Observed", "UBA model", "What-if (simple share)"], "range": ["circle", "square", "diamond"]}, "title": null, "type": "nominal"}, "tooltip": [{"field": "row", "type": "nominal"}, {"field": "kind", "type": "nominal"}, {"field": "value", "format": ".1f", "type": "quantitative"}], "x": {"field": "value", "scale": {"domain": [0, 14]}, "title": "m\u00b3/s", "type": "quantitative"}, "y": {"axis": {"labelFontSize": 12, "labelLimit": 330}, "field": "row", "sort": ["Cottbus, average year, 2017\u20132026", "Cottbus, average year, mine share removed", "Cottbus, three driest summers, 2017\u20132026", "Cottbus, same summers, mine share removed", "Br\u00e4sinchen, mean, 2020\u20132040", "Br\u00e4sinchen, mean, 2040\u20132070", "Br\u00e4sinchen, mean, after 2070", "Br\u00e4sinchen, dry (once in 10 years), 2020\u20132040", "Br\u00e4sinchen, dry (once in 10 years), 2040\u20132070", "Br\u00e4sinchen, dry (once in 10 years), after 2070"], "title": null, "type": "nominal"}}, "title": {"text": "Both views point to clearly less water", "subtitle": ["Flow in m\u00b3/s. Simple share: our what-if. UBA model: Texte 90/2023, Table 24, p. 120; shares p. 24.", "Data: LfU Brandenburg (Pegelportal, unchecked recent values); UBA. Own calculation."]}}, {"mark": {"type": "text", "align": "left", "color": "#1f2a30", "dx": 14}, "encoding": {"text": {"field": "value", "format": ".1f", "type": "quantitative"}, "x": {"field": "value", "type": "quantitative"}, "y": {"field": "row", "sort": ["Cottbus, average year, 2017\u20132026", "Cottbus, average year, mine share removed", "Cottbus, three driest summers, 2017\u20132026", "Cottbus, same summers, mine share removed", "Br\u00e4sinchen, mean, 2020\u20132040", "Br\u00e4sinchen, mean, 2040\u20132070", "Br\u00e4sinchen, mean, after 2070", "Br\u00e4sinchen, dry (once in 10 years), 2020\u20132040", "Br\u00e4sinchen, dry (once in 10 years), 2040\u20132070", "Br\u00e4sinchen, dry (once in 10 years), after 2070"], "type": "nominal"}}, "title": {"text": "Both views point to clearly less water", "subtitle": ["Flow in m\u00b3/s. Simple share: our what-if. UBA model: Texte 90/2023, Table 24, p. 120; shares p. 24.", "Data: LfU Brandenburg (Pegelportal, unchecked recent values); UBA. Own calculation."]}}], "data": {"name": "data-bf98f24adb81e434a1d74d7fb1fd44b8"}, "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json", "datasets": {"data-bf98f24adb81e434a1d74d7fb1fd44b8": [{"row": "Cottbus, average year, 2017\u20132026", "kind": "Observed", "value": 9.325825825286325}, {"row": "Cottbus, average year, mine share removed", "kind": "What-if (simple share)", "value": 4.662912912643162}, {"row": "Cottbus, three driest summers, 2017\u20132026", "kind": "Observed", "value": 7.1207246376811595}, {"row": "Cottbus, same summers, mine share removed", "kind": "What-if (simple share)", "value": 1.7801811594202899}, {"row": "Br\u00e4sinchen, mean, 2020\u20132040", "kind": "UBA model", "value": 12.73}, {"row": "Br\u00e4sinchen, mean, 2040\u20132070", "kind": "UBA model", "value": 8.05}, {"row": "Br\u00e4sinchen, mean, after 2070", "kind": "UBA model", "value": 10.28}, {"row": "Br\u00e4sinchen, dry (once in 10 years), 2020\u20132040", "kind": "UBA model", "value": 9.12}, {"row": "Br\u00e4sinchen, dry (once in 10 years), 2040\u20132070", "kind": "UBA model", "value": 6.36}, {"row": "Br\u00e4sinchen, dry (once in 10 years), after 2070", "kind": "UBA model", "value": 5.94}]}}, {"mode": "vega-lite"});
+</script>
+</div>
+</div>
+</section>
+<section id="how-our-extrapolation-compares-with-uba" class="level2">
+<h2 class="anchored" data-anchor-id="how-our-extrapolation-compares-with-uba">How our extrapolation compares with UBA</h2>
+<ul>
+<li>UBA’s mean for 2020–2040 at Bräsinchen is <strong>above</strong> what was measured in the last ten years. Its model uses long climate series; the recent years were dry. So “UBA expects 12.7” is not a promise about the next years.</li>
+<li>The extrapolations end near UBA’s mean for 2040–2070. This is <strong>not</strong> agreement for the same reason: one continues past dry years, the other removes mine water and floods pits. We would not read it as confirmation.</li>
+<li>UBA says about 80 % of the total decline by the post-mining era comes soon after the coal exit (p.&nbsp;124).</li>
+<li>Mean-flow loss: our what-if removes about 4.7 m³/s at Cottbus; UBA’s model loses 12.7 − 8.1, also about 4.7 m³/s, at Bräsinchen.</li>
+</ul>
+</section>
+<section id="what-this-does-and-does-not-show" class="level2">
+<h2 class="anchored" data-anchor-id="what-this-does-and-does-not-show">What this does and does not show</h2>
+<ul>
+<li>Extrapolation is a “what if nothing changes” line. Mining’s end is exactly such a change.</li>
+<li>In an average year our what-if and UBA’s model lose a similar amount in m³/s (see above). UBA’s loss also includes water used to flood pits, so the match is partly coincidence. Our dry-<strong>summer</strong> what-if and UBA’s dry-<strong>year</strong> value are not comparable.</li>
+<li>The figures at Cottbus and Bräsinchen are for two gauges, close together. They do not stand for the whole river.</li>
+<li>UBA values are copied by hand from the report into <code>data/reference/uba_scenarios.csv</code>, each with its page.</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Text and figures: CC BY 4.0 · Code: MIT · We describe developments and do not claim causal proof.</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

@@ -1,0 +1,212 @@
+[
+  {
+    "objectID": "notebooks/07_outlook_2038.html",
+    "href": "notebooks/07_outlook_2038.html",
+    "title": "Outlook to 2038: what can, and cannot, be said",
+    "section": "",
+    "text": "Coal mining in the Lausitz must end by 2038 at the latest. This page does three different things and keeps them apart:\nShow code\nimport altair as alt\nimport pandas as pd\nfrom IPython.display import Markdown\n\nfrom spree.analysis.climate import regional\nfrom spree.analysis.discharge import annual, select\nfrom spree.analysis.outlook import backtest, extrapolate\nfrom spree.pipeline import ROOT\nfrom spree.viz.charts import forecast, scenario_dots\nfrom spree.viz.theme import save_figure\n\nEND = 2038\nmonthly = pd.read_parquet(ROOT / \"data/processed/monthly.parquet\")\nLAST_T = int(monthly[\"month\"].dt.year.max()) - 1\ntemp = regional(monthly, \"air_temperature\")\ntemp = temp[temp[\"year\"].between(1990, LAST_T)]\nstats = annual(select(pd.read_parquet(ROOT / \"data/processed/daily.parquet\")))\nuba = pd.read_csv(ROOT / \"data/reference/uba_scenarios.csv\")\n\nfc_temp = extrapolate(temp[\"year\"], temp[\"value\"], END)\nbras = stats[stats[\"station\"] == \"Bräsinchen\"]\nfc_q = {\n    s: extrapolate(bras[bras.year &gt;= s].year, bras[bras.year &gt;= s].mq, END, log=True)\n    for s in (1991, 1996)\n}\n\nbt_t = {c: backtest(temp[\"year\"], temp[\"value\"], c) for c in (2010, 2015)}\nbt_q = {c: backtest(bras[\"year\"], bras[\"mq\"], c, log=True) for c in (2010, 2015)}\ncot = stats[stats[\"station\"] == \"Cottbus\"]\nRECENT = cot[\"year\"].max() - 9  # last ten hydrological years\nrecent = cot[cot[\"year\"] &gt;= RECENT]\nshare = uba[uba[\"station\"] == \"Cottbus\"].set_index(\"condition\")[\"value\"] / 100\nmean_now, dry_now = recent[\"mq\"].mean(), recent[\"summer\"].nsmallest(3).mean()\nmean_cut, dry_cut = mean_now * (1 - share[\"share_mean\"]), dry_now * (1 - share[\"share_dry_summer\"])\nb = uba[(uba[\"station\"] == \"Bräsinchen\")].set_index([\"phase\", \"condition\"])[\"value\"]\nt38, q91, q96 = fc_temp.iloc[-1], fc_q[1991].iloc[-1], fc_q[1996].iloc[-1]\nShow code\nMarkdown(f\"\"\"\n### Key takeaways\n\n- **Air temperature:** if the 1990–{LAST_T} pattern continued, 2038 would be around {t38.mid:.1f} °C\n  (a single year between {t38.low:.1f} and {t38.high:.1f}). Average 1991–2020: {temp.normal.iloc[0]:.1f} °C.\n- **River flow at Bräsinchen:** extrapolation gives {q91.mid:.0f} m³/s for 2038 if we start in 1991 and\n  {q96.mid:.0f} if we start in 1996, each with a range of roughly {min(q91.low, q96.low):.0f} to {max(q91.high, q96.high):.0f}.\n  A trend line cannot tell us much here.\n- **The published UBA model** expects mean flow at Bräsinchen to fall from {b[\"Phase 5\", \"mean\"]:.1f} m³/s (2020–2040)\n  to {b[\"Phase 6\", \"mean\"]:.1f} (2040–2070), because mine water ends and pits are flooded.\n- **The end of mining is not a switch in 2038.** UBA expects mine-water discharge to fall before 2040, fall clearly\n  in 2040–2070 and end after 2070 (p. 24).\n\"\"\")\n\n\nKey takeaways\n\nAir temperature: if the 1990–2025 pattern continued, 2038 would be around 11.6 °C (a single year between 9.9 and 12.5). Average 1991–2020: 9.8 °C.\nRiver flow at Bräsinchen: extrapolation gives 8 m³/s for 2038 if we start in 1991 and 9 if we start in 1996, each with a range of roughly 5 to 21. A trend line cannot tell us much here.\nThe published UBA model expects mean flow at Bräsinchen to fall from 12.7 m³/s (2020–2040) to 8.1 (2040–2070), because mine water ends and pits are flooded.\nThe end of mining is not a switch in 2038. UBA expects mine-water discharge to fall before 2040, fall clearly in 2040–2070 and end after 2070 (p. 24)."
+  },
+  {
+    "objectID": "notebooks/07_outlook_2038.html#air-temperature",
+    "href": "notebooks/07_outlook_2038.html#air-temperature",
+    "title": "Outlook to 2038: what can, and cannot, be said",
+    "section": "Air temperature",
+    "text": "Air temperature\n\n\nShow code\nc = forecast(temp, fc_temp, \"Annual mean (°C)\", zero=False).properties(\n    title=alt.TitleParams(\n        f\"If the trend simply continued, 2038 would be near {t38.mid:.1f} °C\",\n        subtitle=[\n            \"Annual mean air temperature, four stations. Dashed: extrapolation; shaded: 90 % single-year range.\",\n            \"Data basis: Deutscher Wetterdienst (CC BY 4.0), own calculation.\",\n        ],\n    )\n)\nsave_figure(c, \"07_temperature\")\nc"
+  },
+  {
+    "objectID": "notebooks/07_outlook_2038.html#river-flow-at-bräsinchen",
+    "href": "notebooks/07_outlook_2038.html#river-flow-at-bräsinchen",
+    "title": "Outlook to 2038: what can, and cannot, be said",
+    "section": "River flow at Bräsinchen",
+    "text": "River flow at Bräsinchen\nBräsinchen is just below the Spremberg reservoir. We use it because the UBA tables give values for the same gauge. The two panels use the same method and differ only in the start year.\n\n\nShow code\nobs = bras.rename(columns={\"mq\": \"value\"})[[\"year\", \"value\"]]\npanels = [\n    forecast(obs[obs.year &gt;= s], fc_q[s], \"Mean flow (m³/s)\", 300, f\"From {s}\")\n    for s in (1991, 1996)\n]\nc = (\n    alt.hconcat(*panels)\n    .resolve_scale(y=\"shared\")\n    .properties(\n        title=alt.TitleParams(\n            \"For river flow, the range is too wide to call a forecast\",\n            subtitle=[\n                \"Mean flow per hydrological year, Bräsinchen. Dashed: extrapolation; shaded: 90 % single-year range.\",\n                \"Data: LfU Brandenburg (Pegelportal), own calculation. Recent values are unchecked.\",\n            ],\n        )\n    )\n)\nsave_figure(c, \"07_discharge\")\nc"
+  },
+  {
+    "objectID": "notebooks/07_outlook_2038.html#did-this-method-work-in-the-past",
+    "href": "notebooks/07_outlook_2038.html#did-this-method-work-in-the-past",
+    "title": "Outlook to 2038: what can, and cannot, be said",
+    "section": "Did this method work in the past?",
+    "text": "Did this method work in the past?\nWe hid the later years, extrapolated, and counted how many real years fell inside the 90 % range. A method that works should catch about nine in ten.\n\n\nShow code\nrows = [\n    (n, f\"to {c}\", f\"{i} of {t}\")\n    for n, d in [(\"Air temperature\", bt_t), (\"Flow at Bräsinchen\", bt_q)]\n    for c, (i, t) in d.items()\n]\nMarkdown(\n    pd.DataFrame(rows, columns=[\"Series\", \"Fitted\", \"Later years inside the range\"]).to_markdown(\n        index=False\n    )\n    + \"\\n\\nWhere the count is well below nine in ten, the shaded range is **too narrow**. That happened for temperature \"\n    \"when the fit ended in 2010: it warmed faster than the earlier pattern suggested.\"\n)\n\n\n\n\n\nSeries\nFitted\nLater years inside the range\n\n\n\n\nAir temperature\nto 2010\n9 of 15\n\n\nAir temperature\nto 2015\n9 of 10\n\n\nFlow at Bräsinchen\nto 2010\n12 of 16\n\n\nFlow at Bräsinchen\nto 2015\n11 of 11\n\n\n\nWhere the count is well below nine in ten, the shaded range is too narrow. That happened for temperature when the fit ended in 2010: it warmed faster than the earlier pattern suggested."
+  },
+  {
+    "objectID": "notebooks/07_outlook_2038.html#scenario-the-mine-water-falls-away",
+    "href": "notebooks/07_outlook_2038.html#scenario-the-mine-water-falls-away",
+    "title": "Outlook to 2038: what can, and cannot, be said",
+    "section": "Scenario: the mine water falls away",
+    "text": "Scenario: the mine water falls away\nTwo views, in m³/s, that must not be confused:\n\nA simple what-if of ours. UBA states that mine water makes up about half of the flow at Cottbus on average and about three quarters in dry summer months (p. 24). Taking away that share from what we observed gives the diamonds. It assumes that nothing else changes: storage, transfers, pit flooding and climate all stay as they are. It is an illustration, not a forecast, it has no date, and the real loss could be smaller or larger.\nThe UBA water model (Table 24, p. 120), for Bräsinchen, given for three phases. “Dry” here means an annual mean that is reached or undercut once in ten years, on average.\n\n\n\nShow code\nview = pd.DataFrame(\n    [\n        (f\"Cottbus, average year, {RECENT}–{cot.year.max()}\", \"Observed\", mean_now),\n        (\"Cottbus, average year, mine share removed\", \"What-if (simple share)\", mean_cut),\n        (f\"Cottbus, three driest summers, {RECENT}–{cot.year.max()}\", \"Observed\", dry_now),\n        (\"Cottbus, same summers, mine share removed\", \"What-if (simple share)\", dry_cut),\n        (\"Bräsinchen, mean, 2020–2040\", \"UBA model\", b[\"Phase 5\", \"mean\"]),\n        (\"Bräsinchen, mean, 2040–2070\", \"UBA model\", b[\"Phase 6\", \"mean\"]),\n        (\"Bräsinchen, mean, after 2070\", \"UBA model\", b[\"Phase 7\", \"mean\"]),\n        (\"Bräsinchen, dry (once in 10 years), 2020–2040\", \"UBA model\", b[\"Phase 5\", \"dry_10y\"]),\n        (\"Bräsinchen, dry (once in 10 years), 2040–2070\", \"UBA model\", b[\"Phase 6\", \"dry_10y\"]),\n        (\"Bräsinchen, dry (once in 10 years), after 2070\", \"UBA model\", b[\"Phase 7\", \"dry_10y\"]),\n    ],\n    columns=[\"row\", \"kind\", \"value\"],\n)\nc = scenario_dots(\n    view,\n    view[\"row\"].tolist(),\n    \"Both views point to clearly less water\",\n    [\n        \"Flow in m³/s. Simple share: our what-if. UBA model: Texte 90/2023, Table 24, p. 120; shares p. 24.\",\n        \"Data: LfU Brandenburg (Pegelportal, unchecked recent values); UBA. Own calculation.\",\n    ],\n)\nsave_figure(c, \"07_scenario\")\nc"
+  },
+  {
+    "objectID": "notebooks/07_outlook_2038.html#how-our-extrapolation-compares-with-uba",
+    "href": "notebooks/07_outlook_2038.html#how-our-extrapolation-compares-with-uba",
+    "title": "Outlook to 2038: what can, and cannot, be said",
+    "section": "How our extrapolation compares with UBA",
+    "text": "How our extrapolation compares with UBA\n\nUBA’s mean for 2020–2040 at Bräsinchen is above what was measured in the last ten years. Its model uses long climate series; the recent years were dry. So “UBA expects 12.7” is not a promise about the next years.\nThe extrapolations end near UBA’s mean for 2040–2070. This is not agreement for the same reason: one continues past dry years, the other removes mine water and floods pits. We would not read it as confirmation.\nUBA says about 80 % of the total decline by the post-mining era comes soon after the coal exit (p. 124).\nMean-flow loss: our what-if removes about 4.7 m³/s at Cottbus; UBA’s model loses 12.7 − 8.1, also about 4.7 m³/s, at Bräsinchen."
+  },
+  {
+    "objectID": "notebooks/07_outlook_2038.html#what-this-does-and-does-not-show",
+    "href": "notebooks/07_outlook_2038.html#what-this-does-and-does-not-show",
+    "title": "Outlook to 2038: what can, and cannot, be said",
+    "section": "What this does and does not show",
+    "text": "What this does and does not show\n\nExtrapolation is a “what if nothing changes” line. Mining’s end is exactly such a change.\nIn an average year our what-if and UBA’s model lose a similar amount in m³/s (see above). UBA’s loss also includes water used to flood pits, so the match is partly coincidence. Our dry-summer what-if and UBA’s dry-year value are not comparable.\nThe figures at Cottbus and Bräsinchen are for two gauges, close together. They do not stand for the whole river.\nUBA values are copied by hand from the report into data/reference/uba_scenarios.csv, each with its page."
+  },
+  {
+    "objectID": "notebooks/01_climate_since_1990.html",
+    "href": "notebooks/01_climate_since_1990.html",
+    "title": "Warmer, with wide swings in water: the climate along the Spree",
+    "section": "",
+    "text": "A river is fed by what falls from the sky minus what evaporates again. Before looking at mines and reservoirs, we look at that weather budget from Görlitz to Berlin.\nShow code\nimport pandas as pd\nfrom IPython.display import Markdown\n\nfrom spree.analysis.climate import regional, trend\nfrom spree.pipeline import ROOT\nfrom spree.viz.charts import anomaly_bars, stripes\nfrom spree.viz.theme import COOL, WARM, save_figure\n\nmonthly = pd.read_parquet(ROOT / \"data/processed/monthly.parquet\")\nLAST = int(monthly[\"month\"].dt.year.max()) - 1  # last full calendar year\ndata = {}\nfor name in [\"air_temperature\", \"precipitation\", \"climatic_water_balance\"]:\n    r = regional(monthly, name)\n    data[name] = r[r[\"year\"] &lt;= LAST]\ntemp, rain, balance = data.values()\n\n\ndef recent(df):\n    d = df[df[\"year\"] &gt;= 1990]\n    return trend(d[\"year\"], d[\"value\"])\n\n\nt_temp, t_rain, t_bal = recent(temp), recent(rain), recent(balance)\nhot = temp.nlargest(1, \"value\").iloc[0]\ndry = balance.nsmallest(5, \"value\")\nShow code\ndef line(t, unit, digits=1):\n    f = f\"+.{digits}f\"\n    return (\n        f\"{t.per_decade:{f}} {unit} per decade \"\n        f\"(95 % range {t.low:{f}} to {t.high:{f}}, {'p &lt; 0.001' if t.p &lt; 0.001 else f'p = {t.p:.3f}'}: {t.verdict})\"\n    )\n\n\nMarkdown(f\"\"\"\n### Key takeaways\n\n- **Temperature since 1990:** {line(t_temp, \"°C\", 2)}. The warmest year so far is {int(hot.year)} at {hot.value:.1f} °C.\n- **Precipitation since 1990:** {line(t_rain, \"mm\")}.\n- **Climatic water balance since {int(balance.year.min())}:** {line(t_bal, \"mm\")}.\n- **Driest years by water balance:** {\", \".join(str(int(y)) for y in dry.year)}.\n\"\"\")\n\n\nKey takeaways\n\nTemperature since 1990: +0.49 °C per decade (95 % range +0.28 to +0.73, p &lt; 0.001: clear). The warmest year so far is 2024 at 11.9 °C.\nPrecipitation since 1990: -11.2 mm per decade (95 % range -49.3 to +24.7, p = 0.531: not distinguishable from chance).\nClimatic water balance since 1991: -36.1 mm per decade (95 % range -74.2 to +4.2, p = 0.076: not distinguishable from chance).\nDriest years by water balance: 2018, 2003, 2022, 2006, 2019."
+  },
+  {
+    "objectID": "notebooks/01_climate_since_1990.html#how-these-numbers-are-made",
+    "href": "notebooks/01_climate_since_1990.html#how-these-numbers-are-made",
+    "title": "Warmer, with wide swings in water: the climate along the Spree",
+    "section": "How these numbers are made",
+    "text": "How these numbers are made\nWe use four German Weather Service (DWD) stations: Görlitz, Cottbus, Lindenberg and Berlin-Tempelhof. For each, we take the difference from its own 1991–2020 average (the anomaly), then average the differences. A station missing in one year therefore cannot shift the whole line. Rain totals need every day; some stations have incomplete recent years, so a few years rest on two or three stations (see the hover).\nTwo cautions: Tempelhof lies in the city, which is warmer than the countryside, and station records were taken as DWD publishes them, without a check for station moves.\n\n\nShow code\nc = stripes(\n    temp,\n    \"The stripes turn from blue to rust\",\n    [\n        \"Annual mean air temperature, difference from 1991–2020. Mean of four stations.\",\n        \"Data basis: Deutscher Wetterdienst (CC BY 4.0), own calculation.\",\n    ],\n)\nsave_figure(c, \"01_stripes\")\nc"
+  },
+  {
+    "objectID": "notebooks/01_climate_since_1990.html#warming-is-the-clearest-signal",
+    "href": "notebooks/01_climate_since_1990.html#warming-is-the-clearest-signal",
+    "title": "Warmer, with wide swings in water: the climate along the Spree",
+    "section": "Warming is the clearest signal",
+    "text": "Warming is the clearest signal\n\n\nShow code\nc = anomaly_bars(\n    temp,\n    f\"The air warmed by about {t_temp.per_decade:.1f} °C per decade since 1990\",\n    [\n        f\"Annual mean air temperature, 1961–{LAST}. Trend: Sen's slope from 1990.\",\n        \"Data basis: Deutscher Wetterdienst (CC BY 4.0), own calculation.\",\n    ],\n    unit=\"°C\",\n    fmt=\"+.1f\",\n    positive=WARM,\n    negative=COOL,\n    label_years=[1996, 2010, int(hot.year)],\n)\nsave_figure(c, \"01_temperature\")\nc"
+  },
+  {
+    "objectID": "notebooks/01_climate_since_1990.html#rain-jumps-from-year-to-year-with-no-trend-we-can-detect",
+    "href": "notebooks/01_climate_since_1990.html#rain-jumps-from-year-to-year-with-no-trend-we-can-detect",
+    "title": "Warmer, with wide swings in water: the climate along the Spree",
+    "section": "Rain jumps from year to year, with no trend we can detect",
+    "text": "Rain jumps from year to year, with no trend we can detect\n“No detectable trend” does not mean “no change”. Rainfall varies so much that a small change would be hidden.\n\n\nShow code\nc = anomaly_bars(\n    rain,\n    \"Rainfall swings widely, without a detectable trend\",\n    [\n        f\"Annual precipitation, 1961–{LAST}. Blue is wetter than 1991–2020, rust is drier.\",\n        \"Data basis: Deutscher Wetterdienst (CC BY 4.0), own calculation.\",\n    ],\n    unit=\"mm\",\n    fmt=\"+.0f\",\n    positive=COOL,\n    negative=WARM,\n    label_years=[2003, 2010, 2018, 2022],\n)\nsave_figure(c, \"01_precipitation\")\nc"
+  },
+  {
+    "objectID": "notebooks/01_climate_since_1990.html#rain-minus-evaporation",
+    "href": "notebooks/01_climate_since_1990.html#rain-minus-evaporation",
+    "title": "Warmer, with wide swings in water: the climate along the Spree",
+    "section": "Rain minus evaporation",
+    "text": "Rain minus evaporation\nThe climatic water balance is precipitation minus the water a well-watered grass surface would evaporate (FAO reference evapotranspiration, computed by DWD). It is a measure of supply from the weather, not of water in the river. The DWD files start in 1991, so this series is shorter than the others.\n\n\nShow code\nc = anomaly_bars(\n    balance,\n    f\"{(dry.year &gt;= 2018).sum()} of the {len(dry)} driest years since {int(balance.year.min())} came after 2017\",\n    [\n        f\"Climatic water balance, {int(balance.year.min())}–{LAST}; average 1991–2020: {balance.normal.iloc[0]:.0f} mm.\",\n        \"Data basis: Deutscher Wetterdienst (CC BY 4.0), own calculation.\",\n    ],\n    unit=\"mm\",\n    fmt=\"+.0f\",\n    positive=COOL,\n    negative=WARM,\n    label_years=[2003, 2006, 2010, 2018, 2022],\n)\nsave_figure(c, \"01_water_balance\")\nc"
+  },
+  {
+    "objectID": "notebooks/01_climate_since_1990.html#what-this-does-and-does-not-show",
+    "href": "notebooks/01_climate_since_1990.html#what-this-does-and-does-not-show",
+    "title": "Warmer, with wide swings in water: the climate along the Spree",
+    "section": "What this does and does not show",
+    "text": "What this does and does not show\n\nThe warming trend is clear. The drying tendency in the water balance is not statistically clear.\n2018, 2019 and 2022 stand out as dry by weather. Whether the river shows the same comes in the next notebook.\nFour stations describe the region only roughly. They say nothing yet about mining."
+  },
+  {
+    "objectID": "docs/glossary.html",
+    "href": "docs/glossary.html",
+    "title": "Glossary",
+    "section": "",
+    "text": "Term\nPlain meaning\n\n\n\n\nDischarge (Q)\nVolume of water passing a point each second, in m³/s\n\n\nWater level\nHeight of the water surface; held up by weirs, so it does not show how much water flows\n\n\nMQ\nMean discharge over a period\n\n\nNQ\nLowest daily discharge in a period\n\n\nMNQ\nAverage of the yearly lowest daily discharges\n\n\nNM7Q\nLowest 7-day average discharge in a year\n\n\nHydrological year\n1 November to 31 October, named after the year it ends in\n\n\nClimatic water balance\nPrecipitation minus what a well-watered grass surface would evaporate\n\n\nAnomaly\nDifference from a long-term average (here 1991–2020)\n\n\nSen’s slope\nMedian of the slopes between all pairs of years; not thrown off by single odd years\n\n\nMann-Kendall test\nChecks whether a series tends to rise or fall; assumes independent years\n\n\nSümpfungswasser\nGroundwater pumped out to keep opencast mines dry; much of it enters the river\n\n\nTalsperre\nReservoir dam, here the Talsperre Spremberg\n\n\nVerockerung\nBrown iron deposits in a river, from mine-affected groundwater\n\n\nUP\nUnterpegel: gauge on the downstream side of a weir"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Spree under Pressure",
+    "section": "",
+    "text": "The Spree flows through one of Germany’s largest lignite regions before it reaches Berlin. For decades, water pumped out of the mines has helped to fill the river. Coal mining must end by 2038. This site looks at what climate and river data show so far, and at what they cannot tell us."
+  },
+  {
+    "objectID": "index.html#what-we-found",
+    "href": "index.html#what-we-found",
+    "title": "Spree under Pressure",
+    "section": "What we found",
+    "text": "What we found\n\nIt is clearly warmer.\nThe air warmed by about 0.5 °C per decade since 1990. Read more\n\n\nThe trend in river flow depends on where you start.\nCounted from 1991, yearly flow falls significantly at 5 of 7 gauges; counted from 1996, at 0. Read more\n\n\nDry summers are felt most downstream.\nGauges near the reservoir stay steadier, while those beyond the Spreewald fall low. Part of this reflects how the river splits. Read more\n\n\nLess water is expected, but not at a switch in 2038.\nA study for the German Environment Agency expects mean flow at Bräsinchen to fall from 12.7 m³/s (2020–2040) to 8.1 m³/s (2040–2070). Read more"
+  },
+  {
+    "objectID": "index.html#what-is-missing-for-now",
+    "href": "index.html#what-is-missing-for-now",
+    "title": "Spree under Pressure",
+    "section": "What is missing for now",
+    "text": "What is missing for now\nWater temperature, water quality and coal output are not shown yet. Their data licences are not confirmed yet. The story therefore stops upstream of Berlin."
+  },
+  {
+    "objectID": "credits.html",
+    "href": "credits.html",
+    "title": "Data and credits",
+    "section": "",
+    "text": "Source\nUsed for\nLicence\n\n\n\n\nDeutscher Wetterdienst (DWD), Climate Data Center\nTemperature, precipitation, evapotranspiration\nCC BY 4.0. Data basis: Deutscher Wetterdienst, own calculations\n\n\nLandesamt für Umwelt Brandenburg (LfU), Pegelportal\nDischarge and gauge positions\nDatenlizenz Deutschland – Zero – 2.0, as linked in the portal imprint\n\n\nOpenStreetMap contributors\nRiver, lake and mine outlines; map background\nODbL\n\n\nUmweltbundesamt, Texte 90/2023\nScenario values, copied with page numbers\nCited; values only\nSources for dated events are listed with each event in data/reference/events.yaml."
+  },
+  {
+    "objectID": "credits.html#not-shown-and-why",
+    "href": "credits.html#not-shown-and-why",
+    "title": "Data and credits",
+    "section": "Not shown, and why",
+    "text": "Not shown, and why\n\nWasserportal Berlin and Statistik der Kohlenwirtschaft: no licence confirmed yet.\nSpreewitz gauge (Saxony): licence not confirmed yet."
+  },
+  {
+    "objectID": "credits.html#caveats-that-apply-everywhere",
+    "href": "credits.html#caveats-that-apply-everywhere",
+    "title": "Data and credits",
+    "section": "Caveats that apply everywhere",
+    "text": "Caveats that apply everywhere\n\nRecent discharge values are raw and unchecked; the year this starts varies by gauge.\nFlow is managed by reservoirs, transfers and mine water. It is not natural river flow.\nWe describe developments and correlations. We do not claim causal proof."
+  },
+  {
+    "objectID": "notebooks/00_the_river_and_the_region.html",
+    "href": "notebooks/00_the_river_and_the_region.html",
+    "title": "The river and the region",
+    "section": "",
+    "text": "The Spree rises in Upper Lusatia, passes the lignite district of the Lausitz, spreads into the many channels of the Spreewald and reaches Berlin. This page shows where things are. The numbers follow in the next notebooks.\nShow code\nimport geopandas as gpd\nimport pandas as pd\nimport yaml\nfrom IPython.display import Markdown\n\nfrom spree.analysis.discharge import STATIONS, annual, select\nfrom spree.fetch import pegelportal\nfrom spree.fetch.http import Fetcher\nfrom spree.pipeline import ROOT\nfrom spree.viz.maps import leaflet, static\n\nareas = gpd.read_file(ROOT / \"data/reference/map.geojson\")\nconfig = yaml.safe_load((ROOT / \"config/stations.yaml\").read_text())\nstats = annual(select(pd.read_parquet(ROOT / \"data/processed/daily.parquet\")))\nsummers = {s: g.set_index(\"year\")[\"summer\"] for s, g in stats.groupby(\"station\")}\n\nids = {k: v for k, v in config[\"pegelportal_brandenburg\"].items() if v in STATIONS}\nmeta = pegelportal.metadata(Fetcher(ROOT / \"data/raw\"), ids)\nmeta[\"mq\"] = meta[\"station\"].map(stats.groupby(\"station\")[\"mq\"].mean())\nxy = gpd.points_from_xy(meta[\"x\"], meta[\"y\"], crs=\"EPSG:25833\")\ngauges = gpd.GeoDataFrame(meta, geometry=xy).to_crs(\"EPSG:4326\")\n\n# Positions from the DWD station list.\ndwd = pd.DataFrame(\n    [\n        (\"Görlitz\", 51.1621, 14.9506),\n        (\"Cottbus\", 51.7759, 14.3168),\n        (\"Lindenberg\", 52.2085, 14.1180),\n        (\"Berlin-Tempelhof\", 52.4676, 13.4020),\n    ],\n    columns=[\"station\", \"lat\", \"lon\"],\n)\nclimate = gpd.GeoDataFrame(\n    dwd, geometry=gpd.points_from_xy(dwd[\"lon\"], dwd[\"lat\"], crs=\"EPSG:4326\")\n)\nShow code\nkm2 = areas.to_crs(\"EPSG:25833\").assign(km2=lambda d: d.area / 1e6)\nby_kind = km2.groupby(\"kind\")[\"km2\"].sum()\nMarkdown(f\"\"\"\n### Key takeaways\n\n- The seven gauges run from km {gauges.river_km.max():.0f} (Spremberg) to km {gauges.river_km.min():.0f}\n  (Hohenbinde) above the mouth. Berlin gauges are not shown yet, because their data licence is unconfirmed.\n- The {(areas.kind == \"pit_lake\").sum()} former mines drawn as lakes cover about {by_kind[\"pit_lake\"]:.0f} km². This\n  is a selection by name, not a full inventory.\n- Mining areas and pit lakes lie upstream of Cottbus or beside it, so most gauges lie **downstream** of them.\n\"\"\")\n\n\nKey takeaways\n\nThe seven gauges run from km 258 (Spremberg) to km 50 (Hohenbinde) above the mouth. Berlin gauges are not shown yet, because their data licence is unconfirmed.\nThe 9 former mines drawn as lakes cover about 87 km². This is a selection by name, not a full inventory.\nMining areas and pit lakes lie upstream of Cottbus or beside it, so most gauges lie downstream of them."
+  },
+  {
+    "objectID": "notebooks/00_the_river_and_the_region.html#map",
+    "href": "notebooks/00_the_river_and_the_region.html#map",
+    "title": "The river and the region",
+    "section": "Map",
+    "text": "Map\nClick a gauge to see its summer flow since 1991. Layers can be switched at the top right.\n\n\nShow code\nleaflet(areas, gauges, climate, summers)\n\n\nMake this Notebook Trusted to load map: File -&gt; Trust Notebook"
+  },
+  {
+    "objectID": "notebooks/00_the_river_and_the_region.html#why-mining-changes-a-river",
+    "href": "notebooks/00_the_river_and_the_region.html#why-mining-changes-a-river",
+    "title": "The river and the region",
+    "section": "Why mining changes a river",
+    "text": "Why mining changes a river\n\nPumped water. To keep an opencast mine dry, groundwater is pumped out, and much of it is discharged into rivers. A study for the German Environment Agency (UBA Texte 90/2023, p. 24) puts mine water at about half of the Spree’s flow at Cottbus on average, and about three quarters in dry summer months.\nFilling the holes. Former mines are flooded to become lakes. Some of that water comes from rivers.\nIron and sulfate. Where groundwater reacts with minerals that mining exposed to air, iron and sulfate form. Iron turns water brown (“Verockerung”); sulfate stays dissolved and travels further downstream.\nReservoirs and transfers. The Talsperre Spremberg evens out flow, and water is moved between rivers. All of this sits on top of the weather.\n\nNone of this proves that mining caused a particular change in our data.\n\n\nShow code\nfig = static(areas, gauges, climate, \"The Spree passes the Lausitz mines before it reaches Berlin\")\nfor ext in (\"png\", \"svg\"):\n    fig.savefig(\n        ROOT / f\"figures/00_map.{ext}\",\n        facecolor=\"white\",\n        metadata={\"Date\": None} if ext == \"svg\" else None,\n    )"
+  },
+  {
+    "objectID": "notebooks/00_the_river_and_the_region.html#limits-of-this-map",
+    "href": "notebooks/00_the_river_and_the_region.html#limits-of-this-map",
+    "title": "The river and the region",
+    "section": "Limits of this map",
+    "text": "Limits of this map\n\nOutlines come from OpenStreetMap contributors (ODbL). They show the mapped state, not a date or official boundary, and are simplified to 30 m.\nThe Jänschwalde mine has no outline here: none was found in OpenStreetMap under its name.\nWhich lakes count as former mines is our selection by name, not an official classification.\nThe river line is the main course; the Spreewald’s side channels are left out.\nSpreewitz is not shown until its licence is confirmed."
+  },
+  {
+    "objectID": "notebooks/02_how_much_water.html",
+    "href": "notebooks/02_how_much_water.html",
+    "title": "How much water: the Spree from Spremberg to Hohenbinde",
+    "section": "",
+    "text": "This notebook follows the water downstream through seven gauges, from below the Spremberg reservoir to Hohenbinde, upstream of Berlin. We use discharge (how many cubic metres flow past per second), because water level is held up by weirs. Terms are explained in docs/glossary.md.\nShow code\nimport pandas as pd\nfrom IPython.display import Markdown\n\nfrom spree.analysis.discharge import STATIONS, annual, days_below, select, trends\nfrom spree.pipeline import ROOT\nfrom spree.viz.charts import below_bars, flow_heatmap, trend_ranges, two_lines\nfrom spree.viz.theme import save_figure\n\nq = select(pd.read_parquet(ROOT / \"data/processed/daily.parquet\"))\nstats = annual(q)\nLAST = int(stats[\"year\"].max())\nref = stats[stats[\"year\"].between(1991, 2020)]\nstats[\"pct\"] = (\n    100 * stats[\"summer\"] / stats[\"station\"].map(ref.groupby(\"station\")[\"summer\"].median())\n)\nmq = trends(stats, (1991, 1996), \"mq\")\nn_sig = mq[mq[\"p\"] &lt; 0.05].groupby(\"start\").size().reindex([1991, 1996], fill_value=0)\nn_down = (mq[\"slope\"] &lt; 0).groupby(mq[\"start\"]).sum()\nwide = stats.pivot(index=\"year\", columns=\"station\", values=\"summer\")\nn_less = int((wide[\"Hohenbinde\"] &lt; wide[\"Cottbus\"]).sum())\nlow_h, low_c = wide[\"Hohenbinde\"].nsmallest(5), wide[\"Cottbus\"].nsmallest(5)\nShow code\ndef years(s):\n    return \", \".join(f\"{int(y)} ({v:.1f})\" for y, v in s.items())\n\n\nMarkdown(f\"\"\"\n### Key takeaways\n\n- **Less water over the year since 1991:** all-year flow falls at {n_down[1991]} of {len(STATIONS)} gauges,\n  and at {n_sig[1991]} the fall is larger than chance would suggest (p &lt; 0.05).\n- **But that depends on the start year:** counted from 1996, {n_sig[1996]} gauges show a fall that stands out.\n  We therefore do **not** claim a steady decline.\n- **Lowest summers at Hohenbinde** (Jun–Aug mean, m³/s): {years(low_h)}.\n- **Lowest summers at Cottbus:** {years(low_c)}. Different years stand out near the mines and downstream.\n\"\"\")\n\n\nKey takeaways\n\nLess water over the year since 1991: all-year flow falls at 7 of 7 gauges, and at 5 the fall is larger than chance would suggest (p &lt; 0.05).\nBut that depends on the start year: counted from 1996, 0 gauges show a fall that stands out. We therefore do not claim a steady decline.\nLowest summers at Hohenbinde (Jun–Aug mean, m³/s): 2019 (3.0), 2020 (3.1), 2022 (3.3), 2006 (3.8), 2003 (4.0).\nLowest summers at Cottbus: 2020 (6.1), 1998 (6.2), 2005 (7.0), 2007 (7.0), 2004 (7.0). Different years stand out near the mines and downstream."
+  },
+  {
+    "objectID": "notebooks/02_how_much_water.html#how-these-numbers-are-made",
+    "href": "notebooks/02_how_much_water.html#how-these-numbers-are-made",
+    "title": "How much water: the Spree from Spremberg to Hohenbinde",
+    "section": "How these numbers are made",
+    "text": "How these numbers are made\n\nYears are hydrological years: 1 November to 31 October, named after the year they end in.\nA year is used only if at most five days are missing. Lübben lacks several years because of gaps.\nSummer means June to August. Every summer is compared with that gauge’s own 1991–2020 median.\nThe most recent values are unchecked raw data (the hover shows the share per year).\nLeibsch UP and Hohenbinde sit where channels and weirs split the river, so one gauge does not show all of its water. The gauge page places Hohenbinde on the Müggelspree, one branch of the lower Spree.\nWhen fetched, the Cottbus page carried a fault notice. Its latest values may change.\n\n\n\nShow code\nc = flow_heatmap(\n    stats,\n    STATIONS,\n    \"Dry summers show most strongly downstream of Cottbus\",\n    [\n        \"June–August mean flow, gauges listed from upstream to downstream. Blank: too few data.\",\n        \"Data: LfU Brandenburg (Pegelportal), own calculation. Recent values are unchecked.\",\n    ],\n)\nsave_figure(c, \"02_summer_heatmap\")\nc"
+  },
+  {
+    "objectID": "notebooks/02_how_much_water.html#is-there-a-trend-it-depends-on-where-you-start",
+    "href": "notebooks/02_how_much_water.html#is-there-a-trend-it-depends-on-where-you-start",
+    "title": "How much water: the Spree from Spremberg to Hohenbinde",
+    "section": "Is there a trend? It depends on where you start",
+    "text": "Is there a trend? It depends on where you start\nThe 1990s began with more water. If we start counting in 1991, flow falls; from 1996, no gauge stands out. Two more reasons for caution: neighbouring years resemble each other (which makes the usual test too optimistic), and the seven gauges share the same river, so they are not seven independent confirmations.\n\n\nShow code\nc = trend_ranges(\n    mq,\n    STATIONS,\n    f\"Counted from 1991 flow falls at {n_down[1991]} of {len(STATIONS)} gauges; from 1996 the signal fades\",\n    [\n        f\"Trend in all-year mean flow up to {LAST}, with 95 % range. Rust: p &lt; 0.05.\",\n        \"Data: LfU Brandenburg (Pegelportal), own calculation. Recent values are unchecked.\",\n    ],\n)\nsave_figure(c, \"02_trends\")\nc"
+  },
+  {
+    "objectID": "notebooks/02_how_much_water.html#near-the-mines-and-far-from-them",
+    "href": "notebooks/02_how_much_water.html#near-the-mines-and-far-from-them",
+    "title": "How much water: the Spree from Spremberg to Hohenbinde",
+    "section": "Near the mines and far from them",
+    "text": "Near the mines and far from them\nCottbus lies just below the mining area and the Spremberg reservoir. Hohenbinde lies beyond the Spreewald, where the river spreads out and can lose water to evaporation. Hohenbinde lies on the Müggelspree branch, so water that leaves the Spree into other channels before it is not measured there. The gap therefore mixes two things: water going into other channels, and real loss. UBA Texte 90/2023 (p. 29) says the Spreewald can take up to 8 m³/s on peak days in dry summers such as 2018–2020 and 2022. We cannot separate the two here.\n\n\nShow code\npair = [\"Cottbus\", \"Hohenbinde\"]\nc = two_lines(\n    stats[stats[\"station\"].isin(pair)],\n    pair,\n    f\"Hohenbinde carried less water than Cottbus in {n_less} of {len(wide)} summers\",\n    [\n        \"June–August mean flow per hydrological year.\",\n        \"Data: LfU Brandenburg (Pegelportal), own calculation. Recent values are unchecked.\",\n    ],\n)\nsave_figure(c, \"02_two_gauges\")\nc"
+  },
+  {
+    "objectID": "notebooks/02_how_much_water.html#days-of-low-flow",
+    "href": "notebooks/02_how_much_water.html#days-of-low-flow",
+    "title": "How much water: the Spree from Spremberg to Hohenbinde",
+    "section": "Days of low flow",
+    "text": "Days of low flow\nThe threshold is the MNQ: the average of each year’s lowest daily flow, 1991–2020, for that gauge. Cottbus can spend most of a year below its threshold: its dry-season flow stays within a narrow band just around it. The two panels are therefore not a comparison of severity.\n\n\nShow code\nlimit = ref.groupby(\"station\")[\"nq\"].mean().rename(\"limit\").reset_index()\nbelow = days_below(q, limit)\nbelow = below[below[\"hydro_year\"].between(1991, LAST) & below[\"station\"].isin(pair)]\nc = below_bars(\n    below,\n    pair,\n    \"Low-flow days cluster in the 2000s and again from 2018\",\n    [\n        \"Days per hydrological year below the gauge's 1991–2020 mean lowest flow (MNQ).\",\n        \"Data: LfU Brandenburg (Pegelportal), own calculation. Recent values are unchecked.\",\n    ],\n)\nsave_figure(c, \"02_low_flow_days\")\nc"
+  },
+  {
+    "objectID": "notebooks/02_how_much_water.html#what-this-does-and-does-not-show",
+    "href": "notebooks/02_how_much_water.html#what-this-does-and-does-not-show",
+    "title": "How much water: the Spree from Spremberg to Hohenbinde",
+    "section": "What this does and does not show",
+    "text": "What this does and does not show\n\nTwo low-flow periods stand out: the 2000s and the years from 2018. This notebook does not test why.\n“Downstream is lower” partly reflects where the gauges stand, because branches carry only part of the water.\n2022 was among the lowest summers at Hohenbinde but not at Cottbus.\nFlow is managed (reservoir, transfers, mine water), so these numbers are not “natural” river flow.\nSpreewitz is left out until its licence is confirmed; Berlin gauges wait for theirs."
+  }
+]
