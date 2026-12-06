@@ -1,5 +1,9 @@
-.PHONY: audit lint test
-# Phase 1+ will add: data, notebooks, site, report
+.PHONY: data refresh audit lint test
+# Later phases will add: notebooks, site, report
+data: ## build data/processed from cached or new downloads
+	uv run python -m spree.pipeline
+refresh: ## the same, downloading everything again
+	uv run python -m spree.pipeline --refresh
 audit: ## re-run the Phase 0 coverage audit
 	uv run python scripts/audit_coverage.py
 lint:

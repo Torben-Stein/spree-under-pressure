@@ -3,7 +3,7 @@
 A data story about how the river Spree changed between the Lausitz mining area and Berlin
 since 1990, how that relates to the lignite phase-out, and what trends suggest up to 2038.
 
-**Status: Phase 0 (scaffold and data audit).** No analysis results yet.
+**Status: Phase 1 (data pipeline).** No analysis results yet.
 
 - Project brief: [docs/PROJECT_BRIEF.md](docs/PROJECT_BRIEF.md)
 - Data audit: [docs/data_audit.md](docs/data_audit.md)
@@ -12,6 +12,8 @@ since 1990, how that relates to the lignite phase-out, and what trends suggest u
 ## Run
 
 Requires [uv](https://docs.astral.sh/uv/). `uv sync --managed-python` installs Python 3.12+ and dependencies.
+`make data` builds `data/processed/*.parquet`; `make refresh` downloads everything again.
+Processed files are not committed while two source licences are unconfirmed.
 `make audit` re-downloads the audited series and redraws the coverage chart.
 
 We describe developments and correlations. We do not claim causal proof.

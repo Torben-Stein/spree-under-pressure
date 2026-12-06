@@ -132,6 +132,13 @@ Level is omitted from analysis (weirs). Conductivity as sulfate proxy must be te
 11. **29 Nov 2026:** Sophienwerder discharge before 1998 is kept and flagged as a possible break; trends are run with
     and without it. The reported cause is still unchecked.
 
+## Found while building the pipeline (Phase 1)
+- **Berlin sensor faults:** conductivity of 2–21 µS/cm, oxygen of 864 and 869 mg/l on 1 Mar 2023, and water
+  temperature below -0.5 °C. They stay in `daily.parquet`, flagged `implausible`, and are left out of `monthly.parquet`.
+- The limits are ours. They catch impossible values only, not drift or small errors.
+- FAO grass evapotranspiration starts in 1991, so the climatic water balance does too.
+- WGMN is not in the pipeline: its endpoint was not written down in Phase 0.
+
 ## Not done
 - No dataset beyond those in `coverage.csv` was downloaded in full or quality-checked.
 - Licences marked "not checked" or "none found" need resolving before publishing processed data.

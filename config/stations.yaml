@@ -1,8 +1,22 @@
-# Proposed in Phase 0; see docs/data_audit.md. Not used by any pipeline yet.
-discharge:
-  pegelportal_brandenburg: {spreewitz: "5828200", spremberg: "5820900", braesinchen: "5828000",
-    cottbus: "5821000", luebben: "5823800", leibsch_up: "5824700", beeskow_up: "5825500", hohenbinde: "5827000"}
-  wasserportal_berlin: {sophienwerder: "5827700"}
-climate_dwd: {goerlitz: "01684", cottbus: "00880", lindenberg: "03015", berlin_tempelhof: "00433"}
-water_quality_berlin_daily: {rahnsdorf: "111", sophienwerder: "161"}
-water_quality_berlin_samples: {rahnsdorf: "110", baumschulenweg: "130", sophienwerder: "160"}
+# Approved 29 Nov 2026 (docs/data_audit.md, decisions 2 and 3). Discharge runs upstream to downstream.
+pegelportal_brandenburg:
+  "5828200": Spreewitz
+  "5820900": Spremberg
+  "5828000": Bräsinchen
+  "5821000": Cottbus
+  "5823800": Lübben
+  "5824700": Leibsch UP
+  "5825500": Beeskow UP
+  "5827000": Hohenbinde
+wasserportal_discharge: {"5827700": Sophienwerder}
+wasserportal_daily: {"111": Rahnsdorf, "161": Sophienwerder}
+wasserportal_samples: {"110": Rahnsdorf, "130": Baumschulenweg, "160": Sophienwerder}
+dwd:
+  "00880": Cottbus
+  "03015": Lindenberg
+  "00433": Berlin-Tempelhof
+  "01684": Görlitz
+  "01001": Doberlug-Kirchhain
+  "00314": Kubschütz (Bautzen)
+# WGMN (Spremberg, Neuhausen, Leibsch, Beeskow) is approved, but its endpoint was not recorded in
+# Phase 0 and still has to be found again.
