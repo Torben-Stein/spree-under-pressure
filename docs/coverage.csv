@@ -1,0 +1,1666 @@
+source,station,parameter,year,n,checked_share
+DWD CDC,Cottbus,air temperature,1990,365,
+DWD CDC,Cottbus,air temperature,1991,365,
+DWD CDC,Cottbus,air temperature,1992,366,
+DWD CDC,Cottbus,air temperature,1993,365,
+DWD CDC,Cottbus,air temperature,1994,365,
+DWD CDC,Cottbus,air temperature,1995,365,
+DWD CDC,Cottbus,air temperature,1996,366,
+DWD CDC,Cottbus,air temperature,1997,365,
+DWD CDC,Cottbus,air temperature,1998,365,
+DWD CDC,Cottbus,air temperature,1999,365,
+DWD CDC,Cottbus,air temperature,2000,366,
+DWD CDC,Cottbus,air temperature,2001,365,
+DWD CDC,Cottbus,air temperature,2002,365,
+DWD CDC,Cottbus,air temperature,2003,365,
+DWD CDC,Cottbus,air temperature,2004,366,
+DWD CDC,Cottbus,air temperature,2005,365,
+DWD CDC,Cottbus,air temperature,2006,365,
+DWD CDC,Cottbus,air temperature,2007,365,
+DWD CDC,Cottbus,air temperature,2008,366,
+DWD CDC,Cottbus,air temperature,2009,365,
+DWD CDC,Cottbus,air temperature,2010,365,
+DWD CDC,Cottbus,air temperature,2011,365,
+DWD CDC,Cottbus,air temperature,2012,366,
+DWD CDC,Cottbus,air temperature,2013,365,
+DWD CDC,Cottbus,air temperature,2014,365,
+DWD CDC,Cottbus,air temperature,2015,365,
+DWD CDC,Cottbus,air temperature,2016,366,
+DWD CDC,Cottbus,air temperature,2017,365,
+DWD CDC,Cottbus,air temperature,2018,365,
+DWD CDC,Cottbus,air temperature,2019,365,
+DWD CDC,Cottbus,air temperature,2020,366,
+DWD CDC,Cottbus,air temperature,2021,365,
+DWD CDC,Cottbus,air temperature,2022,365,
+DWD CDC,Cottbus,air temperature,2023,365,
+DWD CDC,Cottbus,air temperature,2024,366,
+DWD CDC,Cottbus,air temperature,2025,365,
+DWD CDC,Cottbus,air temperature,2026,332,
+DWD CDC,Cottbus,precipitation,1990,365,
+DWD CDC,Cottbus,precipitation,1991,365,
+DWD CDC,Cottbus,precipitation,1992,366,
+DWD CDC,Cottbus,precipitation,1993,365,
+DWD CDC,Cottbus,precipitation,1994,365,
+DWD CDC,Cottbus,precipitation,1995,365,
+DWD CDC,Cottbus,precipitation,1996,366,
+DWD CDC,Cottbus,precipitation,1997,365,
+DWD CDC,Cottbus,precipitation,1998,365,
+DWD CDC,Cottbus,precipitation,1999,365,
+DWD CDC,Cottbus,precipitation,2000,366,
+DWD CDC,Cottbus,precipitation,2001,365,
+DWD CDC,Cottbus,precipitation,2002,365,
+DWD CDC,Cottbus,precipitation,2003,365,
+DWD CDC,Cottbus,precipitation,2004,366,
+DWD CDC,Cottbus,precipitation,2005,365,
+DWD CDC,Cottbus,precipitation,2006,365,
+DWD CDC,Cottbus,precipitation,2007,365,
+DWD CDC,Cottbus,precipitation,2008,366,
+DWD CDC,Cottbus,precipitation,2009,365,
+DWD CDC,Cottbus,precipitation,2010,365,
+DWD CDC,Cottbus,precipitation,2011,365,
+DWD CDC,Cottbus,precipitation,2012,366,
+DWD CDC,Cottbus,precipitation,2013,365,
+DWD CDC,Cottbus,precipitation,2014,365,
+DWD CDC,Cottbus,precipitation,2015,365,
+DWD CDC,Cottbus,precipitation,2016,366,
+DWD CDC,Cottbus,precipitation,2017,365,
+DWD CDC,Cottbus,precipitation,2018,365,
+DWD CDC,Cottbus,precipitation,2019,365,
+DWD CDC,Cottbus,precipitation,2020,366,
+DWD CDC,Cottbus,precipitation,2021,365,
+DWD CDC,Cottbus,precipitation,2022,365,
+DWD CDC,Cottbus,precipitation,2023,361,
+DWD CDC,Cottbus,precipitation,2024,364,
+DWD CDC,Cottbus,precipitation,2025,364,
+DWD CDC,Cottbus,precipitation,2026,332,
+DWD CDC,Lindenberg,air temperature,1990,365,
+DWD CDC,Lindenberg,air temperature,1991,365,
+DWD CDC,Lindenberg,air temperature,1992,366,
+DWD CDC,Lindenberg,air temperature,1993,365,
+DWD CDC,Lindenberg,air temperature,1994,365,
+DWD CDC,Lindenberg,air temperature,1995,365,
+DWD CDC,Lindenberg,air temperature,1996,366,
+DWD CDC,Lindenberg,air temperature,1997,365,
+DWD CDC,Lindenberg,air temperature,1998,365,
+DWD CDC,Lindenberg,air temperature,1999,365,
+DWD CDC,Lindenberg,air temperature,2000,366,
+DWD CDC,Lindenberg,air temperature,2001,365,
+DWD CDC,Lindenberg,air temperature,2002,365,
+DWD CDC,Lindenberg,air temperature,2003,365,
+DWD CDC,Lindenberg,air temperature,2004,366,
+DWD CDC,Lindenberg,air temperature,2005,365,
+DWD CDC,Lindenberg,air temperature,2006,365,
+DWD CDC,Lindenberg,air temperature,2007,365,
+DWD CDC,Lindenberg,air temperature,2008,366,
+DWD CDC,Lindenberg,air temperature,2009,365,
+DWD CDC,Lindenberg,air temperature,2010,365,
+DWD CDC,Lindenberg,air temperature,2011,365,
+DWD CDC,Lindenberg,air temperature,2012,366,
+DWD CDC,Lindenberg,air temperature,2013,365,
+DWD CDC,Lindenberg,air temperature,2014,365,
+DWD CDC,Lindenberg,air temperature,2015,365,
+DWD CDC,Lindenberg,air temperature,2016,366,
+DWD CDC,Lindenberg,air temperature,2017,365,
+DWD CDC,Lindenberg,air temperature,2018,365,
+DWD CDC,Lindenberg,air temperature,2019,365,
+DWD CDC,Lindenberg,air temperature,2020,366,
+DWD CDC,Lindenberg,air temperature,2021,365,
+DWD CDC,Lindenberg,air temperature,2022,365,
+DWD CDC,Lindenberg,air temperature,2023,365,
+DWD CDC,Lindenberg,air temperature,2024,366,
+DWD CDC,Lindenberg,air temperature,2025,365,
+DWD CDC,Lindenberg,air temperature,2026,332,
+DWD CDC,Lindenberg,precipitation,1990,365,
+DWD CDC,Lindenberg,precipitation,1991,365,
+DWD CDC,Lindenberg,precipitation,1992,366,
+DWD CDC,Lindenberg,precipitation,1993,365,
+DWD CDC,Lindenberg,precipitation,1994,365,
+DWD CDC,Lindenberg,precipitation,1995,365,
+DWD CDC,Lindenberg,precipitation,1996,366,
+DWD CDC,Lindenberg,precipitation,1997,365,
+DWD CDC,Lindenberg,precipitation,1998,365,
+DWD CDC,Lindenberg,precipitation,1999,365,
+DWD CDC,Lindenberg,precipitation,2000,366,
+DWD CDC,Lindenberg,precipitation,2001,365,
+DWD CDC,Lindenberg,precipitation,2002,365,
+DWD CDC,Lindenberg,precipitation,2003,365,
+DWD CDC,Lindenberg,precipitation,2004,366,
+DWD CDC,Lindenberg,precipitation,2005,365,
+DWD CDC,Lindenberg,precipitation,2006,365,
+DWD CDC,Lindenberg,precipitation,2007,365,
+DWD CDC,Lindenberg,precipitation,2008,366,
+DWD CDC,Lindenberg,precipitation,2009,365,
+DWD CDC,Lindenberg,precipitation,2010,365,
+DWD CDC,Lindenberg,precipitation,2011,365,
+DWD CDC,Lindenberg,precipitation,2012,366,
+DWD CDC,Lindenberg,precipitation,2013,365,
+DWD CDC,Lindenberg,precipitation,2014,365,
+DWD CDC,Lindenberg,precipitation,2015,365,
+DWD CDC,Lindenberg,precipitation,2016,366,
+DWD CDC,Lindenberg,precipitation,2017,365,
+DWD CDC,Lindenberg,precipitation,2018,365,
+DWD CDC,Lindenberg,precipitation,2019,365,
+DWD CDC,Lindenberg,precipitation,2020,366,
+DWD CDC,Lindenberg,precipitation,2021,365,
+DWD CDC,Lindenberg,precipitation,2022,365,
+DWD CDC,Lindenberg,precipitation,2023,365,
+DWD CDC,Lindenberg,precipitation,2024,366,
+DWD CDC,Lindenberg,precipitation,2025,365,
+DWD CDC,Lindenberg,precipitation,2026,332,
+DWD CDC,Berlin-Tempelhof,air temperature,1990,365,
+DWD CDC,Berlin-Tempelhof,air temperature,1991,365,
+DWD CDC,Berlin-Tempelhof,air temperature,1992,366,
+DWD CDC,Berlin-Tempelhof,air temperature,1993,365,
+DWD CDC,Berlin-Tempelhof,air temperature,1994,365,
+DWD CDC,Berlin-Tempelhof,air temperature,1995,365,
+DWD CDC,Berlin-Tempelhof,air temperature,1996,366,
+DWD CDC,Berlin-Tempelhof,air temperature,1997,365,
+DWD CDC,Berlin-Tempelhof,air temperature,1998,365,
+DWD CDC,Berlin-Tempelhof,air temperature,1999,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2000,366,
+DWD CDC,Berlin-Tempelhof,air temperature,2001,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2002,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2003,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2004,366,
+DWD CDC,Berlin-Tempelhof,air temperature,2005,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2006,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2007,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2008,366,
+DWD CDC,Berlin-Tempelhof,air temperature,2009,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2010,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2011,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2012,366,
+DWD CDC,Berlin-Tempelhof,air temperature,2013,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2014,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2015,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2016,366,
+DWD CDC,Berlin-Tempelhof,air temperature,2017,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2018,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2019,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2020,366,
+DWD CDC,Berlin-Tempelhof,air temperature,2021,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2022,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2023,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2024,366,
+DWD CDC,Berlin-Tempelhof,air temperature,2025,365,
+DWD CDC,Berlin-Tempelhof,air temperature,2026,332,
+DWD CDC,Berlin-Tempelhof,precipitation,1990,365,
+DWD CDC,Berlin-Tempelhof,precipitation,1991,365,
+DWD CDC,Berlin-Tempelhof,precipitation,1992,366,
+DWD CDC,Berlin-Tempelhof,precipitation,1993,365,
+DWD CDC,Berlin-Tempelhof,precipitation,1994,365,
+DWD CDC,Berlin-Tempelhof,precipitation,1995,365,
+DWD CDC,Berlin-Tempelhof,precipitation,1996,366,
+DWD CDC,Berlin-Tempelhof,precipitation,1997,365,
+DWD CDC,Berlin-Tempelhof,precipitation,1998,365,
+DWD CDC,Berlin-Tempelhof,precipitation,1999,365,
+DWD CDC,Berlin-Tempelhof,precipitation,2000,366,
+DWD CDC,Berlin-Tempelhof,precipitation,2001,365,
+DWD CDC,Berlin-Tempelhof,precipitation,2002,365,
+DWD CDC,Berlin-Tempelhof,precipitation,2003,365,
+DWD CDC,Berlin-Tempelhof,precipitation,2004,366,
+DWD CDC,Berlin-Tempelhof,precipitation,2005,365,
+DWD CDC,Berlin-Tempelhof,precipitation,2006,365,
+DWD CDC,Berlin-Tempelhof,precipitation,2007,365,
+DWD CDC,Berlin-Tempelhof,precipitation,2008,366,
+DWD CDC,Berlin-Tempelhof,precipitation,2009,365,
+DWD CDC,Berlin-Tempelhof,precipitation,2010,365,
+DWD CDC,Berlin-Tempelhof,precipitation,2011,365,
+DWD CDC,Berlin-Tempelhof,precipitation,2012,366,
+DWD CDC,Berlin-Tempelhof,precipitation,2013,365,
+DWD CDC,Berlin-Tempelhof,precipitation,2014,365,
+DWD CDC,Berlin-Tempelhof,precipitation,2015,365,
+DWD CDC,Berlin-Tempelhof,precipitation,2016,366,
+DWD CDC,Berlin-Tempelhof,precipitation,2017,365,
+DWD CDC,Berlin-Tempelhof,precipitation,2018,365,
+DWD CDC,Berlin-Tempelhof,precipitation,2019,363,
+DWD CDC,Berlin-Tempelhof,precipitation,2020,366,
+DWD CDC,Berlin-Tempelhof,precipitation,2021,365,
+DWD CDC,Berlin-Tempelhof,precipitation,2022,365,
+DWD CDC,Berlin-Tempelhof,precipitation,2023,355,
+DWD CDC,Berlin-Tempelhof,precipitation,2024,366,
+DWD CDC,Berlin-Tempelhof,precipitation,2025,365,
+DWD CDC,Berlin-Tempelhof,precipitation,2026,331,
+DWD CDC,Görlitz,air temperature,1990,365,
+DWD CDC,Görlitz,air temperature,1991,365,
+DWD CDC,Görlitz,air temperature,1992,366,
+DWD CDC,Görlitz,air temperature,1993,365,
+DWD CDC,Görlitz,air temperature,1994,365,
+DWD CDC,Görlitz,air temperature,1995,365,
+DWD CDC,Görlitz,air temperature,1996,366,
+DWD CDC,Görlitz,air temperature,1997,365,
+DWD CDC,Görlitz,air temperature,1998,365,
+DWD CDC,Görlitz,air temperature,1999,365,
+DWD CDC,Görlitz,air temperature,2000,366,
+DWD CDC,Görlitz,air temperature,2001,365,
+DWD CDC,Görlitz,air temperature,2002,365,
+DWD CDC,Görlitz,air temperature,2003,365,
+DWD CDC,Görlitz,air temperature,2004,366,
+DWD CDC,Görlitz,air temperature,2005,365,
+DWD CDC,Görlitz,air temperature,2006,365,
+DWD CDC,Görlitz,air temperature,2007,365,
+DWD CDC,Görlitz,air temperature,2008,366,
+DWD CDC,Görlitz,air temperature,2009,365,
+DWD CDC,Görlitz,air temperature,2010,365,
+DWD CDC,Görlitz,air temperature,2011,365,
+DWD CDC,Görlitz,air temperature,2012,366,
+DWD CDC,Görlitz,air temperature,2013,365,
+DWD CDC,Görlitz,air temperature,2014,365,
+DWD CDC,Görlitz,air temperature,2015,365,
+DWD CDC,Görlitz,air temperature,2016,366,
+DWD CDC,Görlitz,air temperature,2017,365,
+DWD CDC,Görlitz,air temperature,2018,365,
+DWD CDC,Görlitz,air temperature,2019,365,
+DWD CDC,Görlitz,air temperature,2020,366,
+DWD CDC,Görlitz,air temperature,2021,365,
+DWD CDC,Görlitz,air temperature,2022,365,
+DWD CDC,Görlitz,air temperature,2023,365,
+DWD CDC,Görlitz,air temperature,2024,366,
+DWD CDC,Görlitz,air temperature,2025,365,
+DWD CDC,Görlitz,air temperature,2026,332,
+DWD CDC,Görlitz,precipitation,1990,365,
+DWD CDC,Görlitz,precipitation,1991,365,
+DWD CDC,Görlitz,precipitation,1992,366,
+DWD CDC,Görlitz,precipitation,1993,365,
+DWD CDC,Görlitz,precipitation,1994,365,
+DWD CDC,Görlitz,precipitation,1995,365,
+DWD CDC,Görlitz,precipitation,1996,366,
+DWD CDC,Görlitz,precipitation,1997,365,
+DWD CDC,Görlitz,precipitation,1998,365,
+DWD CDC,Görlitz,precipitation,1999,365,
+DWD CDC,Görlitz,precipitation,2000,366,
+DWD CDC,Görlitz,precipitation,2001,365,
+DWD CDC,Görlitz,precipitation,2002,365,
+DWD CDC,Görlitz,precipitation,2003,365,
+DWD CDC,Görlitz,precipitation,2004,366,
+DWD CDC,Görlitz,precipitation,2005,365,
+DWD CDC,Görlitz,precipitation,2006,365,
+DWD CDC,Görlitz,precipitation,2007,365,
+DWD CDC,Görlitz,precipitation,2008,366,
+DWD CDC,Görlitz,precipitation,2009,365,
+DWD CDC,Görlitz,precipitation,2010,365,
+DWD CDC,Görlitz,precipitation,2011,365,
+DWD CDC,Görlitz,precipitation,2012,366,
+DWD CDC,Görlitz,precipitation,2013,365,
+DWD CDC,Görlitz,precipitation,2014,365,
+DWD CDC,Görlitz,precipitation,2015,365,
+DWD CDC,Görlitz,precipitation,2016,366,
+DWD CDC,Görlitz,precipitation,2017,365,
+DWD CDC,Görlitz,precipitation,2018,365,
+DWD CDC,Görlitz,precipitation,2019,365,
+DWD CDC,Görlitz,precipitation,2020,366,
+DWD CDC,Görlitz,precipitation,2021,365,
+DWD CDC,Görlitz,precipitation,2022,365,
+DWD CDC,Görlitz,precipitation,2023,365,
+DWD CDC,Görlitz,precipitation,2024,366,
+DWD CDC,Görlitz,precipitation,2025,365,
+DWD CDC,Görlitz,precipitation,2026,332,
+DWD CDC,Doberlug-Kirchhain,air temperature,1990,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,1991,362,
+DWD CDC,Doberlug-Kirchhain,air temperature,1992,351,
+DWD CDC,Doberlug-Kirchhain,air temperature,1993,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,1994,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,1995,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,1996,366,
+DWD CDC,Doberlug-Kirchhain,air temperature,1997,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,1998,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,1999,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2000,366,
+DWD CDC,Doberlug-Kirchhain,air temperature,2001,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2002,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2003,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2004,366,
+DWD CDC,Doberlug-Kirchhain,air temperature,2005,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2006,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2007,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2008,366,
+DWD CDC,Doberlug-Kirchhain,air temperature,2009,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2010,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2011,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2012,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2013,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2014,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2015,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2016,366,
+DWD CDC,Doberlug-Kirchhain,air temperature,2017,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2018,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2019,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2020,366,
+DWD CDC,Doberlug-Kirchhain,air temperature,2021,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2022,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2023,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2024,366,
+DWD CDC,Doberlug-Kirchhain,air temperature,2025,365,
+DWD CDC,Doberlug-Kirchhain,air temperature,2026,332,
+DWD CDC,Doberlug-Kirchhain,precipitation,1990,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,1991,360,
+DWD CDC,Doberlug-Kirchhain,precipitation,1992,343,
+DWD CDC,Doberlug-Kirchhain,precipitation,1993,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,1994,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,1995,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,1996,366,
+DWD CDC,Doberlug-Kirchhain,precipitation,1997,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,1998,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,1999,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,2000,366,
+DWD CDC,Doberlug-Kirchhain,precipitation,2001,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,2002,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,2003,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,2004,366,
+DWD CDC,Doberlug-Kirchhain,precipitation,2005,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,2006,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,2007,364,
+DWD CDC,Doberlug-Kirchhain,precipitation,2008,366,
+DWD CDC,Doberlug-Kirchhain,precipitation,2009,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,2010,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,2011,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,2012,366,
+DWD CDC,Doberlug-Kirchhain,precipitation,2013,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,2014,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,2015,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,2016,366,
+DWD CDC,Doberlug-Kirchhain,precipitation,2017,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,2018,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,2019,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,2020,366,
+DWD CDC,Doberlug-Kirchhain,precipitation,2021,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,2022,365,
+DWD CDC,Doberlug-Kirchhain,precipitation,2023,363,
+DWD CDC,Doberlug-Kirchhain,precipitation,2024,366,
+DWD CDC,Doberlug-Kirchhain,precipitation,2025,363,
+DWD CDC,Doberlug-Kirchhain,precipitation,2026,332,
+DWD CDC,Lübben-Blumenfelde,air temperature,1991,92,
+DWD CDC,Lübben-Blumenfelde,air temperature,1992,366,
+DWD CDC,Lübben-Blumenfelde,air temperature,1993,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,1994,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,1995,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,1996,366,
+DWD CDC,Lübben-Blumenfelde,air temperature,1997,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,1998,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,1999,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2000,366,
+DWD CDC,Lübben-Blumenfelde,air temperature,2001,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2002,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2003,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2004,366,
+DWD CDC,Lübben-Blumenfelde,air temperature,2005,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2006,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2007,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2008,361,
+DWD CDC,Lübben-Blumenfelde,air temperature,2009,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2010,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2011,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2012,366,
+DWD CDC,Lübben-Blumenfelde,air temperature,2013,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2014,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2015,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2016,366,
+DWD CDC,Lübben-Blumenfelde,air temperature,2017,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2018,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2019,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2020,366,
+DWD CDC,Lübben-Blumenfelde,air temperature,2021,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2022,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2023,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2024,366,
+DWD CDC,Lübben-Blumenfelde,air temperature,2025,365,
+DWD CDC,Lübben-Blumenfelde,air temperature,2026,332,
+DWD CDC,Lübben-Blumenfelde,precipitation,1991,92,
+DWD CDC,Lübben-Blumenfelde,precipitation,1992,366,
+DWD CDC,Lübben-Blumenfelde,precipitation,1993,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,1994,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,1995,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,1996,366,
+DWD CDC,Lübben-Blumenfelde,precipitation,1997,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,1998,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,1999,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,2000,366,
+DWD CDC,Lübben-Blumenfelde,precipitation,2001,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,2002,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,2003,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,2004,366,
+DWD CDC,Lübben-Blumenfelde,precipitation,2005,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,2006,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,2007,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,2008,366,
+DWD CDC,Lübben-Blumenfelde,precipitation,2009,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,2010,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,2011,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,2012,366,
+DWD CDC,Lübben-Blumenfelde,precipitation,2013,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,2014,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,2015,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,2016,366,
+DWD CDC,Lübben-Blumenfelde,precipitation,2017,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,2018,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,2019,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,2020,366,
+DWD CDC,Lübben-Blumenfelde,precipitation,2021,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,2022,363,
+DWD CDC,Lübben-Blumenfelde,precipitation,2023,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,2024,366,
+DWD CDC,Lübben-Blumenfelde,precipitation,2025,365,
+DWD CDC,Lübben-Blumenfelde,precipitation,2026,332,
+DWD CDC,Kubschütz (Bautzen),air temperature,1990,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,1991,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,1992,366,
+DWD CDC,Kubschütz (Bautzen),air temperature,1993,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,1994,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,1995,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,1996,366,
+DWD CDC,Kubschütz (Bautzen),air temperature,1997,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,1998,212,
+DWD CDC,Kubschütz (Bautzen),air temperature,1999,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,2000,366,
+DWD CDC,Kubschütz (Bautzen),air temperature,2001,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,2002,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,2003,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,2004,366,
+DWD CDC,Kubschütz (Bautzen),air temperature,2005,357,
+DWD CDC,Kubschütz (Bautzen),air temperature,2006,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,2007,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,2008,366,
+DWD CDC,Kubschütz (Bautzen),air temperature,2009,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,2010,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,2011,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,2012,366,
+DWD CDC,Kubschütz (Bautzen),air temperature,2013,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,2014,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,2015,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,2016,366,
+DWD CDC,Kubschütz (Bautzen),air temperature,2017,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,2018,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,2019,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,2020,366,
+DWD CDC,Kubschütz (Bautzen),air temperature,2021,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,2022,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,2023,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,2024,366,
+DWD CDC,Kubschütz (Bautzen),air temperature,2025,365,
+DWD CDC,Kubschütz (Bautzen),air temperature,2026,332,
+DWD CDC,Kubschütz (Bautzen),precipitation,1990,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,1991,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,1992,366,
+DWD CDC,Kubschütz (Bautzen),precipitation,1993,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,1994,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,1995,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,1996,366,
+DWD CDC,Kubschütz (Bautzen),precipitation,1997,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,1998,212,
+DWD CDC,Kubschütz (Bautzen),precipitation,1999,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,2000,366,
+DWD CDC,Kubschütz (Bautzen),precipitation,2001,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,2002,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,2003,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,2004,366,
+DWD CDC,Kubschütz (Bautzen),precipitation,2005,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,2006,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,2007,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,2008,366,
+DWD CDC,Kubschütz (Bautzen),precipitation,2009,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,2010,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,2011,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,2012,366,
+DWD CDC,Kubschütz (Bautzen),precipitation,2013,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,2014,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,2015,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,2016,366,
+DWD CDC,Kubschütz (Bautzen),precipitation,2017,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,2018,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,2019,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,2020,366,
+DWD CDC,Kubschütz (Bautzen),precipitation,2021,364,
+DWD CDC,Kubschütz (Bautzen),precipitation,2022,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,2023,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,2024,366,
+DWD CDC,Kubschütz (Bautzen),precipitation,2025,365,
+DWD CDC,Kubschütz (Bautzen),precipitation,2026,332,
+DWD CDC,Hoyerswerda,air temperature,2010,364,
+DWD CDC,Hoyerswerda,air temperature,2011,364,
+DWD CDC,Hoyerswerda,air temperature,2012,366,
+DWD CDC,Hoyerswerda,air temperature,2013,365,
+DWD CDC,Hoyerswerda,air temperature,2014,365,
+DWD CDC,Hoyerswerda,air temperature,2015,365,
+DWD CDC,Hoyerswerda,air temperature,2016,366,
+DWD CDC,Hoyerswerda,air temperature,2017,365,
+DWD CDC,Hoyerswerda,air temperature,2018,365,
+DWD CDC,Hoyerswerda,air temperature,2019,365,
+DWD CDC,Hoyerswerda,air temperature,2020,366,
+DWD CDC,Hoyerswerda,air temperature,2021,365,
+DWD CDC,Hoyerswerda,air temperature,2022,365,
+DWD CDC,Hoyerswerda,air temperature,2023,365,
+DWD CDC,Hoyerswerda,air temperature,2024,366,
+DWD CDC,Hoyerswerda,air temperature,2025,365,
+DWD CDC,Hoyerswerda,air temperature,2026,332,
+DWD CDC,Hoyerswerda,precipitation,2010,365,
+DWD CDC,Hoyerswerda,precipitation,2011,365,
+DWD CDC,Hoyerswerda,precipitation,2012,366,
+DWD CDC,Hoyerswerda,precipitation,2013,365,
+DWD CDC,Hoyerswerda,precipitation,2014,365,
+DWD CDC,Hoyerswerda,precipitation,2015,365,
+DWD CDC,Hoyerswerda,precipitation,2016,366,
+DWD CDC,Hoyerswerda,precipitation,2017,365,
+DWD CDC,Hoyerswerda,precipitation,2018,365,
+DWD CDC,Hoyerswerda,precipitation,2019,365,
+DWD CDC,Hoyerswerda,precipitation,2020,366,
+DWD CDC,Hoyerswerda,precipitation,2021,365,
+DWD CDC,Hoyerswerda,precipitation,2022,365,
+DWD CDC,Hoyerswerda,precipitation,2023,363,
+DWD CDC,Hoyerswerda,precipitation,2024,366,
+DWD CDC,Hoyerswerda,precipitation,2025,365,
+DWD CDC,Hoyerswerda,precipitation,2026,332,
+LfU Pegelportal,Spreewitz,level,1990,61,1.0
+LfU Pegelportal,Spreewitz,level,1991,365,1.0
+LfU Pegelportal,Spreewitz,level,1992,366,1.0
+LfU Pegelportal,Spreewitz,level,1993,365,1.0
+LfU Pegelportal,Spreewitz,level,1994,365,1.0
+LfU Pegelportal,Spreewitz,level,1995,365,1.0
+LfU Pegelportal,Spreewitz,level,1996,366,1.0
+LfU Pegelportal,Spreewitz,level,1997,365,1.0
+LfU Pegelportal,Spreewitz,level,1998,365,1.0
+LfU Pegelportal,Spreewitz,level,1999,365,1.0
+LfU Pegelportal,Spreewitz,level,2000,366,1.0
+LfU Pegelportal,Spreewitz,level,2001,365,1.0
+LfU Pegelportal,Spreewitz,level,2002,365,1.0
+LfU Pegelportal,Spreewitz,level,2003,365,1.0
+LfU Pegelportal,Spreewitz,level,2004,366,1.0
+LfU Pegelportal,Spreewitz,level,2005,365,1.0
+LfU Pegelportal,Spreewitz,level,2006,365,1.0
+LfU Pegelportal,Spreewitz,level,2007,365,1.0
+LfU Pegelportal,Spreewitz,level,2008,366,1.0
+LfU Pegelportal,Spreewitz,level,2009,365,1.0
+LfU Pegelportal,Spreewitz,level,2010,365,1.0
+LfU Pegelportal,Spreewitz,level,2011,365,1.0
+LfU Pegelportal,Spreewitz,level,2012,366,1.0
+LfU Pegelportal,Spreewitz,level,2013,365,1.0
+LfU Pegelportal,Spreewitz,level,2014,365,1.0
+LfU Pegelportal,Spreewitz,level,2015,365,1.0
+LfU Pegelportal,Spreewitz,level,2016,366,1.0
+LfU Pegelportal,Spreewitz,level,2017,365,1.0
+LfU Pegelportal,Spreewitz,level,2018,365,1.0
+LfU Pegelportal,Spreewitz,level,2019,365,1.0
+LfU Pegelportal,Spreewitz,level,2020,366,1.0
+LfU Pegelportal,Spreewitz,level,2021,363,0.0
+LfU Pegelportal,Spreewitz,level,2022,365,0.0
+LfU Pegelportal,Spreewitz,level,2023,362,0.0
+LfU Pegelportal,Spreewitz,level,2024,366,0.0
+LfU Pegelportal,Spreewitz,level,2025,365,0.0
+LfU Pegelportal,Spreewitz,level,2026,332,0.0
+LfU Pegelportal,Spreewitz,discharge,1990,61,1.0
+LfU Pegelportal,Spreewitz,discharge,1991,365,1.0
+LfU Pegelportal,Spreewitz,discharge,1992,366,1.0
+LfU Pegelportal,Spreewitz,discharge,1993,365,1.0
+LfU Pegelportal,Spreewitz,discharge,1994,365,1.0
+LfU Pegelportal,Spreewitz,discharge,1995,365,1.0
+LfU Pegelportal,Spreewitz,discharge,1996,366,1.0
+LfU Pegelportal,Spreewitz,discharge,1997,365,1.0
+LfU Pegelportal,Spreewitz,discharge,1998,365,1.0
+LfU Pegelportal,Spreewitz,discharge,1999,365,1.0
+LfU Pegelportal,Spreewitz,discharge,2000,366,1.0
+LfU Pegelportal,Spreewitz,discharge,2001,365,1.0
+LfU Pegelportal,Spreewitz,discharge,2002,365,1.0
+LfU Pegelportal,Spreewitz,discharge,2003,365,1.0
+LfU Pegelportal,Spreewitz,discharge,2004,366,1.0
+LfU Pegelportal,Spreewitz,discharge,2005,365,1.0
+LfU Pegelportal,Spreewitz,discharge,2006,365,1.0
+LfU Pegelportal,Spreewitz,discharge,2007,365,1.0
+LfU Pegelportal,Spreewitz,discharge,2008,366,1.0
+LfU Pegelportal,Spreewitz,discharge,2009,365,1.0
+LfU Pegelportal,Spreewitz,discharge,2010,365,1.0
+LfU Pegelportal,Spreewitz,discharge,2011,365,1.0
+LfU Pegelportal,Spreewitz,discharge,2012,366,1.0
+LfU Pegelportal,Spreewitz,discharge,2013,365,1.0
+LfU Pegelportal,Spreewitz,discharge,2014,365,1.0
+LfU Pegelportal,Spreewitz,discharge,2015,365,1.0
+LfU Pegelportal,Spreewitz,discharge,2016,366,1.0
+LfU Pegelportal,Spreewitz,discharge,2017,365,1.0
+LfU Pegelportal,Spreewitz,discharge,2018,365,0.984
+LfU Pegelportal,Spreewitz,discharge,2019,365,0.948
+LfU Pegelportal,Spreewitz,discharge,2020,366,0.951
+LfU Pegelportal,Spreewitz,discharge,2021,359,0.0
+LfU Pegelportal,Spreewitz,discharge,2022,363,0.0
+LfU Pegelportal,Spreewitz,discharge,2023,355,0.0
+LfU Pegelportal,Spreewitz,discharge,2024,366,0.0
+LfU Pegelportal,Spreewitz,discharge,2025,363,0.0
+LfU Pegelportal,Spreewitz,discharge,2026,312,0.0
+LfU Pegelportal,Spremberg,level,1990,61,1.0
+LfU Pegelportal,Spremberg,level,1991,365,1.0
+LfU Pegelportal,Spremberg,level,1992,366,1.0
+LfU Pegelportal,Spremberg,level,1993,365,1.0
+LfU Pegelportal,Spremberg,level,1994,365,1.0
+LfU Pegelportal,Spremberg,level,1995,365,1.0
+LfU Pegelportal,Spremberg,level,1996,366,1.0
+LfU Pegelportal,Spremberg,level,1997,365,1.0
+LfU Pegelportal,Spremberg,level,1998,365,1.0
+LfU Pegelportal,Spremberg,level,1999,365,1.0
+LfU Pegelportal,Spremberg,level,2000,366,1.0
+LfU Pegelportal,Spremberg,level,2001,365,1.0
+LfU Pegelportal,Spremberg,level,2002,365,1.0
+LfU Pegelportal,Spremberg,level,2003,365,1.0
+LfU Pegelportal,Spremberg,level,2004,366,1.0
+LfU Pegelportal,Spremberg,level,2005,365,1.0
+LfU Pegelportal,Spremberg,level,2006,365,1.0
+LfU Pegelportal,Spremberg,level,2007,365,1.0
+LfU Pegelportal,Spremberg,level,2008,366,1.0
+LfU Pegelportal,Spremberg,level,2009,365,1.0
+LfU Pegelportal,Spremberg,level,2010,365,1.0
+LfU Pegelportal,Spremberg,level,2011,365,1.0
+LfU Pegelportal,Spremberg,level,2012,366,1.0
+LfU Pegelportal,Spremberg,level,2013,365,1.0
+LfU Pegelportal,Spremberg,level,2014,365,1.0
+LfU Pegelportal,Spremberg,level,2015,365,1.0
+LfU Pegelportal,Spremberg,level,2016,366,1.0
+LfU Pegelportal,Spremberg,level,2017,365,1.0
+LfU Pegelportal,Spremberg,level,2018,365,1.0
+LfU Pegelportal,Spremberg,level,2019,365,1.0
+LfU Pegelportal,Spremberg,level,2020,366,1.0
+LfU Pegelportal,Spremberg,level,2021,365,1.0
+LfU Pegelportal,Spremberg,level,2022,365,1.0
+LfU Pegelportal,Spremberg,level,2023,365,1.0
+LfU Pegelportal,Spremberg,level,2024,366,0.833
+LfU Pegelportal,Spremberg,level,2025,365,0.296
+LfU Pegelportal,Spremberg,level,2026,331,0.0
+LfU Pegelportal,Spremberg,discharge,1990,61,1.0
+LfU Pegelportal,Spremberg,discharge,1991,365,1.0
+LfU Pegelportal,Spremberg,discharge,1992,366,1.0
+LfU Pegelportal,Spremberg,discharge,1993,365,1.0
+LfU Pegelportal,Spremberg,discharge,1994,365,1.0
+LfU Pegelportal,Spremberg,discharge,1995,365,1.0
+LfU Pegelportal,Spremberg,discharge,1996,366,1.0
+LfU Pegelportal,Spremberg,discharge,1997,365,1.0
+LfU Pegelportal,Spremberg,discharge,1998,365,1.0
+LfU Pegelportal,Spremberg,discharge,1999,365,1.0
+LfU Pegelportal,Spremberg,discharge,2000,366,1.0
+LfU Pegelportal,Spremberg,discharge,2001,365,1.0
+LfU Pegelportal,Spremberg,discharge,2002,365,1.0
+LfU Pegelportal,Spremberg,discharge,2003,365,1.0
+LfU Pegelportal,Spremberg,discharge,2004,366,1.0
+LfU Pegelportal,Spremberg,discharge,2005,365,1.0
+LfU Pegelportal,Spremberg,discharge,2006,365,1.0
+LfU Pegelportal,Spremberg,discharge,2007,365,1.0
+LfU Pegelportal,Spremberg,discharge,2008,366,1.0
+LfU Pegelportal,Spremberg,discharge,2009,365,1.0
+LfU Pegelportal,Spremberg,discharge,2010,365,1.0
+LfU Pegelportal,Spremberg,discharge,2011,365,1.0
+LfU Pegelportal,Spremberg,discharge,2012,366,1.0
+LfU Pegelportal,Spremberg,discharge,2013,365,1.0
+LfU Pegelportal,Spremberg,discharge,2014,365,1.0
+LfU Pegelportal,Spremberg,discharge,2015,365,1.0
+LfU Pegelportal,Spremberg,discharge,2016,366,1.0
+LfU Pegelportal,Spremberg,discharge,2017,365,1.0
+LfU Pegelportal,Spremberg,discharge,2018,365,1.0
+LfU Pegelportal,Spremberg,discharge,2019,365,1.0
+LfU Pegelportal,Spremberg,discharge,2020,366,1.0
+LfU Pegelportal,Spremberg,discharge,2021,365,1.0
+LfU Pegelportal,Spremberg,discharge,2022,365,1.0
+LfU Pegelportal,Spremberg,discharge,2023,365,1.0
+LfU Pegelportal,Spremberg,discharge,2024,366,0.989
+LfU Pegelportal,Spremberg,discharge,2025,365,0.997
+LfU Pegelportal,Spremberg,discharge,2026,331,0.0
+LfU Pegelportal,Bräsinchen,level,1990,61,1.0
+LfU Pegelportal,Bräsinchen,level,1991,365,1.0
+LfU Pegelportal,Bräsinchen,level,1992,366,1.0
+LfU Pegelportal,Bräsinchen,level,1993,365,1.0
+LfU Pegelportal,Bräsinchen,level,1994,365,0.997
+LfU Pegelportal,Bräsinchen,level,1995,365,1.0
+LfU Pegelportal,Bräsinchen,level,1996,366,1.0
+LfU Pegelportal,Bräsinchen,level,1997,365,1.0
+LfU Pegelportal,Bräsinchen,level,1998,365,1.0
+LfU Pegelportal,Bräsinchen,level,1999,365,1.0
+LfU Pegelportal,Bräsinchen,level,2000,366,1.0
+LfU Pegelportal,Bräsinchen,level,2001,365,1.0
+LfU Pegelportal,Bräsinchen,level,2002,365,1.0
+LfU Pegelportal,Bräsinchen,level,2003,365,1.0
+LfU Pegelportal,Bräsinchen,level,2004,366,1.0
+LfU Pegelportal,Bräsinchen,level,2005,365,1.0
+LfU Pegelportal,Bräsinchen,level,2006,365,1.0
+LfU Pegelportal,Bräsinchen,level,2007,365,1.0
+LfU Pegelportal,Bräsinchen,level,2008,366,1.0
+LfU Pegelportal,Bräsinchen,level,2009,365,1.0
+LfU Pegelportal,Bräsinchen,level,2010,365,1.0
+LfU Pegelportal,Bräsinchen,level,2011,365,1.0
+LfU Pegelportal,Bräsinchen,level,2012,366,1.0
+LfU Pegelportal,Bräsinchen,level,2013,365,1.0
+LfU Pegelportal,Bräsinchen,level,2014,365,1.0
+LfU Pegelportal,Bräsinchen,level,2015,365,1.0
+LfU Pegelportal,Bräsinchen,level,2016,366,1.0
+LfU Pegelportal,Bräsinchen,level,2017,365,1.0
+LfU Pegelportal,Bräsinchen,level,2018,365,1.0
+LfU Pegelportal,Bräsinchen,level,2019,365,1.0
+LfU Pegelportal,Bräsinchen,level,2020,366,1.0
+LfU Pegelportal,Bräsinchen,level,2021,365,1.0
+LfU Pegelportal,Bräsinchen,level,2022,365,1.0
+LfU Pegelportal,Bräsinchen,level,2023,365,1.0
+LfU Pegelportal,Bräsinchen,level,2024,366,0.902
+LfU Pegelportal,Bräsinchen,level,2025,365,0.134
+LfU Pegelportal,Bräsinchen,level,2026,331,0.0
+LfU Pegelportal,Bräsinchen,discharge,1990,61,1.0
+LfU Pegelportal,Bräsinchen,discharge,1991,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,1992,366,1.0
+LfU Pegelportal,Bräsinchen,discharge,1993,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,1994,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,1995,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,1996,366,1.0
+LfU Pegelportal,Bräsinchen,discharge,1997,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,1998,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,1999,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,2000,366,1.0
+LfU Pegelportal,Bräsinchen,discharge,2001,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,2002,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,2003,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,2004,366,1.0
+LfU Pegelportal,Bräsinchen,discharge,2005,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,2006,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,2007,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,2008,366,1.0
+LfU Pegelportal,Bräsinchen,discharge,2009,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,2010,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,2011,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,2012,366,1.0
+LfU Pegelportal,Bräsinchen,discharge,2013,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,2014,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,2015,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,2016,366,1.0
+LfU Pegelportal,Bräsinchen,discharge,2017,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,2018,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,2019,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,2020,366,1.0
+LfU Pegelportal,Bräsinchen,discharge,2021,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,2022,365,0.997
+LfU Pegelportal,Bräsinchen,discharge,2023,365,1.0
+LfU Pegelportal,Bräsinchen,discharge,2024,366,0.964
+LfU Pegelportal,Bräsinchen,discharge,2025,365,0.822
+LfU Pegelportal,Bräsinchen,discharge,2026,331,0.0
+LfU Pegelportal,Cottbus,level,1990,61,1.0
+LfU Pegelportal,Cottbus,level,1991,365,1.0
+LfU Pegelportal,Cottbus,level,1992,366,1.0
+LfU Pegelportal,Cottbus,level,1993,365,1.0
+LfU Pegelportal,Cottbus,level,1994,365,0.627
+LfU Pegelportal,Cottbus,level,1995,365,0.107
+LfU Pegelportal,Cottbus,level,1996,366,0.046
+LfU Pegelportal,Cottbus,level,1997,365,0.071
+LfU Pegelportal,Cottbus,level,1998,365,0.008
+LfU Pegelportal,Cottbus,level,1999,365,0.033
+LfU Pegelportal,Cottbus,level,2000,366,0.027
+LfU Pegelportal,Cottbus,level,2001,365,0.016
+LfU Pegelportal,Cottbus,level,2002,365,0.0
+LfU Pegelportal,Cottbus,level,2003,365,0.003
+LfU Pegelportal,Cottbus,level,2004,366,0.087
+LfU Pegelportal,Cottbus,level,2005,365,0.0
+LfU Pegelportal,Cottbus,level,2006,365,0.003
+LfU Pegelportal,Cottbus,level,2007,365,0.005
+LfU Pegelportal,Cottbus,level,2008,366,0.003
+LfU Pegelportal,Cottbus,level,2009,365,0.0
+LfU Pegelportal,Cottbus,level,2010,365,0.0
+LfU Pegelportal,Cottbus,level,2011,365,0.0
+LfU Pegelportal,Cottbus,level,2012,366,0.0
+LfU Pegelportal,Cottbus,level,2013,365,0.0
+LfU Pegelportal,Cottbus,level,2014,365,0.003
+LfU Pegelportal,Cottbus,level,2015,365,0.0
+LfU Pegelportal,Cottbus,level,2016,366,0.003
+LfU Pegelportal,Cottbus,level,2017,365,0.0
+LfU Pegelportal,Cottbus,level,2018,365,0.003
+LfU Pegelportal,Cottbus,level,2019,365,0.167
+LfU Pegelportal,Cottbus,level,2020,366,1.0
+LfU Pegelportal,Cottbus,level,2021,365,1.0
+LfU Pegelportal,Cottbus,level,2022,365,1.0
+LfU Pegelportal,Cottbus,level,2023,365,1.0
+LfU Pegelportal,Cottbus,level,2024,366,0.833
+LfU Pegelportal,Cottbus,level,2025,365,0.258
+LfU Pegelportal,Cottbus,level,2026,331,0.0
+LfU Pegelportal,Cottbus,discharge,1990,61,1.0
+LfU Pegelportal,Cottbus,discharge,1991,365,1.0
+LfU Pegelportal,Cottbus,discharge,1992,366,1.0
+LfU Pegelportal,Cottbus,discharge,1993,365,1.0
+LfU Pegelportal,Cottbus,discharge,1994,365,1.0
+LfU Pegelportal,Cottbus,discharge,1995,365,1.0
+LfU Pegelportal,Cottbus,discharge,1996,366,1.0
+LfU Pegelportal,Cottbus,discharge,1997,365,1.0
+LfU Pegelportal,Cottbus,discharge,1998,365,1.0
+LfU Pegelportal,Cottbus,discharge,1999,365,1.0
+LfU Pegelportal,Cottbus,discharge,2000,366,1.0
+LfU Pegelportal,Cottbus,discharge,2001,365,1.0
+LfU Pegelportal,Cottbus,discharge,2002,365,1.0
+LfU Pegelportal,Cottbus,discharge,2003,365,1.0
+LfU Pegelportal,Cottbus,discharge,2004,366,1.0
+LfU Pegelportal,Cottbus,discharge,2005,365,1.0
+LfU Pegelportal,Cottbus,discharge,2006,365,1.0
+LfU Pegelportal,Cottbus,discharge,2007,365,1.0
+LfU Pegelportal,Cottbus,discharge,2008,366,1.0
+LfU Pegelportal,Cottbus,discharge,2009,365,1.0
+LfU Pegelportal,Cottbus,discharge,2010,365,1.0
+LfU Pegelportal,Cottbus,discharge,2011,365,0.986
+LfU Pegelportal,Cottbus,discharge,2012,366,0.997
+LfU Pegelportal,Cottbus,discharge,2013,365,0.995
+LfU Pegelportal,Cottbus,discharge,2014,365,0.981
+LfU Pegelportal,Cottbus,discharge,2015,365,0.989
+LfU Pegelportal,Cottbus,discharge,2016,366,0.978
+LfU Pegelportal,Cottbus,discharge,2017,365,0.962
+LfU Pegelportal,Cottbus,discharge,2018,365,0.852
+LfU Pegelportal,Cottbus,discharge,2019,365,0.932
+LfU Pegelportal,Cottbus,discharge,2020,366,1.0
+LfU Pegelportal,Cottbus,discharge,2021,365,1.0
+LfU Pegelportal,Cottbus,discharge,2022,365,1.0
+LfU Pegelportal,Cottbus,discharge,2023,365,1.0
+LfU Pegelportal,Cottbus,discharge,2024,366,1.0
+LfU Pegelportal,Cottbus,discharge,2025,365,0.992
+LfU Pegelportal,Cottbus,discharge,2026,331,0.0
+LfU Pegelportal,Lübben,level,1991,55,1.0
+LfU Pegelportal,Lübben,level,1992,366,1.0
+LfU Pegelportal,Lübben,level,1993,365,1.0
+LfU Pegelportal,Lübben,level,1994,365,1.0
+LfU Pegelportal,Lübben,level,1995,365,1.0
+LfU Pegelportal,Lübben,level,1996,366,1.0
+LfU Pegelportal,Lübben,level,1997,365,1.0
+LfU Pegelportal,Lübben,level,1998,365,1.0
+LfU Pegelportal,Lübben,level,1999,365,1.0
+LfU Pegelportal,Lübben,level,2000,366,1.0
+LfU Pegelportal,Lübben,level,2001,365,1.0
+LfU Pegelportal,Lübben,level,2002,365,1.0
+LfU Pegelportal,Lübben,level,2003,365,1.0
+LfU Pegelportal,Lübben,level,2004,366,1.0
+LfU Pegelportal,Lübben,level,2005,365,1.0
+LfU Pegelportal,Lübben,level,2006,365,1.0
+LfU Pegelportal,Lübben,level,2007,365,1.0
+LfU Pegelportal,Lübben,level,2008,366,1.0
+LfU Pegelportal,Lübben,level,2009,365,1.0
+LfU Pegelportal,Lübben,level,2010,365,1.0
+LfU Pegelportal,Lübben,level,2011,365,1.0
+LfU Pegelportal,Lübben,level,2012,366,1.0
+LfU Pegelportal,Lübben,level,2013,365,1.0
+LfU Pegelportal,Lübben,level,2014,365,1.0
+LfU Pegelportal,Lübben,level,2015,365,1.0
+LfU Pegelportal,Lübben,level,2016,366,1.0
+LfU Pegelportal,Lübben,level,2017,365,1.0
+LfU Pegelportal,Lübben,level,2018,365,1.0
+LfU Pegelportal,Lübben,level,2019,365,1.0
+LfU Pegelportal,Lübben,level,2020,366,1.0
+LfU Pegelportal,Lübben,level,2021,365,1.0
+LfU Pegelportal,Lübben,level,2022,365,1.0
+LfU Pegelportal,Lübben,level,2023,365,1.0
+LfU Pegelportal,Lübben,level,2024,366,0.833
+LfU Pegelportal,Lübben,level,2025,365,0.2
+LfU Pegelportal,Lübben,level,2026,330,0.0
+LfU Pegelportal,Lübben,discharge,1991,55,1.0
+LfU Pegelportal,Lübben,discharge,1992,366,1.0
+LfU Pegelportal,Lübben,discharge,1993,365,1.0
+LfU Pegelportal,Lübben,discharge,1994,365,1.0
+LfU Pegelportal,Lübben,discharge,1995,365,1.0
+LfU Pegelportal,Lübben,discharge,1996,366,1.0
+LfU Pegelportal,Lübben,discharge,1997,365,1.0
+LfU Pegelportal,Lübben,discharge,1998,365,1.0
+LfU Pegelportal,Lübben,discharge,1999,365,1.0
+LfU Pegelportal,Lübben,discharge,2000,366,1.0
+LfU Pegelportal,Lübben,discharge,2001,365,1.0
+LfU Pegelportal,Lübben,discharge,2002,365,1.0
+LfU Pegelportal,Lübben,discharge,2003,365,1.0
+LfU Pegelportal,Lübben,discharge,2004,366,1.0
+LfU Pegelportal,Lübben,discharge,2005,365,1.0
+LfU Pegelportal,Lübben,discharge,2006,365,1.0
+LfU Pegelportal,Lübben,discharge,2007,365,1.0
+LfU Pegelportal,Lübben,discharge,2008,366,1.0
+LfU Pegelportal,Lübben,discharge,2009,365,1.0
+LfU Pegelportal,Lübben,discharge,2010,365,1.0
+LfU Pegelportal,Lübben,discharge,2011,365,1.0
+LfU Pegelportal,Lübben,discharge,2012,366,1.0
+LfU Pegelportal,Lübben,discharge,2013,365,1.0
+LfU Pegelportal,Lübben,discharge,2014,365,1.0
+LfU Pegelportal,Lübben,discharge,2015,365,1.0
+LfU Pegelportal,Lübben,discharge,2016,366,1.0
+LfU Pegelportal,Lübben,discharge,2017,365,0.986
+LfU Pegelportal,Lübben,discharge,2018,365,0.992
+LfU Pegelportal,Lübben,discharge,2019,365,1.0
+LfU Pegelportal,Lübben,discharge,2020,366,1.0
+LfU Pegelportal,Lübben,discharge,2021,365,1.0
+LfU Pegelportal,Lübben,discharge,2022,365,1.0
+LfU Pegelportal,Lübben,discharge,2023,258,0.702
+LfU Pegelportal,Lübben,discharge,2024,366,0.88
+LfU Pegelportal,Lübben,discharge,2025,365,0.652
+LfU Pegelportal,Lübben,discharge,2026,298,0.017
+LfU Pegelportal,Leibsch UP,level,1990,61,1.0
+LfU Pegelportal,Leibsch UP,level,1991,365,1.0
+LfU Pegelportal,Leibsch UP,level,1992,366,1.0
+LfU Pegelportal,Leibsch UP,level,1993,365,1.0
+LfU Pegelportal,Leibsch UP,level,1994,365,1.0
+LfU Pegelportal,Leibsch UP,level,1995,365,1.0
+LfU Pegelportal,Leibsch UP,level,1996,366,1.0
+LfU Pegelportal,Leibsch UP,level,1997,365,1.0
+LfU Pegelportal,Leibsch UP,level,1998,365,1.0
+LfU Pegelportal,Leibsch UP,level,1999,365,1.0
+LfU Pegelportal,Leibsch UP,level,2000,366,1.0
+LfU Pegelportal,Leibsch UP,level,2001,365,1.0
+LfU Pegelportal,Leibsch UP,level,2002,365,1.0
+LfU Pegelportal,Leibsch UP,level,2003,365,1.0
+LfU Pegelportal,Leibsch UP,level,2004,366,1.0
+LfU Pegelportal,Leibsch UP,level,2005,365,1.0
+LfU Pegelportal,Leibsch UP,level,2006,365,1.0
+LfU Pegelportal,Leibsch UP,level,2007,365,1.0
+LfU Pegelportal,Leibsch UP,level,2008,366,1.0
+LfU Pegelportal,Leibsch UP,level,2009,365,1.0
+LfU Pegelportal,Leibsch UP,level,2010,365,1.0
+LfU Pegelportal,Leibsch UP,level,2011,365,1.0
+LfU Pegelportal,Leibsch UP,level,2012,366,1.0
+LfU Pegelportal,Leibsch UP,level,2013,365,1.0
+LfU Pegelportal,Leibsch UP,level,2014,365,1.0
+LfU Pegelportal,Leibsch UP,level,2015,365,1.0
+LfU Pegelportal,Leibsch UP,level,2016,366,1.0
+LfU Pegelportal,Leibsch UP,level,2017,365,1.0
+LfU Pegelportal,Leibsch UP,level,2018,365,1.0
+LfU Pegelportal,Leibsch UP,level,2019,365,0.833
+LfU Pegelportal,Leibsch UP,level,2020,366,0.186
+LfU Pegelportal,Leibsch UP,level,2021,365,1.0
+LfU Pegelportal,Leibsch UP,level,2022,365,1.0
+LfU Pegelportal,Leibsch UP,level,2023,365,1.0
+LfU Pegelportal,Leibsch UP,level,2024,366,0.833
+LfU Pegelportal,Leibsch UP,level,2025,365,0.0
+LfU Pegelportal,Leibsch UP,level,2026,329,0.0
+LfU Pegelportal,Leibsch UP,discharge,1990,61,1.0
+LfU Pegelportal,Leibsch UP,discharge,1991,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,1992,366,1.0
+LfU Pegelportal,Leibsch UP,discharge,1993,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,1994,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,1995,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,1996,366,1.0
+LfU Pegelportal,Leibsch UP,discharge,1997,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,1998,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,1999,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,2000,366,1.0
+LfU Pegelportal,Leibsch UP,discharge,2001,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,2002,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,2003,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,2004,366,1.0
+LfU Pegelportal,Leibsch UP,discharge,2005,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,2006,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,2007,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,2008,366,1.0
+LfU Pegelportal,Leibsch UP,discharge,2009,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,2010,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,2011,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,2012,366,1.0
+LfU Pegelportal,Leibsch UP,discharge,2013,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,2014,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,2015,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,2016,366,0.986
+LfU Pegelportal,Leibsch UP,discharge,2017,365,0.795
+LfU Pegelportal,Leibsch UP,discharge,2018,365,0.995
+LfU Pegelportal,Leibsch UP,discharge,2019,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,2020,366,1.0
+LfU Pegelportal,Leibsch UP,discharge,2021,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,2022,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,2023,365,1.0
+LfU Pegelportal,Leibsch UP,discharge,2024,366,0.992
+LfU Pegelportal,Leibsch UP,discharge,2025,365,0.488
+LfU Pegelportal,Leibsch UP,discharge,2026,331,0.205
+LfU Pegelportal,Beeskow UP,level,1990,61,1.0
+LfU Pegelportal,Beeskow UP,level,1991,365,1.0
+LfU Pegelportal,Beeskow UP,level,1992,366,1.0
+LfU Pegelportal,Beeskow UP,level,1993,365,1.0
+LfU Pegelportal,Beeskow UP,level,1994,365,1.0
+LfU Pegelportal,Beeskow UP,level,1995,365,1.0
+LfU Pegelportal,Beeskow UP,level,1996,366,1.0
+LfU Pegelportal,Beeskow UP,level,1997,365,1.0
+LfU Pegelportal,Beeskow UP,level,1998,365,1.0
+LfU Pegelportal,Beeskow UP,level,1999,365,1.0
+LfU Pegelportal,Beeskow UP,level,2000,366,1.0
+LfU Pegelportal,Beeskow UP,level,2001,365,1.0
+LfU Pegelportal,Beeskow UP,level,2002,365,1.0
+LfU Pegelportal,Beeskow UP,level,2003,365,1.0
+LfU Pegelportal,Beeskow UP,level,2004,366,1.0
+LfU Pegelportal,Beeskow UP,level,2005,365,1.0
+LfU Pegelportal,Beeskow UP,level,2006,365,1.0
+LfU Pegelportal,Beeskow UP,level,2007,365,1.0
+LfU Pegelportal,Beeskow UP,level,2008,366,1.0
+LfU Pegelportal,Beeskow UP,level,2009,365,1.0
+LfU Pegelportal,Beeskow UP,level,2010,365,1.0
+LfU Pegelportal,Beeskow UP,level,2011,365,1.0
+LfU Pegelportal,Beeskow UP,level,2012,366,1.0
+LfU Pegelportal,Beeskow UP,level,2013,365,1.0
+LfU Pegelportal,Beeskow UP,level,2014,365,1.0
+LfU Pegelportal,Beeskow UP,level,2015,365,1.0
+LfU Pegelportal,Beeskow UP,level,2016,366,1.0
+LfU Pegelportal,Beeskow UP,level,2017,365,1.0
+LfU Pegelportal,Beeskow UP,level,2018,365,1.0
+LfU Pegelportal,Beeskow UP,level,2019,365,1.0
+LfU Pegelportal,Beeskow UP,level,2020,366,1.0
+LfU Pegelportal,Beeskow UP,level,2021,365,1.0
+LfU Pegelportal,Beeskow UP,level,2022,365,1.0
+LfU Pegelportal,Beeskow UP,level,2023,365,1.0
+LfU Pegelportal,Beeskow UP,level,2024,366,1.0
+LfU Pegelportal,Beeskow UP,level,2025,365,0.83
+LfU Pegelportal,Beeskow UP,level,2026,331,0.0
+LfU Pegelportal,Beeskow UP,discharge,1990,61,1.0
+LfU Pegelportal,Beeskow UP,discharge,1991,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,1992,366,1.0
+LfU Pegelportal,Beeskow UP,discharge,1993,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,1994,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,1995,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,1996,366,1.0
+LfU Pegelportal,Beeskow UP,discharge,1997,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,1998,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,1999,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,2000,366,1.0
+LfU Pegelportal,Beeskow UP,discharge,2001,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,2002,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,2003,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,2004,366,1.0
+LfU Pegelportal,Beeskow UP,discharge,2005,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,2006,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,2007,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,2008,366,1.0
+LfU Pegelportal,Beeskow UP,discharge,2009,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,2010,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,2011,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,2012,366,1.0
+LfU Pegelportal,Beeskow UP,discharge,2013,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,2014,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,2015,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,2016,366,1.0
+LfU Pegelportal,Beeskow UP,discharge,2017,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,2018,365,0.871
+LfU Pegelportal,Beeskow UP,discharge,2019,365,0.751
+LfU Pegelportal,Beeskow UP,discharge,2020,366,1.0
+LfU Pegelportal,Beeskow UP,discharge,2021,365,1.0
+LfU Pegelportal,Beeskow UP,discharge,2022,365,0.997
+LfU Pegelportal,Beeskow UP,discharge,2023,365,0.984
+LfU Pegelportal,Beeskow UP,discharge,2024,366,0.986
+LfU Pegelportal,Beeskow UP,discharge,2025,365,0.83
+LfU Pegelportal,Beeskow UP,discharge,2026,331,0.0
+LfU Pegelportal,Hohenbinde,level,1990,61,1.0
+LfU Pegelportal,Hohenbinde,level,1991,365,1.0
+LfU Pegelportal,Hohenbinde,level,1992,366,1.0
+LfU Pegelportal,Hohenbinde,level,1993,365,1.0
+LfU Pegelportal,Hohenbinde,level,1994,365,1.0
+LfU Pegelportal,Hohenbinde,level,1995,365,1.0
+LfU Pegelportal,Hohenbinde,level,1996,366,1.0
+LfU Pegelportal,Hohenbinde,level,1997,365,1.0
+LfU Pegelportal,Hohenbinde,level,1998,365,1.0
+LfU Pegelportal,Hohenbinde,level,1999,365,1.0
+LfU Pegelportal,Hohenbinde,level,2000,366,1.0
+LfU Pegelportal,Hohenbinde,level,2001,365,1.0
+LfU Pegelportal,Hohenbinde,level,2002,365,1.0
+LfU Pegelportal,Hohenbinde,level,2003,365,1.0
+LfU Pegelportal,Hohenbinde,level,2004,366,1.0
+LfU Pegelportal,Hohenbinde,level,2005,365,1.0
+LfU Pegelportal,Hohenbinde,level,2006,365,1.0
+LfU Pegelportal,Hohenbinde,level,2007,365,1.0
+LfU Pegelportal,Hohenbinde,level,2008,366,1.0
+LfU Pegelportal,Hohenbinde,level,2009,365,1.0
+LfU Pegelportal,Hohenbinde,level,2010,365,1.0
+LfU Pegelportal,Hohenbinde,level,2011,365,1.0
+LfU Pegelportal,Hohenbinde,level,2012,366,1.0
+LfU Pegelportal,Hohenbinde,level,2013,365,1.0
+LfU Pegelportal,Hohenbinde,level,2014,365,1.0
+LfU Pegelportal,Hohenbinde,level,2015,365,1.0
+LfU Pegelportal,Hohenbinde,level,2016,366,1.0
+LfU Pegelportal,Hohenbinde,level,2017,365,1.0
+LfU Pegelportal,Hohenbinde,level,2018,365,1.0
+LfU Pegelportal,Hohenbinde,level,2019,365,1.0
+LfU Pegelportal,Hohenbinde,level,2020,366,1.0
+LfU Pegelportal,Hohenbinde,level,2021,365,1.0
+LfU Pegelportal,Hohenbinde,level,2022,365,1.0
+LfU Pegelportal,Hohenbinde,level,2023,365,1.0
+LfU Pegelportal,Hohenbinde,level,2024,366,1.0
+LfU Pegelportal,Hohenbinde,level,2025,365,0.83
+LfU Pegelportal,Hohenbinde,level,2026,331,0.0
+LfU Pegelportal,Hohenbinde,discharge,1990,61,1.0
+LfU Pegelportal,Hohenbinde,discharge,1991,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,1992,366,1.0
+LfU Pegelportal,Hohenbinde,discharge,1993,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,1994,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,1995,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,1996,366,1.0
+LfU Pegelportal,Hohenbinde,discharge,1997,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,1998,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,1999,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,2000,366,1.0
+LfU Pegelportal,Hohenbinde,discharge,2001,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,2002,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,2003,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,2004,366,1.0
+LfU Pegelportal,Hohenbinde,discharge,2005,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,2006,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,2007,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,2008,366,1.0
+LfU Pegelportal,Hohenbinde,discharge,2009,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,2010,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,2011,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,2012,366,1.0
+LfU Pegelportal,Hohenbinde,discharge,2013,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,2014,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,2015,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,2016,366,1.0
+LfU Pegelportal,Hohenbinde,discharge,2017,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,2018,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,2019,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,2020,366,1.0
+LfU Pegelportal,Hohenbinde,discharge,2021,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,2022,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,2023,365,1.0
+LfU Pegelportal,Hohenbinde,discharge,2024,366,0.844
+LfU Pegelportal,Hohenbinde,discharge,2025,365,0.077
+LfU Pegelportal,Hohenbinde,discharge,2026,331,0.003
+Wasserportal Berlin,Fähre Rahnsdorf,discharge,2016,264,
+Wasserportal Berlin,Fähre Rahnsdorf,discharge,2017,365,
+Wasserportal Berlin,Fähre Rahnsdorf,discharge,2018,365,
+Wasserportal Berlin,Fähre Rahnsdorf,discharge,2019,365,
+Wasserportal Berlin,Fähre Rahnsdorf,discharge,2020,366,
+Wasserportal Berlin,Fähre Rahnsdorf,discharge,2021,365,
+Wasserportal Berlin,Fähre Rahnsdorf,discharge,2022,365,
+Wasserportal Berlin,Fähre Rahnsdorf,discharge,2023,365,
+Wasserportal Berlin,Fähre Rahnsdorf,discharge,2024,366,
+Wasserportal Berlin,Fähre Rahnsdorf,discharge,2025,365,
+Wasserportal Berlin,Fähre Rahnsdorf,discharge,2026,328,
+Wasserportal Berlin,Sophienwerder,discharge,1990,365,
+Wasserportal Berlin,Sophienwerder,discharge,1991,365,
+Wasserportal Berlin,Sophienwerder,discharge,1992,366,
+Wasserportal Berlin,Sophienwerder,discharge,1993,365,
+Wasserportal Berlin,Sophienwerder,discharge,1994,365,
+Wasserportal Berlin,Sophienwerder,discharge,1995,365,
+Wasserportal Berlin,Sophienwerder,discharge,1996,366,
+Wasserportal Berlin,Sophienwerder,discharge,1997,365,
+Wasserportal Berlin,Sophienwerder,discharge,1998,365,
+Wasserportal Berlin,Sophienwerder,discharge,1999,365,
+Wasserportal Berlin,Sophienwerder,discharge,2000,366,
+Wasserportal Berlin,Sophienwerder,discharge,2001,365,
+Wasserportal Berlin,Sophienwerder,discharge,2002,365,
+Wasserportal Berlin,Sophienwerder,discharge,2003,365,
+Wasserportal Berlin,Sophienwerder,discharge,2004,366,
+Wasserportal Berlin,Sophienwerder,discharge,2005,365,
+Wasserportal Berlin,Sophienwerder,discharge,2006,365,
+Wasserportal Berlin,Sophienwerder,discharge,2007,365,
+Wasserportal Berlin,Sophienwerder,discharge,2008,366,
+Wasserportal Berlin,Sophienwerder,discharge,2009,365,
+Wasserportal Berlin,Sophienwerder,discharge,2010,365,
+Wasserportal Berlin,Sophienwerder,discharge,2011,365,
+Wasserportal Berlin,Sophienwerder,discharge,2012,366,
+Wasserportal Berlin,Sophienwerder,discharge,2013,365,
+Wasserportal Berlin,Sophienwerder,discharge,2014,365,
+Wasserportal Berlin,Sophienwerder,discharge,2015,365,
+Wasserportal Berlin,Sophienwerder,discharge,2016,366,
+Wasserportal Berlin,Sophienwerder,discharge,2017,365,
+Wasserportal Berlin,Sophienwerder,discharge,2018,365,
+Wasserportal Berlin,Sophienwerder,discharge,2019,365,
+Wasserportal Berlin,Sophienwerder,discharge,2020,366,
+Wasserportal Berlin,Sophienwerder,discharge,2021,365,
+Wasserportal Berlin,Sophienwerder,discharge,2022,365,
+Wasserportal Berlin,Sophienwerder,discharge,2023,365,
+Wasserportal Berlin,Sophienwerder,discharge,2024,366,
+Wasserportal Berlin,Sophienwerder,discharge,2025,365,
+Wasserportal Berlin,Sophienwerder,discharge,2026,265,
+Wasserportal Berlin,Rahnsdorf,water temperature,1995,54,
+Wasserportal Berlin,Rahnsdorf,water temperature,1996,246,
+Wasserportal Berlin,Rahnsdorf,water temperature,1997,261,
+Wasserportal Berlin,Rahnsdorf,water temperature,1998,365,
+Wasserportal Berlin,Rahnsdorf,water temperature,1999,360,
+Wasserportal Berlin,Rahnsdorf,water temperature,2000,355,
+Wasserportal Berlin,Rahnsdorf,water temperature,2001,356,
+Wasserportal Berlin,Rahnsdorf,water temperature,2002,363,
+Wasserportal Berlin,Rahnsdorf,water temperature,2003,347,
+Wasserportal Berlin,Rahnsdorf,water temperature,2004,364,
+Wasserportal Berlin,Rahnsdorf,water temperature,2005,363,
+Wasserportal Berlin,Rahnsdorf,water temperature,2006,365,
+Wasserportal Berlin,Rahnsdorf,water temperature,2007,363,
+Wasserportal Berlin,Rahnsdorf,water temperature,2008,356,
+Wasserportal Berlin,Rahnsdorf,water temperature,2009,348,
+Wasserportal Berlin,Rahnsdorf,water temperature,2010,338,
+Wasserportal Berlin,Rahnsdorf,water temperature,2011,365,
+Wasserportal Berlin,Rahnsdorf,water temperature,2012,358,
+Wasserportal Berlin,Rahnsdorf,water temperature,2013,332,
+Wasserportal Berlin,Rahnsdorf,water temperature,2014,350,
+Wasserportal Berlin,Rahnsdorf,water temperature,2015,309,
+Wasserportal Berlin,Rahnsdorf,water temperature,2016,353,
+Wasserportal Berlin,Rahnsdorf,water temperature,2017,363,
+Wasserportal Berlin,Rahnsdorf,water temperature,2018,363,
+Wasserportal Berlin,Rahnsdorf,water temperature,2019,352,
+Wasserportal Berlin,Rahnsdorf,water temperature,2020,366,
+Wasserportal Berlin,Rahnsdorf,water temperature,2021,365,
+Wasserportal Berlin,Rahnsdorf,water temperature,2022,364,
+Wasserportal Berlin,Rahnsdorf,water temperature,2023,355,
+Wasserportal Berlin,Rahnsdorf,water temperature,2024,361,
+Wasserportal Berlin,Rahnsdorf,water temperature,2025,350,
+Wasserportal Berlin,Rahnsdorf,water temperature,2026,144,
+Wasserportal Berlin,Rahnsdorf,conductivity,1995,54,
+Wasserportal Berlin,Rahnsdorf,conductivity,1996,241,
+Wasserportal Berlin,Rahnsdorf,conductivity,1997,251,
+Wasserportal Berlin,Rahnsdorf,conductivity,1998,365,
+Wasserportal Berlin,Rahnsdorf,conductivity,1999,360,
+Wasserportal Berlin,Rahnsdorf,conductivity,2000,347,
+Wasserportal Berlin,Rahnsdorf,conductivity,2001,356,
+Wasserportal Berlin,Rahnsdorf,conductivity,2002,363,
+Wasserportal Berlin,Rahnsdorf,conductivity,2003,347,
+Wasserportal Berlin,Rahnsdorf,conductivity,2004,364,
+Wasserportal Berlin,Rahnsdorf,conductivity,2005,365,
+Wasserportal Berlin,Rahnsdorf,conductivity,2006,365,
+Wasserportal Berlin,Rahnsdorf,conductivity,2007,363,
+Wasserportal Berlin,Rahnsdorf,conductivity,2008,336,
+Wasserportal Berlin,Rahnsdorf,conductivity,2009,351,
+Wasserportal Berlin,Rahnsdorf,conductivity,2010,341,
+Wasserportal Berlin,Rahnsdorf,conductivity,2011,365,
+Wasserportal Berlin,Rahnsdorf,conductivity,2012,358,
+Wasserportal Berlin,Rahnsdorf,conductivity,2013,332,
+Wasserportal Berlin,Rahnsdorf,conductivity,2014,350,
+Wasserportal Berlin,Rahnsdorf,conductivity,2015,309,
+Wasserportal Berlin,Rahnsdorf,conductivity,2016,355,
+Wasserportal Berlin,Rahnsdorf,conductivity,2017,365,
+Wasserportal Berlin,Rahnsdorf,conductivity,2018,365,
+Wasserportal Berlin,Rahnsdorf,conductivity,2019,365,
+Wasserportal Berlin,Rahnsdorf,conductivity,2020,366,
+Wasserportal Berlin,Rahnsdorf,conductivity,2021,365,
+Wasserportal Berlin,Rahnsdorf,conductivity,2022,365,
+Wasserportal Berlin,Rahnsdorf,conductivity,2023,363,
+Wasserportal Berlin,Rahnsdorf,conductivity,2024,366,
+Wasserportal Berlin,Rahnsdorf,conductivity,2025,365,
+Wasserportal Berlin,Rahnsdorf,conductivity,2026,330,
+Wasserportal Berlin,Rahnsdorf,oxygen,1995,54,
+Wasserportal Berlin,Rahnsdorf,oxygen,1996,246,
+Wasserportal Berlin,Rahnsdorf,oxygen,1997,269,
+Wasserportal Berlin,Rahnsdorf,oxygen,1998,365,
+Wasserportal Berlin,Rahnsdorf,oxygen,1999,359,
+Wasserportal Berlin,Rahnsdorf,oxygen,2000,296,
+Wasserportal Berlin,Rahnsdorf,oxygen,2001,353,
+Wasserportal Berlin,Rahnsdorf,oxygen,2002,363,
+Wasserportal Berlin,Rahnsdorf,oxygen,2003,343,
+Wasserportal Berlin,Rahnsdorf,oxygen,2004,364,
+Wasserportal Berlin,Rahnsdorf,oxygen,2005,334,
+Wasserportal Berlin,Rahnsdorf,oxygen,2006,365,
+Wasserportal Berlin,Rahnsdorf,oxygen,2007,363,
+Wasserportal Berlin,Rahnsdorf,oxygen,2008,334,
+Wasserportal Berlin,Rahnsdorf,oxygen,2009,348,
+Wasserportal Berlin,Rahnsdorf,oxygen,2010,341,
+Wasserportal Berlin,Rahnsdorf,oxygen,2011,365,
+Wasserportal Berlin,Rahnsdorf,oxygen,2012,357,
+Wasserportal Berlin,Rahnsdorf,oxygen,2013,332,
+Wasserportal Berlin,Rahnsdorf,oxygen,2014,350,
+Wasserportal Berlin,Rahnsdorf,oxygen,2015,309,
+Wasserportal Berlin,Rahnsdorf,oxygen,2016,355,
+Wasserportal Berlin,Rahnsdorf,oxygen,2017,356,
+Wasserportal Berlin,Rahnsdorf,oxygen,2018,359,
+Wasserportal Berlin,Rahnsdorf,oxygen,2019,353,
+Wasserportal Berlin,Rahnsdorf,oxygen,2020,365,
+Wasserportal Berlin,Rahnsdorf,oxygen,2021,364,
+Wasserportal Berlin,Rahnsdorf,oxygen,2022,361,
+Wasserportal Berlin,Rahnsdorf,oxygen,2023,354,
+Wasserportal Berlin,Rahnsdorf,oxygen,2024,362,
+Wasserportal Berlin,Rahnsdorf,oxygen,2025,352,
+Wasserportal Berlin,Rahnsdorf,oxygen,2026,181,
+Wasserportal Berlin,Rahnsdorf,pH,1995,54,
+Wasserportal Berlin,Rahnsdorf,pH,1996,246,
+Wasserportal Berlin,Rahnsdorf,pH,1997,269,
+Wasserportal Berlin,Rahnsdorf,pH,1998,362,
+Wasserportal Berlin,Rahnsdorf,pH,1999,360,
+Wasserportal Berlin,Rahnsdorf,pH,2000,352,
+Wasserportal Berlin,Rahnsdorf,pH,2001,343,
+Wasserportal Berlin,Rahnsdorf,pH,2002,363,
+Wasserportal Berlin,Rahnsdorf,pH,2003,347,
+Wasserportal Berlin,Rahnsdorf,pH,2004,364,
+Wasserportal Berlin,Rahnsdorf,pH,2005,329,
+Wasserportal Berlin,Rahnsdorf,pH,2006,341,
+Wasserportal Berlin,Rahnsdorf,pH,2007,363,
+Wasserportal Berlin,Rahnsdorf,pH,2008,356,
+Wasserportal Berlin,Rahnsdorf,pH,2009,351,
+Wasserportal Berlin,Rahnsdorf,pH,2010,339,
+Wasserportal Berlin,Rahnsdorf,pH,2011,365,
+Wasserportal Berlin,Rahnsdorf,pH,2012,358,
+Wasserportal Berlin,Rahnsdorf,pH,2013,332,
+Wasserportal Berlin,Rahnsdorf,pH,2014,345,
+Wasserportal Berlin,Rahnsdorf,pH,2015,301,
+Wasserportal Berlin,Rahnsdorf,pH,2016,355,
+Wasserportal Berlin,Rahnsdorf,pH,2017,363,
+Wasserportal Berlin,Rahnsdorf,pH,2018,363,
+Wasserportal Berlin,Rahnsdorf,pH,2019,354,
+Wasserportal Berlin,Rahnsdorf,pH,2020,365,
+Wasserportal Berlin,Rahnsdorf,pH,2021,364,
+Wasserportal Berlin,Rahnsdorf,pH,2022,337,
+Wasserportal Berlin,Rahnsdorf,pH,2023,355,
+Wasserportal Berlin,Rahnsdorf,pH,2024,359,
+Wasserportal Berlin,Rahnsdorf,pH,2025,326,
+Wasserportal Berlin,Rahnsdorf,pH,2026,168,
+Wasserportal Berlin,Sophienwerder,water temperature,1990,358,
+Wasserportal Berlin,Sophienwerder,water temperature,1991,357,
+Wasserportal Berlin,Sophienwerder,water temperature,1992,359,
+Wasserportal Berlin,Sophienwerder,water temperature,1993,365,
+Wasserportal Berlin,Sophienwerder,water temperature,1994,365,
+Wasserportal Berlin,Sophienwerder,water temperature,1995,361,
+Wasserportal Berlin,Sophienwerder,water temperature,1996,363,
+Wasserportal Berlin,Sophienwerder,water temperature,1997,345,
+Wasserportal Berlin,Sophienwerder,water temperature,1998,339,
+Wasserportal Berlin,Sophienwerder,water temperature,1999,365,
+Wasserportal Berlin,Sophienwerder,water temperature,2000,308,
+Wasserportal Berlin,Sophienwerder,water temperature,2001,352,
+Wasserportal Berlin,Sophienwerder,water temperature,2002,358,
+Wasserportal Berlin,Sophienwerder,water temperature,2003,343,
+Wasserportal Berlin,Sophienwerder,water temperature,2004,362,
+Wasserportal Berlin,Sophienwerder,water temperature,2005,347,
+Wasserportal Berlin,Sophienwerder,water temperature,2006,358,
+Wasserportal Berlin,Sophienwerder,water temperature,2007,354,
+Wasserportal Berlin,Sophienwerder,water temperature,2008,361,
+Wasserportal Berlin,Sophienwerder,water temperature,2009,343,
+Wasserportal Berlin,Sophienwerder,water temperature,2010,363,
+Wasserportal Berlin,Sophienwerder,water temperature,2011,361,
+Wasserportal Berlin,Sophienwerder,water temperature,2012,354,
+Wasserportal Berlin,Sophienwerder,water temperature,2013,325,
+Wasserportal Berlin,Sophienwerder,water temperature,2014,342,
+Wasserportal Berlin,Sophienwerder,water temperature,2015,303,
+Wasserportal Berlin,Sophienwerder,water temperature,2016,354,
+Wasserportal Berlin,Sophienwerder,water temperature,2017,360,
+Wasserportal Berlin,Sophienwerder,water temperature,2018,360,
+Wasserportal Berlin,Sophienwerder,water temperature,2019,361,
+Wasserportal Berlin,Sophienwerder,water temperature,2020,364,
+Wasserportal Berlin,Sophienwerder,water temperature,2021,365,
+Wasserportal Berlin,Sophienwerder,water temperature,2022,365,
+Wasserportal Berlin,Sophienwerder,water temperature,2023,347,
+Wasserportal Berlin,Sophienwerder,water temperature,2024,358,
+Wasserportal Berlin,Sophienwerder,water temperature,2025,355,
+Wasserportal Berlin,Sophienwerder,water temperature,2026,180,
+Wasserportal Berlin,Sophienwerder,conductivity,1990,358,
+Wasserportal Berlin,Sophienwerder,conductivity,1991,358,
+Wasserportal Berlin,Sophienwerder,conductivity,1992,366,
+Wasserportal Berlin,Sophienwerder,conductivity,1993,365,
+Wasserportal Berlin,Sophienwerder,conductivity,1994,361,
+Wasserportal Berlin,Sophienwerder,conductivity,1995,365,
+Wasserportal Berlin,Sophienwerder,conductivity,1996,363,
+Wasserportal Berlin,Sophienwerder,conductivity,1997,343,
+Wasserportal Berlin,Sophienwerder,conductivity,1998,335,
+Wasserportal Berlin,Sophienwerder,conductivity,1999,349,
+Wasserportal Berlin,Sophienwerder,conductivity,2000,284,
+Wasserportal Berlin,Sophienwerder,conductivity,2001,353,
+Wasserportal Berlin,Sophienwerder,conductivity,2002,360,
+Wasserportal Berlin,Sophienwerder,conductivity,2003,347,
+Wasserportal Berlin,Sophienwerder,conductivity,2004,362,
+Wasserportal Berlin,Sophienwerder,conductivity,2005,347,
+Wasserportal Berlin,Sophienwerder,conductivity,2006,358,
+Wasserportal Berlin,Sophienwerder,conductivity,2007,354,
+Wasserportal Berlin,Sophienwerder,conductivity,2008,361,
+Wasserportal Berlin,Sophienwerder,conductivity,2009,348,
+Wasserportal Berlin,Sophienwerder,conductivity,2010,363,
+Wasserportal Berlin,Sophienwerder,conductivity,2011,361,
+Wasserportal Berlin,Sophienwerder,conductivity,2012,354,
+Wasserportal Berlin,Sophienwerder,conductivity,2013,325,
+Wasserportal Berlin,Sophienwerder,conductivity,2014,342,
+Wasserportal Berlin,Sophienwerder,conductivity,2015,304,
+Wasserportal Berlin,Sophienwerder,conductivity,2016,354,
+Wasserportal Berlin,Sophienwerder,conductivity,2017,360,
+Wasserportal Berlin,Sophienwerder,conductivity,2018,360,
+Wasserportal Berlin,Sophienwerder,conductivity,2019,361,
+Wasserportal Berlin,Sophienwerder,conductivity,2020,362,
+Wasserportal Berlin,Sophienwerder,conductivity,2021,364,
+Wasserportal Berlin,Sophienwerder,conductivity,2022,365,
+Wasserportal Berlin,Sophienwerder,conductivity,2023,347,
+Wasserportal Berlin,Sophienwerder,conductivity,2024,362,
+Wasserportal Berlin,Sophienwerder,conductivity,2025,350,
+Wasserportal Berlin,Sophienwerder,conductivity,2026,184,
+Wasserportal Berlin,Sophienwerder,oxygen,1990,352,
+Wasserportal Berlin,Sophienwerder,oxygen,1991,357,
+Wasserportal Berlin,Sophienwerder,oxygen,1992,363,
+Wasserportal Berlin,Sophienwerder,oxygen,1993,365,
+Wasserportal Berlin,Sophienwerder,oxygen,1994,354,
+Wasserportal Berlin,Sophienwerder,oxygen,1995,365,
+Wasserportal Berlin,Sophienwerder,oxygen,1996,363,
+Wasserportal Berlin,Sophienwerder,oxygen,1997,324,
+Wasserportal Berlin,Sophienwerder,oxygen,1998,311,
+Wasserportal Berlin,Sophienwerder,oxygen,1999,365,
+Wasserportal Berlin,Sophienwerder,oxygen,2000,303,
+Wasserportal Berlin,Sophienwerder,oxygen,2001,346,
+Wasserportal Berlin,Sophienwerder,oxygen,2002,356,
+Wasserportal Berlin,Sophienwerder,oxygen,2003,347,
+Wasserportal Berlin,Sophienwerder,oxygen,2004,362,
+Wasserportal Berlin,Sophienwerder,oxygen,2005,347,
+Wasserportal Berlin,Sophienwerder,oxygen,2006,358,
+Wasserportal Berlin,Sophienwerder,oxygen,2007,354,
+Wasserportal Berlin,Sophienwerder,oxygen,2008,352,
+Wasserportal Berlin,Sophienwerder,oxygen,2009,353,
+Wasserportal Berlin,Sophienwerder,oxygen,2010,363,
+Wasserportal Berlin,Sophienwerder,oxygen,2011,361,
+Wasserportal Berlin,Sophienwerder,oxygen,2012,354,
+Wasserportal Berlin,Sophienwerder,oxygen,2013,325,
+Wasserportal Berlin,Sophienwerder,oxygen,2014,342,
+Wasserportal Berlin,Sophienwerder,oxygen,2015,303,
+Wasserportal Berlin,Sophienwerder,oxygen,2016,354,
+Wasserportal Berlin,Sophienwerder,oxygen,2017,360,
+Wasserportal Berlin,Sophienwerder,oxygen,2018,360,
+Wasserportal Berlin,Sophienwerder,oxygen,2019,361,
+Wasserportal Berlin,Sophienwerder,oxygen,2020,364,
+Wasserportal Berlin,Sophienwerder,oxygen,2021,365,
+Wasserportal Berlin,Sophienwerder,oxygen,2022,365,
+Wasserportal Berlin,Sophienwerder,oxygen,2023,348,
+Wasserportal Berlin,Sophienwerder,oxygen,2024,360,
+Wasserportal Berlin,Sophienwerder,oxygen,2025,347,
+Wasserportal Berlin,Sophienwerder,oxygen,2026,180,
+Wasserportal Berlin,Sophienwerder,pH,1990,348,
+Wasserportal Berlin,Sophienwerder,pH,1991,358,
+Wasserportal Berlin,Sophienwerder,pH,1992,366,
+Wasserportal Berlin,Sophienwerder,pH,1993,365,
+Wasserportal Berlin,Sophienwerder,pH,1994,365,
+Wasserportal Berlin,Sophienwerder,pH,1995,362,
+Wasserportal Berlin,Sophienwerder,pH,1996,363,
+Wasserportal Berlin,Sophienwerder,pH,1997,340,
+Wasserportal Berlin,Sophienwerder,pH,1998,336,
+Wasserportal Berlin,Sophienwerder,pH,1999,356,
+Wasserportal Berlin,Sophienwerder,pH,2000,298,
+Wasserportal Berlin,Sophienwerder,pH,2001,351,
+Wasserportal Berlin,Sophienwerder,pH,2002,360,
+Wasserportal Berlin,Sophienwerder,pH,2003,347,
+Wasserportal Berlin,Sophienwerder,pH,2004,359,
+Wasserportal Berlin,Sophienwerder,pH,2005,347,
+Wasserportal Berlin,Sophienwerder,pH,2006,358,
+Wasserportal Berlin,Sophienwerder,pH,2007,354,
+Wasserportal Berlin,Sophienwerder,pH,2008,361,
+Wasserportal Berlin,Sophienwerder,pH,2009,353,
+Wasserportal Berlin,Sophienwerder,pH,2010,363,
+Wasserportal Berlin,Sophienwerder,pH,2011,359,
+Wasserportal Berlin,Sophienwerder,pH,2012,354,
+Wasserportal Berlin,Sophienwerder,pH,2013,325,
+Wasserportal Berlin,Sophienwerder,pH,2014,342,
+Wasserportal Berlin,Sophienwerder,pH,2015,299,
+Wasserportal Berlin,Sophienwerder,pH,2016,354,
+Wasserportal Berlin,Sophienwerder,pH,2017,360,
+Wasserportal Berlin,Sophienwerder,pH,2018,360,
+Wasserportal Berlin,Sophienwerder,pH,2019,361,
+Wasserportal Berlin,Sophienwerder,pH,2020,362,
+Wasserportal Berlin,Sophienwerder,pH,2021,365,
+Wasserportal Berlin,Sophienwerder,pH,2022,365,
+Wasserportal Berlin,Sophienwerder,pH,2023,348,
+Wasserportal Berlin,Sophienwerder,pH,2024,357,
+Wasserportal Berlin,Sophienwerder,pH,2025,348,
+Wasserportal Berlin,Sophienwerder,pH,2026,184,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),1990,41,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),1991,26,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),1992,6,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),1994,11,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),1995,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),1996,13,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),1997,14,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),1998,13,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),1999,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2000,13,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2001,13,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2002,13,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2003,13,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2004,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2005,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2006,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2007,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2008,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2009,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2010,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2011,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2012,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2013,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2014,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2015,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2016,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2017,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2018,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2019,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2020,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2021,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2022,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2023,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2024,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2025,12,
+Wasserportal Berlin,Rahnsdorf,sulfate (samples),2026,9,
+Wasserportal Berlin,Rahnsdorf,total iron (samples),1990,43,
+Wasserportal Berlin,Rahnsdorf,total iron (samples),1991,26,
+Wasserportal Berlin,Rahnsdorf,total iron (samples),1992,4,
+Wasserportal Berlin,Rahnsdorf,total iron (samples),2016,11,
+Wasserportal Berlin,Rahnsdorf,total iron (samples),2017,12,
+Wasserportal Berlin,Rahnsdorf,total iron (samples),2018,12,
+Wasserportal Berlin,Rahnsdorf,total iron (samples),2019,12,
+Wasserportal Berlin,Rahnsdorf,total iron (samples),2020,12,
+Wasserportal Berlin,Rahnsdorf,total iron (samples),2021,12,
+Wasserportal Berlin,Rahnsdorf,total iron (samples),2022,12,
+Wasserportal Berlin,Rahnsdorf,total iron (samples),2023,12,
+Wasserportal Berlin,Rahnsdorf,total iron (samples),2024,12,
+Wasserportal Berlin,Rahnsdorf,total iron (samples),2025,12,
+Wasserportal Berlin,Rahnsdorf,total iron (samples),2026,9,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),1990,44,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),1991,26,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),1992,7,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),1993,11,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),1994,13,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),1995,11,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),1996,13,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),1997,13,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),1998,13,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),1999,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2000,16,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2001,13,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2002,13,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2003,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2004,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2005,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2006,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2007,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2008,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2009,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2010,11,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2011,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2012,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2013,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2014,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2015,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2016,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2017,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2018,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2019,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2020,10,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2021,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2022,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2023,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2024,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2025,12,
+Wasserportal Berlin,Baumschulenweg,sulfate (samples),2026,10,
+Wasserportal Berlin,Baumschulenweg,total iron (samples),1990,28,
+Wasserportal Berlin,Baumschulenweg,total iron (samples),1991,20,
+Wasserportal Berlin,Baumschulenweg,total iron (samples),1992,5,
+Wasserportal Berlin,Baumschulenweg,total iron (samples),2007,12,
+Wasserportal Berlin,Baumschulenweg,total iron (samples),2008,12,
+Wasserportal Berlin,Baumschulenweg,total iron (samples),2009,12,
+Wasserportal Berlin,Baumschulenweg,total iron (samples),2016,12,
+Wasserportal Berlin,Baumschulenweg,total iron (samples),2017,12,
+Wasserportal Berlin,Baumschulenweg,total iron (samples),2018,12,
+Wasserportal Berlin,Baumschulenweg,total iron (samples),2019,12,
+Wasserportal Berlin,Baumschulenweg,total iron (samples),2020,10,
+Wasserportal Berlin,Baumschulenweg,total iron (samples),2021,12,
+Wasserportal Berlin,Baumschulenweg,total iron (samples),2022,12,
+Wasserportal Berlin,Baumschulenweg,total iron (samples),2023,12,
+Wasserportal Berlin,Baumschulenweg,total iron (samples),2024,12,
+Wasserportal Berlin,Baumschulenweg,total iron (samples),2025,12,
+Wasserportal Berlin,Baumschulenweg,total iron (samples),2026,9,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),1990,17,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),1991,19,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),1992,7,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2003,3,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2006,9,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2007,12,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2008,12,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2009,11,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2010,12,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2011,12,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2012,12,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2013,12,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2014,12,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2015,12,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2016,12,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2017,12,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2018,12,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2019,12,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2020,10,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2021,12,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2022,12,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2023,12,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2024,12,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2025,12,
+Wasserportal Berlin,Jannowitzbrücke,sulfate (samples),2026,11,
+Wasserportal Berlin,Jannowitzbrücke,total iron (samples),1990,26,
+Wasserportal Berlin,Jannowitzbrücke,total iron (samples),1991,21,
+Wasserportal Berlin,Jannowitzbrücke,total iron (samples),1992,5,
+Wasserportal Berlin,Jannowitzbrücke,total iron (samples),2007,12,
+Wasserportal Berlin,Jannowitzbrücke,total iron (samples),2008,12,
+Wasserportal Berlin,Jannowitzbrücke,total iron (samples),2009,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),1994,9,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),1995,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),1996,10,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),1997,13,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),1998,13,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),1999,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2000,13,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2001,13,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2002,13,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2003,13,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2004,13,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2005,13,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2006,13,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2007,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2008,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2009,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2010,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2011,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2012,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2013,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2014,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2015,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2016,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2017,13,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2018,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2019,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2020,10,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2021,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2022,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2023,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2024,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2025,12,
+Wasserportal Berlin,Sophienwerder,sulfate (samples),2026,11,
+Wasserportal Berlin,Sophienwerder,total iron (samples),1994,8,
+Wasserportal Berlin,Sophienwerder,total iron (samples),1995,7,
+Wasserportal Berlin,Sophienwerder,total iron (samples),1996,10,
+Wasserportal Berlin,Sophienwerder,total iron (samples),1997,12,
+Wasserportal Berlin,Sophienwerder,total iron (samples),1998,13,
+Wasserportal Berlin,Sophienwerder,total iron (samples),1999,12,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2000,13,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2001,13,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2002,13,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2003,13,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2004,13,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2005,13,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2006,13,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2007,12,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2008,12,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2009,12,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2010,12,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2011,12,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2012,12,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2013,12,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2014,12,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2015,12,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2016,11,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2017,12,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2018,12,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2019,12,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2020,10,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2021,12,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2022,12,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2023,12,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2024,12,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2025,12,
+Wasserportal Berlin,Sophienwerder,total iron (samples),2026,10,
