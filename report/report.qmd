@@ -20,8 +20,8 @@ import pandas as pd
 import yaml
 from IPython.display import Markdown
 
-from spree.analysis.climate import regional, trend
-from spree.analysis.discharge import STATIONS, annual, select, trends
+from spree.analysis.climate import WEATHER, regional, trend, weather
+from spree.analysis.discharge import STATIONS, annual, in_dry_years, select, step_down, trends, weather_link
 from spree.analysis.outlook import backtest, extrapolate
 from spree.pipeline import ROOT
 
@@ -42,6 +42,16 @@ QLAST = int(stats["year"].max())
 mq = trends(stats, (1991, 1996), "mq")
 sig = mq[mq["p"] < 0.05].groupby("start").size().reindex([1991, 1996], fill_value=0)
 down = int((mq[mq["start"] == 1991]["slope"] < 0).sum())
+drop = step_down(stats)
+wetter = clim["climatic_water_balance"].set_index("year")["anomaly"]
+wetter = wetter.loc[1991:1995].mean() - wetter.loc[1996:].mean()
+WB, TEMP = WEATHER
+wx = weather(monthly)
+link = weather_link(stats, wx).pivot(index="station", columns="weather", values="rho")
+near, far = link.loc[STATIONS[:3]], link.loc[STATIONS[3:]]
+ref = stats[stats["year"].between(1991, 2020)].groupby("station")["summer"].median()
+stats["pct"] = 100 * stats["summer"] / stats["station"].map(ref)
+dry, dry_years = in_dry_years(stats, wx[WB])
 wide = stats.pivot(index="year", columns="station", values="summer")
 n_less = int((wide["Hohenbinde"] < wide["Cottbus"]).sum())
 low_h, low_c = wide["Hohenbinde"].nsmallest(3), wide["Cottbus"].min()
@@ -79,6 +89,10 @@ def num(x, d=0):
     return f"{x:+.{d}f}".replace("-", "−")
 
 
+def span(x):
+    return f"{x.min():+.2f} to {x.max():+.2f}".replace("-", "−")
+
+
 def ptxt(p):
     return "< 0.001" if p < 0.001 else f"{p:.2f}"
 ```
@@ -90,11 +104,15 @@ md(f"""
 - **It is clearly warmer.** The air warmed by about {tr['air_temperature'].per_decade:.1f} °C per decade since 1990. The
   warmest year since 1961 was {int(hot.year)}, at {hot.value:.1f} °C.
 - **Rainfall shows no detectable trend.** Rain minus evaporation leans drier, but not clearly enough to rule out chance.
-- **The trend in river flow depends on where you start.** Counted from 1991, yearly flow falls at {down} of {len(STATIONS)}
-  gauges, significantly at {sig[1991]}. Counted from 1996, it is significant at {sig[1996] or 'none'}.
-- **Dry summers show most strongly downstream of Cottbus.** Part of this reflects how the river splits into channels.
-- **Less water is expected, but not at a switch in 2038.** A study for the German Environment Agency (UBA) expects mean flow
-  at Bräsinchen to fall from {b['Phase 5', 'mean']:.1f} m³/s (2020–2040) to {b['Phase 6', 'mean']:.1f} m³/s (2040–2070).
+- **River flow fell in the 1990s, then stopped falling.** Since 1996, mean flow has been {drop.min():.0f}–{drop.max():.0f} %
+  lower than in 1991–1995, when the mines cut back sharply and the weather was a little wetter. Counted from 1991, yearly
+  flow falls significantly at {sig[1991]} of {len(STATIONS)} gauges; counted from 1996, at {sig[1996] or 'none'}.
+- **Dry years hit the river downstream; near the mines, flow holds up.** In the {len(dry_years)} driest years, summer flow from
+  Lübben down fell to {dry[STATIONS[3:]].min():.0f}–{dry[STATIONS[3:]].max():.0f} % of normal, but from Spremberg to Cottbus it
+  stayed at {dry[STATIONS[:3]].min():.0f}–{dry[STATIONS[:3]].max():.0f} %, held up by mine water and reservoir releases.
+- **Less water is expected, but not at a switch in 2038.** Mine water falls before 2040, clearly between 2040 and 2070, and
+  ends after 2070. A study for the German Environment Agency (UBA) expects mean flow at Bräsinchen to fall from
+  {b['Phase 5', 'mean']:.1f} m³/s (2020–2040) to {b['Phase 6', 'mean']:.1f} m³/s (2040–2070).
 """)
 ```
 
@@ -113,7 +131,10 @@ Spreewald and reaches Berlin. We follow it through seven gauges, from Spremberg 
 
 To keep an opencast mine dry, groundwater is pumped out, and much of it ends up in rivers. A study for the German
 Environment Agency (UBA Texte 90/2023, cited here as UBA with page numbers) puts this mine water at about half of the
-Spree's flow at Cottbus on average, and about three quarters in dry summer months (p. 24). Former mines are flooded to become lakes, partly with river water. Where groundwater reacts with minerals exposed by mining, iron and
+Spree's flow at Cottbus on average, and about three quarters in dry summer months (p. 24). Mine water fed into the Spree
+peaked in the 1980s at up to 15 m³/s; the active mines now add about 5.5 m³/s net (p. 29). Between 1990 and 1998, Lausitz
+lignite output fell by 70 % and the water pumped from the mines by 55 % (pp. 79–80). Under the Coal Phase-out Act, the
+three Lausitz power plants and their four mines close by 2038 at the latest (p. 24). Former mines are flooded to become lakes, partly with river water. Where groundwater reacts with minerals exposed by mining, iron and
 sulfate form. Reservoirs and transfers between rivers change the flow as well.
 
 # Climate since 1990
@@ -142,7 +163,7 @@ md(f"The five driest years by this measure since 1991 are {', '.join(map(str, dr
    "Totals for 2019 and 2023–2025 rest on two or three stations, because some days are missing.")
 ```
 
-![Climatic water balance, difference from the 1991–2020 average.](../figures/01_water_balance.png){width=16cm fig-alt="Bar chart of climatic water balance differences since 1991; 2018 is the lowest."}
+![Climatic water balance, difference from the 1991–2020 average.](../figures/01_water_balance.png){width=16cm fig-alt="Bar chart of climatic water balance differences from 1991, on the same 1961 axis as the charts above with the earlier years marked as having no data; 2018 is the lowest."}
 
 # How much water
 
@@ -150,9 +171,13 @@ We use discharge, the volume of water passing per second, because weirs hold up 
 years, from 1 November to 31 October.
 
 ```{python}
-md(f"Counted from 1991, flow falls at {down} of {len(STATIONS)} gauges. Counted from 1996, the signal fades. Neighbouring years resemble "
-   "each other, which makes the test too optimistic, and the gauges share one river, so they do not confirm each other "
-   "independently. We therefore do not claim a steady decline.")
+md(f"Counted from 1991, flow falls at {down} of {len(STATIONS)} gauges. Counted from 1996, the signal fades. The difference is the "
+   f"early 1990s: since 1996, mean flow has been {drop.min():.0f}–{drop.max():.0f} % lower than in 1991–1995. In those years the mines "
+   "cut back sharply (see above), and UBA links the lower flow at Cottbus after 1990 to the decline in mine water (p. 80). The "
+   f"weather was also a little wetter: rain minus evaporation was about {wetter:.0f} mm a year higher than on average since. We cannot "
+   "separate the two. Since the mid-1990s, flow has risen in wet spells and fallen in dry ones without a steady direction. "
+   "Neighbouring years resemble each other, which makes the test too optimistic, and the gauges share one river, so they do "
+   "not confirm each other independently. We therefore do not claim a steady decline.")
 ```
 
 ![Trend in yearly mean flow, counted from 1991 and from 1996, with 95 % ranges.](../figures/02_trends.png){width=16cm fig-alt="Two panels of trend estimates for seven gauges: from 1991 five are significantly negative, from 1996 none."}
@@ -170,6 +195,24 @@ md(f"The three lowest summers at Hohenbinde were {', '.join(f'{y} ({v:.1f} m³/s
 
 ![June to August mean flow at Cottbus and Hohenbinde.](../figures/02_two_gauges.png){width=16cm fig-alt="Line chart of summer flow since 1991; Hohenbinde is below Cottbus in most summers."}
 
+## Weather and flow
+
+We set each year's weather against that summer's flow, using a rank correlation (Spearman's ρ, from −1 to +1; 0 means no
+link). As weather we use rain minus evaporation from November to August, and June–August air temperature.
+
+![Rank correlation between each year's weather and June–August flow, by gauge.](../figures/02_weather_link.png){width=16cm fig-alt="Dot chart for seven gauges: correlation with rain minus evaporation is about +0.3 to +0.4 near the mines and about +0.7 from Lübben down; correlation with summer temperature is near zero near the mines and about −0.35 to −0.45 downstream."}
+
+```{python}
+md(f"From Lübben down, summer flow follows rain minus evaporation closely ({span(far[WB])}); from Spremberg to Cottbus much less "
+   f"({span(near[WB])}). In the {len(dry_years)} driest years ({', '.join(map(str, dry_years))}), summer flow from Lübben down was "
+   f"{dry[STATIONS[3:]].min():.0f}–{dry[STATIONS[3:]].max():.0f} % of normal; near the mines it stayed at "
+   f"{dry[STATIONS[:3]].min():.0f}–{dry[STATIONS[:3]].max():.0f} %. Temperature alone shows a weaker version of the same pattern ({span(far[TEMP])} downstream, "
+   f"{span(near[TEMP])} near the mines): heat reaches the river mostly through evaporation. Near the mines, pumped water is fed "
+   "in whatever the weather and reservoirs release water in dry spells; downstream, the Spreewald can take up to 8 m³/s in dry "
+   "summers (UBA, p. 29). As pumping ends, that shield shrinks: UBA expects stretches of the middle Spree to carry hardly any "
+   "water in low-flow periods after 2040 (p. 30). A correlation is not proof of cause.")
+```
+
 ## Days of low flow
 
 The threshold is each gauge's MNQ: the average of the lowest daily flow of each year, 1991–2020. Cottbus can spend most of a
@@ -178,6 +221,29 @@ year below it, because its dry-season flow stays in a narrow band around it. The
 ![Days per hydrological year below the gauge's mean lowest flow.](../figures/02_low_flow_days.png){width=16cm fig-alt="Bar charts for Cottbus and Hohenbinde: low-flow days cluster in the 2000s and again from 2018."}
 
 # Outlook to 2038
+
+## What the coal exit means for the river
+
+UBA sets out what changes when the mines close:
+
+- **Less pumped water.** The active mines feed about 5.5 m³/s net into the Spree (p. 29). This falls before 2040, falls
+  clearly in 2040–2070 and ends after 2070 (p. 24). Noticeable effects are expected even before the coal exit (p. 25).
+- **Holes to fill.** About 6 billion m³ of water are needed over five decades to fill the remaining pits and the drained
+  ground around them (p. 24).
+- **More evaporation.** About 250 km² of pit lakes lose water to the air, and climate change adds to the shortage (p. 24).
+- **Dry stretches.** In future dry periods, stretches of the Spree may fall dry and water may hardly flow through the
+  Spreewald (pp. 24, 30).
+- **Users downstream.** Berlin faces major challenges in supplying raw water to its largest waterworks, Friedrichshagen,
+  and in diluting about 220 million m³ of wastewater discharged into its waters each year (pp. 24–25).
+
+UBA proposes to hold back water in reservoirs and converted pit lakes in wet periods and release it in dry ones. Today's
+storage (nominally 151 million m³, about half usable for now) is not enough; UBA puts the need at 178 million m³ or more,
+plus at least 60 million m³ a year brought in from the Elbe, the Lausitzer Neisse or the Oder (p. 25).
+
+For our data this means: the flow measured since 1990 is not natural, so the past is a poor guide to the river after
+mining. The first changes should show at Cottbus and Bräsinchen in dry summers, where mine water is the largest share.
+
+## Extrapolation
 
 An extrapolation asks: what if the past pattern simply continued? It cannot see the end of mining, because that is not in the
 data yet. The shaded ranges are for a single year.
@@ -231,6 +297,8 @@ UBA expects mine-water discharge to fall before 2040, drop clearly in 2040–207
 # Methods and limits
 
 - **Trends** are Sen's slopes with the Mann-Kendall test. The test assumes independent years; river flow breaks this.
+- **Weather and flow** are compared by hydrological year with Spearman's rank correlation; the weather is the mean anomaly
+  of the four climate stations.
 - **Extrapolation** is a straight trend with a block bootstrap (blocks of five years), on a log scale for flow.
 - **Completeness:** a hydrological year is used if at most five days are missing; rainfall totals need every day.
 - **Unchecked data:** recent discharge values are raw. The Cottbus page carried a fault notice when fetched.

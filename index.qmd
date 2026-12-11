@@ -8,15 +8,17 @@ execute:
 ---
 
 The Spree flows through one of Germany's largest lignite regions before it reaches Berlin. For decades, water pumped
-out of the mines has helped to fill the river. Coal mining must end by 2038. This site looks at what climate and river
+out of the mines has helped to fill the river: today it is about half of the flow at Cottbus, and up to three quarters
+in dry summer months. By law, the Lausitz power plants and their mines close by 2038 at the latest. As the pumping
+stops, the river is expected to carry less water, though not all at once. This site looks at what climate and river
 data show so far, and at what they cannot tell us.
 
 ```{python}
 import pandas as pd
 from IPython.display import Markdown
 
-from spree.analysis.climate import regional, trend
-from spree.analysis.discharge import STATIONS, annual, select, trends
+from spree.analysis.climate import WEATHER, regional, trend, weather
+from spree.analysis.discharge import STATIONS, annual, in_dry_years, select, step_down, trends
 from spree.pipeline import ROOT
 from spree.viz.charts import flow_heatmap
 from spree.viz import theme  # noqa: F401  registers the chart style
@@ -30,6 +32,9 @@ ref = stats[stats["year"].between(1991, 2020)].groupby("station")["summer"].medi
 stats["pct"] = 100 * stats["summer"] / stats["station"].map(ref)
 mq = trends(stats, (1991, 1996), "mq")
 sig = mq[mq["p"] < 0.05].groupby("start").size().reindex([1991, 1996], fill_value=0)
+drop = step_down(stats)
+dry, dry_years = in_dry_years(stats, weather(monthly)[next(iter(WEATHER))])
+near, far = dry[STATIONS[:3]], dry[STATIONS[3:]]
 uba = pd.read_csv(ROOT / "data/reference/uba_scenarios.csv")
 b = uba[uba["station"] == "Bräsinchen"].set_index(["phase", "condition"])["value"]
 
@@ -46,16 +51,21 @@ n = len(STATIONS)
 items = [
     ("It is clearly warmer.", f"The air warmed by about {t.per_decade:.1f} °C per decade since 1990.",
      "notebooks/01_climate_since_1990.ipynb"),
-    ("The trend in river flow depends on where you start.",
-     f"Counted from 1991, yearly flow falls significantly at {sig[1991]} of {n} gauges; counted from 1996, at {sig[1996]}.",
-     "notebooks/02_how_much_water.ipynb"),
-    ("Dry summers are felt most downstream.",
-     "Gauges near the reservoir stay steadier, while those beyond the Spreewald fall low. Part of this reflects how the river splits.",
-     "notebooks/02_how_much_water.ipynb"),
+    ("River flow fell in the 1990s, then stopped falling.",
+     f"Since 1996, mean flow has been {drop.min():.0f}–{drop.max():.0f} % lower than in 1991–1995, when the mines cut "
+     f"back sharply and the weather was a little wetter. Since then, wet and dry spells have taken turns: counted from "
+     f"1996, {f'{sig[1996]} of {n} gauges show' if sig[1996] else 'no gauge shows'} a clear trend.",
+     "notebooks/02_how_much_water.ipynb#flow-fell-in-the-1990s-then-stopped-falling"),
+    ("Dry years hit the river downstream. Near the mines, flow holds up.",
+     f"In the {len(dry_years)} driest years since 1992, summer flow from Lübben down fell to {far.min():.0f}–"
+     f"{far.max():.0f} % of normal, but near the mines it stayed at {near.min():.0f}–{near.max():.0f} %. Pumped mine "
+     f"water and reservoir releases hold it up there, and that support shrinks as the mines close.",
+     "notebooks/02_how_much_water.ipynb#does-the-river-follow-the-weather"),
     ("Less water is expected, but not at a switch in 2038.",
-     f"A study for the German Environment Agency expects mean flow at Bräsinchen to fall from {b['Phase 5', 'mean']:.1f} m³/s "
-     f"(2020–2040) to {b['Phase 6', 'mean']:.1f} m³/s (2040–2070).",
-     "notebooks/07_outlook_2038.ipynb"),
+     f"Mine water falls before 2040, clearly between 2040 and 2070, and ends after 2070, while pits still have to be "
+     f"filled. A study for the German Environment Agency expects mean flow at Bräsinchen to fall from "
+     f"{b['Phase 5', 'mean']:.1f} m³/s (2020–2040) to {b['Phase 6', 'mean']:.1f} m³/s (2040–2070).",
+     "notebooks/07_outlook_2038.ipynb#what-the-coal-exit-means-for-the-river"),
 ]
 for head, text, link in items:
     print(f"::: finding\n**{head}**\n\n{text} [Read more]({link})\n:::\n")
