@@ -15,6 +15,7 @@ title: Glossary
 | Anomaly | Difference from a long-term average (here 1991–2020) |
 | Sen's slope | Median of the slopes between all pairs of years; not thrown off by single odd years |
 | Mann-Kendall test | Checks whether a series tends to rise or fall; assumes independent years |
+| Rank correlation (Spearman's ρ) | How closely two series rise and fall together, using only their order: +1 always together, 0 no link, −1 always opposite |
 | Sümpfungswasser | Groundwater pumped out to keep opencast mines dry; much of it enters the river |
 | Talsperre | Reservoir dam, here the Talsperre Spremberg |
 | Verockerung | Brown iron deposits in a river, from mine-affected groundwater |

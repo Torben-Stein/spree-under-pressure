@@ -9,6 +9,15 @@ from scipy import stats
 CORE = ["Görlitz", "Cottbus", "Lindenberg", "Berlin-Tempelhof"]
 REFERENCE = (1991, 2020)
 MEANS = {"air_temperature"}
+# Weather set against summer flow, by hydrological year: the winter that refills the ground plus
+# the summer itself, and the summer's heat on its own.
+WEATHER = {
+    "Rain minus evaporation, November–August": (
+        "climatic_water_balance",
+        [11, 12, 1, 2, 3, 4, 5, 6, 7, 8],
+    ),
+    "Air temperature, June–August": ("air_temperature", [6, 7, 8]),
+}
 
 
 def annual(monthly: pd.DataFrame, parameter: str) -> pd.DataFrame:
@@ -30,7 +39,41 @@ def regional(monthly: pd.DataFrame, parameter: str, min_stations: int = 2) -> pd
 
     Columns: year, anomaly, normal (mean of the station normals), stations, value.
     """
-    a = annual(monthly, parameter)
+    return _combine(annual(monthly, parameter), min_stations)
+
+
+def window(
+    monthly: pd.DataFrame, parameter: str, months: list[int], min_stations: int = 2
+) -> pd.DataFrame:
+    """Like :func:`regional`, but over some months of each hydrological year (Nov-Oct).
+
+    ``months=[11, 12, 1, ..., 8]`` gives November to August, named after the year it ends in,
+    as the flow statistics are. A station counts in a year only if all those months are complete.
+    """
+    m = monthly[
+        (monthly.source == "DWD CDC")
+        & (monthly.parameter == parameter)
+        & monthly.station.isin(CORE)
+        & monthly.complete
+        & monthly.month.dt.month.isin(months)
+    ]
+    g = m.groupby(["station", m.hydro_year.rename("year")])["value"].agg(["mean", "sum", "size"])
+    g = g[g["size"] == len(months)].reset_index()
+    g["value"] = g["mean"] if parameter in MEANS else g["sum"]
+    return _combine(g[["station", "year", "value"]], min_stations)
+
+
+def weather(
+    monthly: pd.DataFrame, which: dict[str, tuple[str, list[int]]] = WEATHER
+) -> dict[str, pd.Series]:
+    """Regional anomaly per hydrological year for each entry of ``which``, keyed by its label."""
+    return {
+        label: window(monthly, parameter, months).set_index("year")["anomaly"]
+        for label, (parameter, months) in which.items()
+    }
+
+
+def _combine(a: pd.DataFrame, min_stations: int) -> pd.DataFrame:
     ref = a[a.year.between(*REFERENCE)].groupby("station")["value"].mean()
     a["anomaly"] = a["value"] - a["station"].map(ref)
     out = a.groupby("year").agg(anomaly=("anomaly", "mean"), stations=("station", "size"))
