@@ -6,8 +6,9 @@ title: "Data and credits"
 |---|---|---|
 | Deutscher Wetterdienst (DWD), Climate Data Center | Temperature, precipitation, evapotranspiration | CC BY 4.0. Data basis: Deutscher Wetterdienst, own calculations |
 | Landesamt für Umwelt Brandenburg (LfU), Pegelportal | Discharge and gauge positions | Datenlizenz Deutschland – Zero – 2.0, as linked in the portal imprint |
-| OpenStreetMap contributors | River, lake and mine outlines; map background | [ODbL](https://www.openstreetmap.org/copyright) |
-| Umweltbundesamt, Texte 90/2023 | Scenario values, copied with page numbers | Cited; values only |
+| OpenStreetMap contributors | River, lake and mine outlines | [ODbL](https://www.openstreetmap.org/copyright) |
+| [OpenFreeMap](https://openfreemap.org), Positron style | Background of the interactive map | Map data © OpenStreetMap contributors (ODbL); © [OpenMapTiles](https://www.openmaptiles.org/) |
+| Umweltbundesamt, Texte 90/2023 | Scenario values and statements, cited with page numbers | Cited; values only |
 
 Sources for dated events are listed with each event in `data/reference/events.yaml`.
 
